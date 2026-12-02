@@ -1632,19 +1632,19 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     "category": "beverages",
     "title": "MANA Energy Drink Green",
     "pack": "19173 - 500ml",
-    "image": "/assets/beverages/mana-energy-drink-green-500ml.webp"
+    "image": "/assets/beverages/mana-energy-drink-green-500ml.webp?v=20261202-energy1"
   },
   {
     "category": "beverages",
     "title": "Ginseng Energy Drink",
     "pack": "2255A - 250ml",
-    "image": "/assets/beverages/ginseng-energy-drink-250ml.webp"
+    "image": "/assets/beverages/ginseng-energy-drink-250ml.webp?v=20261202-energy1"
   },
   {
     "category": "beverages",
     "title": "Carabao Energy Drink",
     "pack": "19085 - 250ml",
-    "image": "/assets/beverages/carabao-energy-drink-250ml.webp"
+    "image": "/assets/beverages/carabao-energy-drink-250ml.webp?v=20261202-energy1"
   },
   {
     "category": "beverages",
