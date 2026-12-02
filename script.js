@@ -399,13 +399,13 @@ const productData = [
         "category":  "beverages",
         "title":  "Shama Coconut Milk Drink with Mango",
         "pack":  "2431C - 240ml x 24",
-        "image":  "/assets/beverages/shama-coco-milk-drink-mango-240ml.webp?v=20261020-drinks31"
+        "image":  "/assets/beverages/shama-coco-milk-drink-mango-240ml.webp?v=20261202-basilcoco1"
     },
     {
         "category":  "beverages",
         "title":  "Shama Coconut Milk Drink Original",
         "pack":  "2448C - 240ml x 24",
-        "image":  "/assets/beverages/shama-coco-milk-drink-original-240ml.webp?v=20261020-drinks31"
+        "image":  "/assets/beverages/shama-coco-milk-drink-original-240ml.webp?v=20261202-basilcoco1"
     },
     {
         "category":  "beverages",
@@ -453,19 +453,19 @@ const productData = [
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Cocktail",
         "pack":  "2790C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-cocktail.webp"
+        "image":  "/assets/beverages/shama-basil-seed-drink-cocktail.webp?v=20261202-basilcoco1"
     },
     {
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Pomegranate",
         "pack":  "2479C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-pomegranate.webp"
+        "image":  "/assets/beverages/shama-basil-seed-drink-pomegranate.webp?v=20261202-basilcoco1"
     },
     {
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Pineapple",
         "pack":  "2745C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-pineapple.webp"
+        "image":  "/assets/beverages/shama-basil-seed-drink-pineapple.webp?v=20261202-basilcoco1"
     },
     {
         "category":  "beverages",
@@ -477,25 +477,25 @@ const productData = [
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Mango",
         "pack":  "2776C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-mango.webp"
+        "image":  "/assets/beverages/shama-basil-seed-drink-mango.webp?v=20261202-basilcoco1"
     },
     {
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Passion",
         "pack":  "2769C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-passion.webp"
+        "image":  "/assets/beverages/shama-basil-seed-drink-passion.webp?v=20261202-basilcoco1"
     },
     {
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Lychee",
         "pack":  "2783C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-lychee.webp"
+        "image":  "/assets/beverages/shama-basil-seed-drink-lychee.webp?v=20261202-basilcoco1"
     },
     {
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Strawberry",
         "pack":  "2462C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-strawberry.webp"
+        "image":  "/assets/beverages/shama-basil-seed-drink-strawberry.webp?v=20261202-basilcoco1"
     },
     {
         "category":  "misc",
@@ -1506,55 +1506,55 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     "category": "beverages",
     "title": "Shama Basil Seed Drink Cocktail",
     "pack": "2790C - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-cocktail.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-cocktail.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
     "title": "Shama Basil Seed Drink Lychee",
     "pack": "2783C - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-lychee.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-lychee.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
     "title": "Shama Basil Seed Drink Lemon",
     "pack": "290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-lemon.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-lemon.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
     "title": "Shama Basil Seed Drink Pineapple",
     "pack": "2745C - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-pineapple.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-pineapple.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
     "title": "Shama Basil Seed Drink Mango",
     "pack": "2776C - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-mango.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-mango.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
     "title": "Shama Basil Seed Drink Passion",
     "pack": "2769C - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-passion.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-passion.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
     "title": "Shama Basil Seed Drink Melon",
     "pack": "290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-melon.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-melon.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
     "title": "Shama Basil Seed Drink Pomegranate",
     "pack": "2479C - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-pomegranate.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-pomegranate.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
     "title": "Shama Basil Seed Drink Strawberry",
     "pack": "2462C - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-strawberry.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-strawberry.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
@@ -1566,13 +1566,13 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     "category": "beverages",
     "title": "Shama Coconut Milk Drink with Mango",
     "pack": "2431C - 240ml",
-    "image": "/assets/beverages/shama-coco-milk-drink-mango-240ml.webp?v=20261020-drinks31"
+    "image": "/assets/beverages/shama-coco-milk-drink-mango-240ml.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
     "title": "Shama Coconut Milk Drink Original",
     "pack": "2448C - 240ml",
-    "image": "/assets/beverages/shama-coco-milk-drink-original-240ml.webp?v=20261020-drinks31"
+    "image": "/assets/beverages/shama-coco-milk-drink-original-240ml.webp?v=20261202-basilcoco1"
   },
   {
     "category": "beverages",
@@ -1674,7 +1674,7 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     if (category) {
       category.name = 'Beverages';
       category.desc = 'Falooda, basil seed, coconut milk, juices, energy drinks and syrups';
-      category.image = '/assets/beverages/shama-coco-milk-drink-mango-240ml.webp?v=20261020-drinks31';
+      category.image = '/assets/beverages/shama-coco-milk-drink-mango-240ml.webp?v=20261202-basilcoco1';
     }
   }
 })();
