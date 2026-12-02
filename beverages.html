@@ -1,10 +1,17 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Beverages | Shama</title><link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=20260915-1"><link rel="shortcut icon" type="image/png" href="favicon.png?v=20260915-1"><link rel="apple-touch-icon" href="favicon.png?v=20260915-1"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="rice-category-groups-20260924.css?v=20260924-3"><link rel="stylesheet" href="catalogue-brand-groups-20260928.css?v=20260928-1"><link id="shama-product-details-css" rel="stylesheet" href="product-details-20260922.css?v=20260922-clickfix3"><style id="beverage-rose-syrup-balanced-size">
 /* Balance product-bottle proportions in the two Rose Syrup cards only.
    Source photos and full-size zoom remain unchanged. */
-body[data-page="product"][data-category="beverages"] #page-content .simple-product-media img[src*="Rooh_Afza_Rose_syrup_800ml"] {
-  transform:scale(.94)!important;
+/* Match the approved TG Kiat framing; keep the Rooh Afza cap visible. */
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card .simple-product-media img[src*="rooh-afza-rose-syrup-800ml.webp" i] {
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:cover!important;
+  object-position:center top!important;
+  transform:none!important;
   transform-origin:center center!important;
-  object-fit:contain!important;
 }
 body[data-page="product"][data-category="beverages"] #page-content .simple-product-card .simple-product-media img[src*="tg-kiat-rose-syrup-750ml.webp" i] {
   display:block!important;
