@@ -205,7 +205,7 @@ const items=[
 ["Spices","spices.html","/assets/spices/shama-garam-masala-powder.webp"],
 ["Sauces & Pastes","sauces-pastes.html","/assets/category-covers/sauces-pickles-pastes-ginger-garlic-original-20261021.webp"],
 ["Miscellaneous","miscellaneous.html","/assets/shama-misc-fried-onion-premium-20261002.svg?v=1"],
-["Beverages","beverages.html","/assets/cloudinary-shama/beverages/shama-basil-seed-drink-watermelon-e22b1546f7ba.webp"],
+["Beverages","beverages.html","/assets/beverages/shama-basil-seed-drink-watermelon.webp?v=20261202-watermelon1"],
 ["Flour & Lentils","flour-lentiles.html","/assets/flour/shama-wheat-flour-t55-1kg.webp?v=20261019-flour-newzip-v2"],
 ["Frozen","frozen.html","/assets/cloudinary-shama/frozen/shama-chicken-tikka-samosa-20pcs-fd4740726fb5.webp"],
 ["Oils","oils.html","/assets/cloudinary-shama/oils/shama-sunflower-oil-5ltr-8ba69b6f8d48.webp"],

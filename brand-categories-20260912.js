@@ -105,7 +105,7 @@
   "spices.html": "/assets/spices/shama-garam-masala-powder.webp",
   "sauces-pastes.html": "/assets/category-covers/sauces-pickles-pastes-ginger-garlic-original-20261021.webp",
   "miscellaneous.html": "/assets/cloudinary-shama/miscellaneous/shama-fried-onion-1kg-113e86531276.webp",
-  "beverages.html": "/assets/beverages/shama-basil-seed-drink-watermelon.webp",
+  "beverages.html": "/assets/beverages/shama-basil-seed-drink-watermelon.webp?v=20261202-watermelon1",
   "flour-lentiles.html": "/assets/flour/shama-wheat-flour-t55-1kg.webp?v=20261019-flour-newzip-v2",
   "frozen.html": "assets/frozen/shama-chicken-samosa-20.webp",
   "oils.html": "/assets/cloudinary-shama/oils/shama-sunflower-oil-5ltr-8ba69b6f8d48.webp",

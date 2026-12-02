@@ -471,7 +471,7 @@ const productData = [
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Watermelon",
         "pack":  "2943C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-watermelon.webp"
+        "image":  "/assets/beverages/shama-basil-seed-drink-watermelon.webp?v=20261202-watermelon1"
     },
     {
         "category":  "beverages",
@@ -1560,7 +1560,7 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     "category": "beverages",
     "title": "Shama Basil Seed Drink Watermelon",
     "pack": "0437A - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-watermelon.webp"
+    "image": "/assets/beverages/shama-basil-seed-drink-watermelon.webp?v=20261202-watermelon1"
   },
   {
     "category": "beverages",
