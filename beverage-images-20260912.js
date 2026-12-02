@@ -5,7 +5,6 @@
   const imageByTitle = {
   "Shama Coconut Milk Drink with Mango": "/assets/beverages/shama-coco-milk-drink-mango-240ml.webp?v=20261020-drinks31",
   "Shama Coconut Milk Drink Original": "/assets/beverages/shama-coco-milk-drink-original-240ml.webp?v=20261020-drinks31",
-  "Shama Coconut Water": "/assets/beverages/shama-coconut-water.webp",
   "Shama Falooda Mango": "/assets/beverages/shama-mango-falooda-20ml.webp",
   "Shama Falooda Rose": "/assets/beverages/shama-falooda-rose-290ml.webp",
   "Shama Falooda Strawberry": "/assets/beverages/shama-falooda-strawberry-290ml.webp",
@@ -15,8 +14,6 @@
   "Shama Falooda Chocolate": "/assets/beverages/shama-falooda-chocolate.webp",
   "Shama Falooda Pista": "/assets/beverages/shama-falooda-pista.webp",
   "Shama Falooda Rabri": "/assets/beverages/shama-falooda-rabri.webp",
-  "Shama Almond Drink": "/assets/beverages/shama-almond-drink.webp",
-  "Sunrise Almond Drink": "/assets/beverages/sunrise-almond-drink.webp",
   "Shama Basil Seed Drink Cocktail": "/assets/beverages/shama-basil-seed-drink-cocktail.webp",
   "Shama Basil Seed Drink Pomegranate": "/assets/beverages/shama-basil-seed-drink-pomegranate.webp",
   "Shama Basil Seed Drink Pineapple": "/assets/beverages/shama-basil-seed-drink-pineapple.webp",
@@ -32,23 +29,14 @@
     'Sunrise Guava Fruit Drink',
     'Sunrise Lychee Fruit Drink',
     'Sunrise Mango Fruit Drink',
-    'Sunrise Mix Fruit Drink'
+    'Sunrise Mix Fruit Drink',
+    'Shama Coconut Water',
+    'Shama Almond Drink',
+    'Sunrise Almond Drink'
   ]);
   for (let i=productData.length-1; i>=0; i--) {
     const item=productData[i];
-    if (item.category==='beverages' && hiddenTitles.has(item.title)) productData.splice(i,1);
-  }
-  const restoredProducts = [
-    {category:'beverages',title:'Shama Coconut Water',pack:'1304A - 290ml x 24'},
-    {category:'beverages',title:'Shama Falooda Chocolate',pack:'4367A - 290ml x 24'},
-    {category:'beverages',title:'Shama Almond Drink',pack:'4893A - 1000ml x 10'},
-    {category:'beverages',title:'Sunrise Almond Drink',pack:'Contact us for available pack sizes'}
-  ];
-  for (const item of restoredProducts) {
-    if (!productData.some(p=>p.category===item.category && p.title===item.title)) {
-      const first=productData.findIndex(p=>p.category==='beverages');
-      productData.splice(first<0?productData.length:first,0,{...item,image:imageByTitle[item.title]});
-    }
+    if (item.category==='beverages' && (hiddenTitles.has(item.title) || /^Best\b/i.test(item.title))) productData.splice(i,1);
   }
   productData.forEach(item=>{
     if (item.category!=='beverages') return;

@@ -70,6 +70,14 @@ jobs:
             exit 1
           fi
 
+      - name: Stage self-hosted Falooda photos if supplied
+        run: |
+          if [ -f shama_falooda_upload_ready.zip ]; then
+            unzip -tqq shama_falooda_upload_ready.zip
+            unzip -qq -o shama_falooda_upload_ready.zip -d dist/
+            rm -f dist/shama_falooda_upload_ready.zip
+          fi
+
       - name: Validate beverage images before deploy
         run: |
           node --check dist/script.js

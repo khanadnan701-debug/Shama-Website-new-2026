@@ -409,12 +409,6 @@ const productData = [
     },
     {
         "category":  "beverages",
-        "title":  "Shama Coconut Water",
-        "pack":  "1304A - 290ml x 24",
-        "image":  "/assets/beverages/shama-coconut-water.webp"
-    },
-    {
-        "category":  "beverages",
         "title":  "Shama Falooda Mango",
         "pack":  "1328A - 290ml x 24",
         "image":  "/assets/beverages/shama-mango-falooda-20ml.webp"
@@ -454,12 +448,6 @@ const productData = [
         "title":  "Shama Falooda Chocolate",
         "pack":  "3467A - 290ml x 24",
         "image":  "/assets/beverages/shama-falooda-chocolate.webp"
-    },
-    {
-        "category":  "beverages",
-        "title":  "Shama Almond Drink",
-        "pack":  "4893A - 1000ml x 10",
-        "image":  "/assets/beverages/shama-almond-drink.webp"
     },
     {
         "category":  "beverages",
@@ -1438,6 +1426,8 @@ document.querySelector('.send-email').addEventListener('click',()=>{const text=e
 document.querySelector('.send-whatsapp').addEventListener('click',()=>{const text=enquiryText();if(text)window.open(`https://wa.me/33143420579?text=${encodeURIComponent(text)}`,'_blank','noopener')});
 
 let bulkCart=[];try{bulkCart=JSON.parse(localStorage.getItem('shamaBulkOrder')||'[]')}catch(_){bulkCart=[]}
+const discontinuedBeverageTitle = title => /^Best\s+Nectar\b/i.test(String(title||'').trim()) || /^(Sunrise Almond Drink|Shama Almond Drink|Shama Coconut Water)$/i.test(String(title||'').trim());
+if (Array.isArray(bulkCart)) { const previousLength = bulkCart.length; bulkCart = bulkCart.filter(x => !discontinuedBeverageTitle(x?.product)); if (bulkCart.length !== previousLength) { try { localStorage.setItem('shamaBulkOrder', JSON.stringify(bulkCart)); } catch (_) {} } } else { bulkCart = []; }
 const cartUI=`<button class="order-tray" type="button"><span class="tray-icon">▤</span><span><small>Bulk order</small><b><i id="order-count">0</i> products selected</b></span><em>↑</em></button><div class="order-drawer" aria-hidden="true"><div class="order-shade" data-cart-close></div><aside><div class="drawer-head"><div><span class="eyebrow">Build one enquiry</span><h2>Your bulk order</h2></div><button type="button" data-cart-close>×</button></div><p class="drawer-intro">Add products from any category, set cases, then send everything together.</p><div id="cart-items" class="cart-items"></div><div class="cart-empty" id="cart-empty"><span>＋</span><h3>Your list is empty</h3><p>Browse products and choose “Add to bulk order”.</p><a href="catalogue.html">Explore catalogue →</a></div><form id="cart-customer" class="cart-customer"><label>Business<input name="business" required placeholder="Shop / company"></label><label>Your name<input name="name" required placeholder="Full name"></label><label>Phone<input name="phone" required placeholder="+33 …"></label><label>Delivery location<input name="location" required placeholder="City / postcode"></label><label class="cart-wide">Notes<textarea name="notes" placeholder="Delivery timing or other requirements"></textarea></label></form><div class="cart-send"><button class="cart-email" type="button">✉ Email complete list</button><button class="cart-wa" type="button">◉ WhatsApp complete list</button></div></aside></div>`;document.body.insertAdjacentHTML('beforeend',cartUI);
 const drawer=document.querySelector('.order-drawer');function saveCart(){try{localStorage.setItem('shamaBulkOrder',JSON.stringify(bulkCart))}catch(_){}renderBulkCart()}
 function renderBulkCart(){const items=document.querySelector('#cart-items'),empty=document.querySelector('#cart-empty'),count=document.querySelector('#order-count');count.textContent=bulkCart.length;items.innerHTML=bulkCart.map((x,i)=>`<article class="cart-item"><div><strong>${x.product}</strong><small>${x.pack||'Pack size to be confirmed'}</small></div><div class="cart-qty"><button type="button" data-cart-minus="${i}">−</button><span>${x.qty} cases</span><button type="button" data-cart-plus="${i}">+</button></div><button class="cart-remove" type="button" data-cart-remove="${i}">×</button></article>`).join('');empty.hidden=bulkCart.length>0;items.hidden=!bulkCart.length;document.querySelector('.cart-customer').hidden=!bulkCart.length;document.querySelector('.cart-send').hidden=!bulkCart.length;const productField=document.querySelector('#trade-form [name="products"]');if(productField){productField.value=bulkCart.map(x=>`${x.product} — ${x.qty} cases`).join('; ');const q=document.querySelector('#trade-form [name="quantity"]');if(q)q.value=bulkCart.reduce((n,x)=>n+x.qty,0)||1;const c=document.querySelector('#trade-form [name="category"]');if(c)c.value=bulkCart.length?'Multiple categories':''}renderTradePickerSelected()}
@@ -1458,6 +1448,12 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
 (() => {
   if (typeof productData === 'undefined' || !Array.isArray(productData)) return;
   const beverages = [
+  {
+    "category": "beverages",
+    "title": "Shama Falooda Chocolate",
+    "pack": "4367A - 290ml x 24",
+    "image": "/assets/beverages/shama-falooda-chocolate.webp"
+  },
   {
     "category": "beverages",
     "title": "Shama Falooda Rabri",
@@ -1580,90 +1576,6 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
   },
   {
     "category": "beverages",
-    "title": "Best Nectar Cocktail Can",
-    "pack": "1852A - 250ml",
-    "image": "/assets/beverages/best-nectar-cocktail-canette-250ml.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Cocktail Glass Bottle",
-    "pack": "5540A - 250ml",
-    "image": "/assets/beverages/best-nectar-cocktail-glass-bottle-250ml.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Guava Can",
-    "pack": "1026A - 250ml",
-    "image": "/assets/beverages/best-nectar-guava-canette-250ml.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Cocktail Tetra Pack",
-    "pack": "4543A - 200ml",
-    "image": "/assets/beverages/best-brand-nectar-cocktail-tetra-pack-200ml.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Guava Tetra Pack",
-    "pack": "1369A - 1L",
-    "image": "/assets/beverages/best-nectar-guava-tetra-pack-1l.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Guava Glass Bottle",
-    "pack": "5105A - 1L",
-    "image": "/assets/beverages/best-nectar-guava-glass-bottle-1l.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Mango Tetra Pack",
-    "pack": "1161A - 1L",
-    "image": "/assets/beverages/best-nectar-mango-tetra-pack-1l.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Mango Tetra Pack",
-    "pack": "2144 - 200ml",
-    "image": "/assets/beverages/best-nectar-mango-tetra-pack-200ml.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Guava Tetra Pack",
-    "pack": "1241A - 200ml",
-    "image": "/assets/beverages/best-nectar-guava-tetra-pack-200ml.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Cocktail Tetra Pack",
-    "pack": "1468A - 1L",
-    "image": "/assets/beverages/best-nectar-cocktail-tetra-pack-1l.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Mango Can",
-    "pack": "8038A - 250ml",
-    "image": "/assets/beverages/best-nectar-mango-canette-250ml.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Mango Glass Bottle",
-    "pack": "8223A - 250ml",
-    "image": "/assets/beverages/best-nectar-mango-glass-bottle-250ml.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Guava Glass Bottle",
-    "pack": "5112A - 250ml",
-    "image": "/assets/beverages/best-nectar-guava-glass-bottle-250ml.webp"
-  },
-  {
-    "category": "beverages",
-    "title": "Best Nectar Mango Glass Bottle",
-    "pack": "8124A - 1L",
-    "image": "/assets/beverages/best-nectar-mango-glass-bottle-1l.webp"
-  },
-  {
-    "category": "beverages",
     "title": "Shezan Chausna Mango Juice Drink",
     "pack": "19181 - 225ml bottle",
     "image": "/assets/beverages/shezan-chausna-mango-juice-drink-225ml-bottle.webp"
@@ -1761,7 +1673,7 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     const category = categories.find(x => x.slug === 'beverages');
     if (category) {
       category.name = 'Beverages';
-      category.desc = 'Falooda, basil seed, coconut milk, juices, nectars, energy drinks and syrups';
+      category.desc = 'Falooda, basil seed, coconut milk, juices, energy drinks and syrups';
       category.image = '/assets/beverages/shama-coco-milk-drink-mango-240ml.webp?v=20261020-drinks31';
     }
   }

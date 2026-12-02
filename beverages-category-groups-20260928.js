@@ -5,8 +5,7 @@
   const GROUPS = [
     {key:'falooda',label:'Falooda',short:'Falooda',note:'Shama Falooda drink flavours.'},
     {key:'basil-seed',label:'Basil Seed Drinks',short:'Basil Seed',note:'Shama Basil Seed drink range.'},
-    {key:'coconut-shama',label:'Coconut & Almond Drinks',short:'Coconut & Almond',note:'Coconut water, coconut milk and almond drinks from Shama and Sunrise.'},
-    {key:'best',label:'Best Nectar',short:'Best Nectar',note:'Best Nectar cans, bottles and tetra packs.'},
+    {key:'coconut-shama',label:'Coconut Milk Drinks',short:'Coconut Milk',note:'Shama coconut milk drinks.'},
     {key:'shezan',label:'Shezan Juices',short:'Shezan',note:'Shezan mango, lychee, apple and fruit punch drinks.'},
     {key:'energy',label:'Energy Drinks',short:'Energy',note:'MANA, Ginseng and Carabao energy drinks.'},
     {key:'syrups',label:'Syrups',short:'Syrups',note:'Rose syrups and traditional beverage concentrates.'},
@@ -18,7 +17,6 @@
     if (/^Shama\s+Falooda\b/i.test(value)) return 'falooda';
     if (/^Shama\s+Basil\s+Seed\s+Drink\b/i.test(value)) return 'basil-seed';
     if (/^(Shama\s+(Coconut|Almond)|Sunrise\s+Almond)\b/i.test(value)) return 'coconut-shama';
-    if (/^Best\s+Nectar\b/i.test(value)) return 'best';
     if (/^Shezan\b/i.test(value)) return 'shezan';
     if (/^(MANA|Ginseng|Carabao)\b/i.test(value)) return 'energy';
     if (/Syrup/i.test(value)) return 'syrups';
@@ -29,7 +27,6 @@
     const value=String(title||'').trim();
     if (/^Shama\b/i.test(value)) return 'Shama';
     if (/^Sunrise\b/i.test(value)) return 'Sunrise';
-    if (/^Best\b/i.test(value)) return 'Best';
     if (/^Shezan\b/i.test(value)) return 'Shezan';
     if (/^MANA\b/i.test(value)) return 'MANA';
     if (/^Ginseng\b/i.test(value)) return 'Ginseng';
@@ -63,7 +60,7 @@
     controls.innerHTML=`
       <div class="rice-category-intro">
         <div><span class="rice-category-kicker">Browse by drink type</span><h2>Choose your beverage range.</h2></div>
-        <p>Browse Shama drinks, nectars, juices, energy drinks and syrups by category.</p>
+        <p>Browse Shama drinks, juices, energy drinks and syrups by category.</p>
       </div>
       <div class="rice-category-tabs" role="tablist" aria-label="Beverage categories">
         <button class="rice-category-tab active" type="button" data-beverage-filter="all" aria-pressed="true"><span>All Products</span><b>${cards.length}</b></button>
@@ -108,7 +105,7 @@
     }));
 
     const heroCopy=document.querySelector('.page-hero p');
-    if(heroCopy) heroCopy.textContent='Browse Falooda, Basil Seed, Coconut Milk, nectars, juices, energy drinks and syrups.';
+    if(heroCopy) heroCopy.textContent='Browse Falooda, Basil Seed, Coconut Milk, juices, energy drinks and syrups.';
     return true;
   }
 
