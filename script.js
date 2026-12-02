@@ -411,43 +411,43 @@ const productData = [
         "category":  "beverages",
         "title":  "Shama Falooda Mango",
         "pack":  "1328A - 290ml x 24",
-        "image":  "/assets/beverages/shama-mango-falooda-20ml.webp"
+        "image":  "/assets/beverages/shama-mango-falooda-20ml.webp?v=20261202-beach2"
     },
     {
         "category":  "beverages",
         "title":  "Shama Falooda Rose",
         "pack":  "1311A - 290ml x 24",
-        "image":  "/assets/beverages/shama-falooda-rose-290ml.webp"
+        "image":  "/assets/beverages/shama-falooda-rose-290ml.webp?v=20261202-beach2"
     },
     {
         "category":  "beverages",
         "title":  "Shama Falooda Strawberry",
         "pack":  "1335A - 290ml x 24",
-        "image":  "/assets/beverages/shama-falooda-strawberry-290ml.webp"
+        "image":  "/assets/beverages/shama-falooda-strawberry-290ml.webp?v=20261202-beach2"
     },
     {
         "category":  "beverages",
         "title":  "Shama Falooda Banana",
         "pack":  "3919A - 290ml x 24",
-        "image":  "/assets/beverages/shama-banana-falooda-20ml.webp"
+        "image":  "/assets/beverages/shama-banana-falooda-20ml.webp?v=20261202-beach2"
     },
     {
         "category":  "beverages",
         "title":  "Shama Falooda Almond",
         "pack":  "3926B - 290ml x 24",
-        "image":  "/assets/beverages/shama-falooda-almond.webp"
+        "image":  "/assets/beverages/shama-falooda-almond.webp?v=20261202-beach2"
     },
     {
         "category":  "beverages",
         "title":  "Shama Falooda Vanilla",
         "pack":  "4350A - 290ml x 24",
-        "image":  "/assets/beverages/shama-falooda-vanilla.webp"
+        "image":  "/assets/beverages/shama-falooda-vanilla.webp?v=20261202-beach2"
     },
     {
         "category":  "beverages",
         "title":  "Shama Falooda Chocolate",
         "pack":  "3467A - 290ml x 24",
-        "image":  "/assets/beverages/shama-falooda-chocolate.webp"
+        "image":  "/assets/beverages/shama-falooda-chocolate.webp?v=20261202-beach2"
     },
     {
         "category":  "beverages",
@@ -1452,55 +1452,55 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     "category": "beverages",
     "title": "Shama Falooda Chocolate",
     "pack": "4367A - 290ml x 24",
-    "image": "/assets/beverages/shama-falooda-chocolate.webp"
+    "image": "/assets/beverages/shama-falooda-chocolate.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
     "title": "Shama Falooda Rabri",
     "pack": "19174 - 290ml x 24",
-    "image": "/assets/beverages/shama-falooda-rabri.webp"
+    "image": "/assets/beverages/shama-falooda-rabri.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
     "title": "Shama Falooda Pista",
     "pack": "18980 - 290ml x 24",
-    "image": "/assets/beverages/shama-falooda-pista.webp"
+    "image": "/assets/beverages/shama-falooda-pista.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
     "title": "Shama Falooda Almond",
     "pack": "3926B - 290ml x 24",
-    "image": "/assets/beverages/shama-falooda-almond.webp"
+    "image": "/assets/beverages/shama-falooda-almond.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
     "title": "Shama Falooda Mango",
     "pack": "1328 - 290ml x 24",
-    "image": "/assets/beverages/shama-mango-falooda-20ml.webp"
+    "image": "/assets/beverages/shama-mango-falooda-20ml.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
     "title": "Shama Falooda Vanilla",
     "pack": "4350A - 290ml x 24",
-    "image": "/assets/beverages/shama-falooda-vanilla.webp"
+    "image": "/assets/beverages/shama-falooda-vanilla.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
     "title": "Shama Falooda Rose",
     "pack": "1311 - 290ml x 24",
-    "image": "/assets/beverages/shama-falooda-rose-290ml.webp"
+    "image": "/assets/beverages/shama-falooda-rose-290ml.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
     "title": "Shama Falooda Banana",
     "pack": "3919A - 290ml x 24",
-    "image": "/assets/beverages/shama-banana-falooda-20ml.webp"
+    "image": "/assets/beverages/shama-banana-falooda-20ml.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
     "title": "Shama Falooda Strawberry",
     "pack": "1335 - 290ml x 24",
-    "image": "/assets/beverages/shama-falooda-strawberry-290ml.webp"
+    "image": "/assets/beverages/shama-falooda-strawberry-290ml.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
