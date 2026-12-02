@@ -242,8 +242,14 @@
     }
 
     // Controls are always language first, hamburger second, on the far right.
-    actions.appendChild(switcher);
-    if (toggle) actions.appendChild(toggle);
+    // Do not re-append controls already in their correct positions: doing so
+    // generates another childList mutation and creates a perpetual RAF loop.
+    if (toggle) {
+      if (toggle.parentElement !== actions || actions.lastElementChild !== toggle) actions.appendChild(toggle);
+      if (switcher.parentElement !== actions || switcher.nextElementSibling !== toggle) actions.insertBefore(switcher, toggle);
+    } else if (switcher.parentElement !== actions || actions.lastElementChild !== switcher) {
+      actions.appendChild(switcher);
+    }
     if (nav.lastElementChild !== actions) nav.appendChild(actions);
     actions.style.setProperty('order', '50', 'important');
     actions.style.setProperty('display', 'flex', 'important');
@@ -281,7 +287,10 @@
 
     if (!force && lastMode === mode) {
       if (mobile) {
-        lockMobileOrder(nav, brand, actions, switcher, toggle);
+        const correctlyPlaced = switcher.parentElement === actions &&
+          (toggle ? toggle.parentElement === actions && switcher.nextElementSibling === toggle && actions.lastElementChild === toggle : actions.lastElementChild === switcher) &&
+          nav.lastElementChild === actions && (!brand || nav.firstElementChild === brand);
+        if (!correctlyPlaced) lockMobileOrder(nav, brand, actions, switcher, toggle);
         return true;
       }
       if (switcher.parentElement?.classList.contains('navlinks')) return true;

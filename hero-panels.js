@@ -76,6 +76,39 @@
     video.play().catch(() => {});
   }
 
+  // Below-the-fold clips should not compete with the hero or catalogue photos.
+  // Keep the existing autoplay experience once the video is near the viewport.
+  function lazyLoopVideo(video, src) {
+    if (!video || !src) return;
+    video.autoplay = false;
+    video.removeAttribute('autoplay');
+    video.preload = 'none';
+    let near = false;
+    const sync = () => {
+      if (!near || document.hidden) {
+        video.pause();
+        return;
+      }
+      if (video.dataset.src !== src) {
+        setVideo(video, src);
+        video.autoplay = false;
+        video.removeAttribute('autoplay');
+      }
+      playVideo(video);
+    };
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        near = entries[0].isIntersecting;
+        sync();
+      }, {rootMargin:'160px 0px'});
+      observer.observe(video);
+    } else {
+      near = true;
+      sync();
+    }
+    document.addEventListener('visibilitychange', sync);
+  }
+
   function addStyle(id, css) {
     if (document.getElementById(id)) return;
     const style = document.createElement('style');
@@ -246,7 +279,7 @@
   function setupStoryVideoSection() {
     const mainCard = document.querySelector('.story-video-main');
     if (!mainCard) return;
-    playVideo(setVideo(mainCard.querySelector('video'), rawRiceVideo));
+    lazyLoopVideo(mainCard.querySelector('video'), rawRiceVideo);
     const label = mainCard.querySelector('.story-video-label b');
     const note = mainCard.querySelector('.story-video-label small');
     if (label) label.textContent = 'Raw rice, authentic quality';
@@ -258,7 +291,7 @@
     ];
     clips.forEach((item,index)=>{
       const tile=tiles[index]; if(!tile)return;
-      playVideo(setVideo(tile.querySelector('video'),item.src));
+      lazyLoopVideo(tile.querySelector('video'),item.src);
       tile.href=item.category;
       const heading=tile.querySelector('.story-video-label b');
       if(heading)heading.textContent=item.label;
@@ -312,8 +345,8 @@
       .wholesale-video-section{position:relative;padding:94px 0 112px;overflow:hidden;background:linear-gradient(180deg,#f7f9ff 0%,#f9fbff 18%,#f4f1ff 58%,#f1fbff 100%)}.wholesale-video-shell{width:min(1920px,100%)!important;max-width:none!important;margin:0 auto!important;padding:0 clamp(18px,6.2vw,128px)!important;position:relative;isolation:isolate}.wholesale-video-shell:before{content:"B2B";position:absolute;right:clamp(28px,8vw,160px);top:-54px;font:900 clamp(88px,14vw,230px)/.82 Manrope,sans-serif;letter-spacing:-.08em;color:rgba(86,78,198,.055);pointer-events:none;z-index:0}.wholesale-video-head{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.86fr) minmax(320px,.62fr);gap:clamp(34px,6vw,110px);align-items:end;margin:0 0 46px}.wholesale-video-head .eyebrow{color:#6254d9!important;letter-spacing:.22em}.wholesale-video-title{margin:20px 0 0;max-width:680px;color:#12214a;font:900 clamp(52px,5.6vw,94px)/.9 Manrope,sans-serif;letter-spacing:-.075em}.wholesale-video-note{position:relative;padding-left:42px;color:#5c6786;font:700 clamp(18px,1.4vw,25px)/1.45 "DM Sans",sans-serif}.wholesale-video-note:before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:1px;background:linear-gradient(180deg,rgba(98,84,217,.08),rgba(98,84,217,.42),rgba(98,84,217,.08))}.wholesale-video-player{position:relative;z-index:1;display:block;min-height:clamp(420px,35vw,650px);border-radius:28px;overflow:hidden;background:#0f1d3d;box-shadow:0 28px 78px rgba(29,42,100,.18);border:1px solid rgba(255,255,255,.72);text-decoration:none;color:#fff;isolation:isolate}.wholesale-video-player video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.025);filter:saturate(1.08) contrast(1.03)}.wholesale-video-player:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,12,34,.5),rgba(5,12,34,.14) 44%,rgba(5,12,34,.38)),linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(5,12,34,.74));z-index:1}.wholesale-video-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;width:86px;height:86px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.92);color:#12214a;font:900 30px/1 Manrope,sans-serif;box-shadow:0 22px 60px rgba(0,0,0,.28)}.wholesale-video-overlay{position:absolute;left:30px;right:30px;bottom:24px;z-index:3;display:grid;grid-template-columns:auto 1fr auto auto;gap:18px;align-items:center;color:#fff}.wholesale-video-overlay .mini-play{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.9);color:#12214a;font-size:13px}.wholesale-video-line{height:2px;background:rgba(255,255,255,.48);border-radius:99px;overflow:hidden}.wholesale-video-line i{display:block;width:31%;height:100%;background:#fff}.wholesale-video-foot{position:relative;z-index:1;margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:22px;color:#9aa3bd;font:800 13px/1.4 Manrope,sans-serif}.wholesale-video-foot span:first-child{color:#6254d9;letter-spacing:.22em;text-transform:uppercase}.wholesale-video-foot p{margin:0;flex:1;font:650 15px/1.5 "DM Sans",sans-serif;color:#9aa3bd}.wholesale-video-foot a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#12214a;font-weight:900;letter-spacing:.12em;text-transform:uppercase}.wholesale-video-foot a b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(98,84,217,.08);color:#6254d9}html[lang="fr"] .wholesale-video-section .lang-en{display:none!important}html[lang="fr"] .wholesale-video-section .lang-fr{display:inline!important}@media(max-width:1040px){.wholesale-video-head{grid-template-columns:1fr}.wholesale-video-note{padding-left:0}.wholesale-video-note:before{display:none}.wholesale-video-foot{align-items:flex-start;flex-direction:column}}@media(max-width:680px){.wholesale-video-section{padding:56px 0 72px}.wholesale-video-shell{padding:0 12px!important}.wholesale-video-title{font-size:42px}.wholesale-video-player{min-height:330px}.wholesale-video-overlay{grid-template-columns:auto auto}.wholesale-video-line{grid-column:1/-1}.wholesale-video-icons{display:none}}
     `);
     oldSection.outerHTML = `
-      <section class="wholesale-video-section section" aria-label="Wholesale video story"><div class="wrap wholesale-video-shell"><div class="wholesale-video-head"><div><span class="eyebrow light"><span class="lang-en">Wholesale, made simple</span><span class="lang-fr">Wholesale simplifié</span></span><h2 class="wholesale-video-title"><span class="lang-en">From our warehouse to your business.</span><span class="lang-fr">De notre entrepôt à votre commerce.</span></h2></div><p class="wholesale-video-note"><span class="lang-en">Quality products, reliable supply and a team that makes wholesale simple.</span><span class="lang-fr">Des produits de qualité, un approvisionnement fiable et une équipe pour simplifier vos commandes.</span></p></div><a class="wholesale-video-player" href="contact.html" aria-label="Watch Shama wholesale story"><video data-wholesale-video autoplay muted loop playsinline preload="metadata"></video><span class="wholesale-video-play">▶</span><span class="wholesale-video-overlay"><i class="mini-play">▶</i><b>0:00 / 1:28</b><span class="wholesale-video-line"><i></i></span><span class="wholesale-video-icons">♬ ⛶</span></span></a><div class="wholesale-video-foot"><span><span class="lang-en">A closer look at Shama</span><span class="lang-fr">Un aperçu de Shama</span></span><p><span class="lang-en">Real products. Real people. A simpler way to wholesale.</span><span class="lang-fr">Des produits réels. Une équipe présente. Une façon plus simple de commander.</span></p><a href="contact.html"><span class="lang-en">Watch our story</span><span class="lang-fr">Voir notre histoire</span> <b>→</b></a></div></div></section>`;
-    playVideo(setVideo(document.querySelector('[data-wholesale-video]'), wholesaleVideo));
+      <section class="wholesale-video-section section" aria-label="Wholesale video story"><div class="wrap wholesale-video-shell"><div class="wholesale-video-head"><div><span class="eyebrow light"><span class="lang-en">Wholesale, made simple</span><span class="lang-fr">Wholesale simplifié</span></span><h2 class="wholesale-video-title"><span class="lang-en">From our warehouse to your business.</span><span class="lang-fr">De notre entrepôt à votre commerce.</span></h2></div><p class="wholesale-video-note"><span class="lang-en">Quality products, reliable supply and a team that makes wholesale simple.</span><span class="lang-fr">Des produits de qualité, un approvisionnement fiable et une équipe pour simplifier vos commandes.</span></p></div><a class="wholesale-video-player" href="contact.html" aria-label="Watch Shama wholesale story"><video data-wholesale-video muted loop playsinline preload="none"></video><span class="wholesale-video-play">▶</span><span class="wholesale-video-overlay"><i class="mini-play">▶</i><b>0:00 / 1:28</b><span class="wholesale-video-line"><i></i></span><span class="wholesale-video-icons">♬ ⛶</span></span></a><div class="wholesale-video-foot"><span><span class="lang-en">A closer look at Shama</span><span class="lang-fr">Un aperçu de Shama</span></span><p><span class="lang-en">Real products. Real people. A simpler way to wholesale.</span><span class="lang-fr">Des produits réels. Une équipe présente. Une façon plus simple de commander.</span></p><a href="contact.html"><span class="lang-en">Watch our story</span><span class="lang-fr">Voir notre histoire</span> <b>→</b></a></div></div></section>`;
+    lazyLoopVideo(document.querySelector('[data-wholesale-video]'), wholesaleVideo);
   }
 
   function partnerCards(items) {
@@ -350,7 +383,9 @@
       </section>`;
   }
 
-  setupHeroPanels();
+  // The current home banner slider owns the static hero. Do not mount a
+  // second set of handlers or controls on the same image-only wall.
+  if (!hero?.querySelector('[data-theme="banner-1"]')) setupHeroPanels();
   setupCategoryReels();
   setupStoryVideoSection();
   setupFounderStory();

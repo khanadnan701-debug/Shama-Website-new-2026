@@ -44,10 +44,10 @@ const UPSTREAM_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36'
 };
 
-const PREPAINT_HEAD = `<style id="shama-prepaint">html{background:#fffdf8}html:not(.shama-ready) body{opacity:0!important;visibility:hidden!important}html.shama-ready body{opacity:1!important;visibility:visible!important;transition:opacity .14s ease}@media(prefers-reduced-motion:reduce){html.shama-ready body{transition:none}}</style><script id="shama-prepaint-script">(()=>{let done=false;const reveal=()=>{if(done)return;done=true;requestAnimationFrame(()=>requestAnimationFrame(()=>document.documentElement.classList.add('shama-ready')))};window.addEventListener('load',()=>setTimeout(reveal,45),{once:true});setTimeout(reveal,2200)})();</script>`;
+const PREPAINT_HEAD = `<style id="shama-prepaint">html{background:#fffdf8}</style><script id="shama-prepaint-script">document.documentElement.classList.add('shama-ready');</script>`;
 const MOBILE_NAV_CRITICAL_HEAD = `<style id="shama-mobile-nav-critical">@media(max-width:920px){#site-header .nav-shell>.navlinks,#site-header .nav-shell>.navlinks.open,#site-header .nav-shell>.navlinks.mobile-nav-open{display:none!important;width:0!important;height:0!important;min-width:0!important;min-height:0!important;max-width:0!important;max-height:0!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;background:transparent!important;overflow:hidden!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}#site-header .mega-menu{display:none!important}#site-header,#site-header .header,#site-header .nav-shell{margin-bottom:0!important}.mobile-toggle{pointer-events:auto!important;touch-action:manipulation!important}}</style>`;
 const GLOBAL_MOBILE_NAV = `<script id="shama-global-mobile-nav" src="/mobile-nav-20260912-v3.js?v=20261020-shama-order2" defer></script>`;
-const GLOBAL_HEADER_CONTROLS = `<script id="shama-global-header-controls" src="/header-controls-fix-20260912.js?v=20260922-2" defer></script>`;
+const GLOBAL_HEADER_CONTROLS = `<script id="shama-global-header-controls" src="/header-controls-fix-20260912.js?v=20261202-speed1" defer></script>`;
 const GLOBAL_MEGA_MENU_HOVER = `<script id="shama-global-mega-menu-hover" src="/mega-menu-hover-fix-20260917.js?v=20260917-1" defer></script>`;
 const GLOBAL_MEGA_MENU_THUMBNAILS = `<script id="shama-global-mega-menu-thumbnails" src="/mega-menu-thumbnails-20261003.js?v=20261005-wines1" defer></script>`;
 const GLOBAL_PRODUCT_SEARCH_JS = `<script id="shama-global-product-search" src="/header-product-search-20261002.js?v=20261002-1" defer></script>`;
@@ -224,9 +224,11 @@ const items=[
 ["Bakery","bakery.html","/assets/cloudinary-shama/bakery/cake-rusk-coconut-750g-ac4d5d28489c.webp"]
 ];
 section.classList.add("category-images-only");
-const head=section.querySelector(".reels-head");if(head){head.innerHTML='<div><span class="eyebrow">Catalogue categories</span><h2>Explore every<br>Shama range.</h2></div><p>Product images only. Click any category to open its full collection.</p>'}
 const track=section.querySelector(".reels-track");if(!track)return;
+if(track.dataset.shamaStaticReady==="1"&&track.childElementCount===items.length&&track.querySelectorAll(":scope > .reel-static .reel-media > img").length===items.length)return;
+const head=section.querySelector(".reels-head");if(head){head.innerHTML='<div><span class="eyebrow">Catalogue categories</span><h2>Explore every<br>Shama range.</h2></div><p>Product images only. Click any category to open its full collection.</p>'}
 track.innerHTML=items.map((x,i)=>'<a class="reel-card reel-static" href="'+x[1]+'" aria-label="Open '+x[0]+' catalogue"><span class="reel-media" style="--tile-bg:url(&quot;'+x[2]+'&quot;)"><img src="'+x[2]+'" alt="'+x[0]+'" loading="'+(i<6?'eager':'lazy')+'" decoding="async"></span><span class="reel-number">'+String(i+1).padStart(2,'0')+'</span><span class="reel-copy"><small>Shama range</small><strong>'+x[0]+'</strong><em>Open catalogue ↗</em></span></a>').join("");
+track.dataset.shamaStaticReady="1";
 section.querySelectorAll("video").forEach(v=>{try{v.pause()}catch(e){}v.remove()});
 };
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run,{once:true});else run();
@@ -282,7 +284,7 @@ async function fetchVideo(request, sources) {
   });
 }
 
-async function withFreshHeaders(response) {
+async function withFreshHeaders(response, requestUrl) {
   const headers = new Headers(response.headers);
   const type = (headers.get('Content-Type') || '').toLowerCase();
   const isHtml = type.includes('text/html');
@@ -297,6 +299,11 @@ async function withFreshHeaders(response) {
     headers.set('Cloudflare-CDN-Cache-Control', 'no-cache');
     headers.set('Pragma', 'no-cache');
     headers.set('Expires', '0');
+  } else if (response.ok && requestUrl.searchParams.has('v') && (isStaticText || type.startsWith('image/'))) {
+    // Versioned assets are safe to reuse on normal navigation; HTML is always fresh.
+    headers.set('Cache-Control', 'public, max-age=300, must-revalidate');
+    headers.set('CDN-Cache-Control', 'public, max-age=300');
+    headers.set('Cloudflare-CDN-Cache-Control', 'public, max-age=300');
   } else if (isStaticText) {
     headers.set('Cache-Control', 'no-cache, must-revalidate, max-age=0');
     headers.set('CDN-Cache-Control', 'public, max-age=120');
@@ -304,7 +311,7 @@ async function withFreshHeaders(response) {
   }
 
   headers.delete('Clear-Site-Data');
-  headers.set('X-Shama-Release', '20261007-sitemap-direct-serve-fix');
+  headers.set('X-Shama-Release', '20261202-speed1');
 
   let body = response.body;
 
@@ -436,6 +443,6 @@ export default {
     }
 
     const assetResponse = await env.ASSETS.fetch(request);
-    return withFreshHeaders(assetResponse);
+    return withFreshHeaders(assetResponse, url);
   }
 };
