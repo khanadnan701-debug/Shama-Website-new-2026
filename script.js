@@ -1566,55 +1566,55 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     "category": "beverages",
     "title": "Shezan Chausna Mango Juice Drink",
     "pack": "19181 - 225ml bottle",
-    "image": "/assets/beverages/shezan-chausna-mango-juice-drink-225ml-bottle-light.webp"
+    "image": "/assets/beverages/shezan-chausna-mango-juice-drink-225ml-bottle.webp?v=20261203-approved-b5609e4"
   },
   {
     "category": "beverages",
     "title": "Shezan Happy Farms Mango Juice Drink",
     "pack": "19178 - 1L tetra",
-    "image": "/assets/beverages/shezan-happy-farms-mango-juice-drink-1l-tetra-light.webp"
+    "image": "/assets/beverages/shezan-happy-farms-mango-juice-drink-1l-tetra.webp?v=20261203-approved-b5609e4"
   },
   {
     "category": "beverages",
     "title": "Shezan Mango Juice Drink",
     "pack": "19182 - 225ml bottle",
-    "image": "/assets/beverages/shezan-mango-juice-drink-225ml-bottle-light.webp"
+    "image": "/assets/beverages/shezan-mango-juice-drink-225ml-bottle.webp?v=20261203-approved-b5609e4"
   },
   {
     "category": "beverages",
     "title": "Shezan Lychee Juice Drink",
     "pack": "19183 - 225ml bottle",
-    "image": "/assets/beverages/shezan-lychee-juice-drink-225ml-bottle-light.webp"
+    "image": "/assets/beverages/shezan-lychee-juice-drink-225ml-bottle.webp?v=20261203-approved-b5609e4"
   },
   {
     "category": "beverages",
     "title": "Shezan Mango Juice Drink",
     "pack": "19175 - 1L tetra",
-    "image": "/assets/beverages/shezan-mango-juice-drink-1l-tetra-light.webp"
+    "image": "/assets/beverages/shezan-mango-juice-drink-1l-tetra.webp?v=20261203-approved-b5609e4"
   },
   {
     "category": "beverages",
     "title": "Shezan Mango Juice Drink",
     "pack": "19179 - 250ml tetra",
-    "image": "/assets/beverages/shezan-mango-juice-drink-250ml-tetra-light.webp"
+    "image": "/assets/beverages/shezan-mango-juice-drink-250ml-tetra.webp?v=20261203-approved-b5609e4"
   },
   {
     "category": "beverages",
     "title": "Shezan Apple Juice Drink",
     "pack": "19176 - 1L tetra",
-    "image": "/assets/beverages/shezan-apple-juice-drink-1l-tetra-light.webp"
+    "image": "/assets/beverages/shezan-apple-juice-drink-1l-tetra.webp?v=20261203-approved-b5609e4"
   },
   {
     "category": "beverages",
     "title": "Shezan Fruit Punch Juice Drink",
     "pack": "19177 - 1L tetra",
-    "image": "/assets/beverages/shezan-fruit-punch-juice-drink-1l-tetra-light.webp"
+    "image": "/assets/beverages/shezan-fruit-punch-juice-drink-1l-tetra.webp?v=20261203-approved-b5609e4"
   },
   {
     "category": "beverages",
     "title": "Shezan Fruit Punch Juice Drink",
     "pack": "19180 - 250ml tetra",
-    "image": "/assets/beverages/shezan-fruit-punch-juice-drink-250ml-tetra-light.webp"
+    "image": "/assets/beverages/shezan-fruit-punch-juice-drink-250ml-tetra.webp?v=20261203-approved-b5609e4"
   },
   {
     "category": "beverages",

@@ -86,9 +86,6 @@ jobs:
           fi
           bash .github/scripts/prepare-rose-syrups.sh dist
 
-      - name: Prepare nine light-background Shezan photos
-        run: bash .github/scripts/prepare-shezan-juices.sh dist
-
       - name: Validate beverage images before deploy
         run: |
           node --check dist/script.js
