@@ -198,6 +198,15 @@ body[data-page="home"] .category-reels .reel-card{width:100%!important;max-width
 body[data-page="home"] .category-reels .reel-card>img{height:calc(100% - 54px)!important}
 body[data-page="home"] .category-reels .reel-copy{height:54px!important;padding:0 10px!important}
 }
+
+/* Restore category names beneath the full square artwork at every viewport. */
+body[data-page="home"] .category-reels.category-images-only .reels-track{align-items:start!important}
+body[data-page="home"] .category-reels.category-images-only .reel-card{display:flex!important;flex-direction:column!important;aspect-ratio:auto!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden!important}
+body[data-page="home"] .category-reels.category-images-only .reel-card>.reel-media{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:1/1!important;flex:0 0 auto!important}
+body[data-page="home"] .category-reels.category-images-only .reel-card>.reel-copy{position:relative!important;inset:auto!important;display:flex!important;visibility:visible!important;opacity:1!important;transform:none!important;flex:0 0 auto!important;width:100%!important;height:auto!important;min-height:56px!important;max-height:none!important;box-sizing:border-box!important;padding:10px 12px!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;background:#172a55!important;color:white!important;z-index:6!important;border-radius:0!important}
+body[data-page="home"] .category-reels.category-images-only .reel-card>.reel-copy>strong{display:block!important;visibility:visible!important;opacity:1!important;transform:none!important;flex:1 1 auto!important;min-width:0!important;max-width:none!important;color:#fff!important;font:800 clamp(13px,1.3vw,17px)/1.25 Manrope,Arial,sans-serif!important;white-space:normal!important;text-shadow:none!important}
+body[data-page="home"] .category-reels.category-images-only .reel-card>.reel-copy>em{display:inline-flex!important;visibility:visible!important;opacity:1!important;transform:none!important;flex:0 0 auto!important;max-width:none!important;font:700 9px/1.2 Manrope,Arial,sans-serif!important;background:#fff!important;color:#172a55!important;padding:8px!important;white-space:nowrap!important}
+@media(max-width:700px){body[data-page="home"] .category-reels.category-images-only .reel-card>.reel-copy{min-height:56px!important;padding:8px!important;flex-wrap:wrap!important}body[data-page="home"] .category-reels.category-images-only .reel-card>.reel-copy>strong{font-size:13px!important;flex-basis:100%!important}body[data-page="home"] .category-reels.category-images-only .reel-card>.reel-copy>em{font-size:8px!important;padding:5px 7px!important}}
 </style>
 <script id="shama-home-static-categories-script">
 (()=>{const run=()=>{if(document.body?.dataset.page!=="home")return;
@@ -313,7 +322,7 @@ async function withFreshHeaders(response, requestUrl) {
   }
 
   headers.delete('Clear-Site-Data');
-  headers.set('X-Shama-Release', '20261204-menu-align1');
+  headers.set('X-Shama-Release', '20261204-category-labels1');
 
   let body = response.body;
 
