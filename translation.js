@@ -204,6 +204,7 @@
     'Selected product': 'Produit sélectionné',
     'Contact us for available pack sizes': 'Contactez-nous pour les formats disponibles',
     'Wholesale supply': 'Approvisionnement en gros',
+    'Add': 'Ajouter',
     'Add to bulk order': 'Ajouter à la commande en gros',
     'Product index': 'Index des produits',
     'Pack details': 'Détails du conditionnement',

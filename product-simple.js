@@ -9,7 +9,7 @@
     style = document.createElement('link');
     style.id = 'product-simple-style';
     style.rel = 'stylesheet';
-    style.href = 'product-simple.css?v=20261020-frozen-lifestyle-nocrop1';
+    style.href = 'product-simple.css?v=20261204-compact-card1';
     document.head.appendChild(style);
   }
 
@@ -391,7 +391,7 @@
           <div class="simple-product-meta">Shama ${escapeHtml(category.name)}</div>
           <h3>${escapeHtml(item.title)}</h3>
           <p>${escapeHtml(cleanPack(item.pack))}</p>
-          <button class="bulk-buy simple-product-btn" type="button" data-product="${escapeHtml(item.title)}" data-pack="${escapeHtml(item.pack || '')}"><span>Add to bulk order</span><b>+</b></button>
+          <button class="bulk-buy simple-product-btn" type="button" data-product="${escapeHtml(item.title)}" data-pack="${escapeHtml(item.pack || '')}" aria-label="Add to bulk order"><span>Add</span><b aria-hidden="true">+</b></button>
         </div>
       </article>`).join('');
 

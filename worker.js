@@ -388,7 +388,7 @@ async function withFreshHeaders(response, requestUrl) {
   }
 
   headers.delete('Clear-Site-Data');
-  headers.set('X-Shama-Release', '20261204-premium-copy1');
+  headers.set('X-Shama-Release', '20261204-compact-card1');
 
   let body = response.body;
 
@@ -420,18 +420,18 @@ async function withFreshHeaders(response, requestUrl) {
       const simple = /<script\b[^>]*\bsrc=["'](?:\/)?product-simple\.js(?:\?[^"']*)?["']/i.test(html);
       const ready = simple ? '<script>document.documentElement.dataset.shamaSimpleCatalogue="1";</script>' : '';
       if (simple && !html.includes('id="product-simple-style"') && !html.includes("id='product-simple-style'")) {
-        html = html.replace(/<\/head>/i, '<link id="product-simple-style" rel="stylesheet" href="/product-simple.css?v=20261204-premium-copy1"></head>');
+        html = html.replace(/<\/head>/i, '<link id="product-simple-style" rel="stylesheet" href="/product-simple.css?v=20261204-compact-card1"></head>');
       }
-      if (simple) html = html.replace(/(product-simple\.css)(?:\?v=[^"'<>\s]+)?/gi, '$1?v=20261204-premium-copy1');
+      if (simple) html = html.replace(/(product-simple\.css)(?:\?v=[^"'<>\s]+)?/gi, '$1?v=20261204-compact-card1');
 
       if (!html.includes('id="shama-header-critical-20261203"')) html = html.replace(/<\/head>/i, '<link rel="preload" as="image" href="/assets/shama-logo.png?v=20261203-header2">'+early+SHAMA_HEADER_CRITICAL+ready+'</head>');
-      html = html.replace(/(<script\b[^>]*\bsrc=["'](?:\/)?script\.js)(?:\?[^"']*)?(["'])/gi, '$1?v=20261204-legal1$2');
-      html = html.replace(/(<script\b[^>]*\bsrc=["'](?:\/)?translation\.js)(?:\?[^"']*)?(["'])/gi, '$1?v=20261204-legal1$2');
+      html = html.replace(/(<script\b[^>]*\bsrc=["'](?:\/)?script\.js)(?:\?[^"']*)?(["'])/gi, '$1?v=20261204-compact-card1$2');
+      html = html.replace(/(<script\b[^>]*\bsrc=["'](?:\/)?translation\.js)(?:\?[^"']*)?(["'])/gi, '$1?v=20261204-compact-card1$2');
       html = html.replace(/(footer-premium-20261020\.css)(?:\?v=[^"'<>\s]+)?/gi, '$1?v=20261204-legal1');
     }
 
     // Force the latest product detail/lightbox build on every catalogue page.
-    html = html.replace(/product-simple\.js(?:\?v=[^"'<>\s]+)?/gi, 'product-simple.js?v=20261003-nocrop1');
+    html = html.replace(/product-simple\.js(?:\?v=[^"'<>\s]+)?/gi, 'product-simple.js?v=20261204-compact-card1');
     const scripts = [];
     if (!html.includes('id="shama-global-mobile-nav"')) scripts.push(GLOBAL_MOBILE_NAV);
     if (!html.includes('id="shama-global-header-controls"')) scripts.push(GLOBAL_HEADER_CONTROLS);
