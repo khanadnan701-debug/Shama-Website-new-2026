@@ -282,6 +282,7 @@
     const mobile = window.matchMedia(`(max-width:${BREAKPOINT}px)`).matches;
     const mode = mobile ? 'mobile' : 'desktop';
     const brand = findBrand(nav);
+    const desktopTools = nav.querySelector(':scope > .shama-desktop-tools');
     const actions = getOrCreateMobileActions(nav);
     const toggle = nav.querySelector('.mobile-toggle') || document.querySelector('#site-header .mobile-toggle');
 
@@ -293,7 +294,7 @@
         if (!correctlyPlaced) lockMobileOrder(nav, brand, actions, switcher, toggle);
         return true;
       }
-      if (switcher.parentElement?.classList.contains('navlinks')) return true;
+      if (desktopTools ? switcher.parentElement === desktopTools : switcher.parentElement?.classList.contains('navlinks')) return true;
     }
 
     if (mobile) {
@@ -301,7 +302,9 @@
     } else {
       clearMobileInlineOrder(nav, brand, actions);
       const navlinks = nav.querySelector(':scope > .navlinks');
-      if (navlinks) {
+      if (desktopTools) {
+        if (switcher.parentElement !== desktopTools) desktopTools.prepend(switcher);
+      } else if (navlinks) {
         const contact = [...navlinks.children].find(el => el.matches?.('a[href*="contact"]'));
         if (contact) contact.insertAdjacentElement('afterend', switcher);
         else navlinks.appendChild(switcher);

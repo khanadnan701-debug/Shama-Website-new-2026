@@ -123,7 +123,7 @@ function makeButton(id){
 function mountButtons(){
  injectStyles();buildRoot();
  const nav=document.querySelector('#site-header .nav-shell');if(!nav)return false;
- const navlinks=nav.querySelector(':scope > .navlinks');
+ const navlinks=nav.querySelector(':scope > .shama-desktop-tools')||nav.querySelector(':scope > .navlinks');
  if(navlinks&&!document.getElementById(DESKTOP_ID)){
   const b=makeButton(DESKTOP_ID),lang=navlinks.querySelector('#shama-language-switch');
   if(lang)navlinks.insertBefore(b,lang);else navlinks.appendChild(b);
