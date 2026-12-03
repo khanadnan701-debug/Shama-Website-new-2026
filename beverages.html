@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Beverages | Shama</title><link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=20260915-1"><link rel="shortcut icon" type="image/png" href="favicon.png?v=20260915-1"><link rel="apple-touch-icon" href="favicon.png?v=20260915-1"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="rice-category-groups-20260924.css?v=20260924-3"><link rel="stylesheet" href="catalogue-brand-groups-20260928.css?v=20260928-1"><link id="shama-product-details-css" rel="stylesheet" href="product-details-20260922.css?v=20260922-clickfix3"><style id="beverage-rose-syrup-balanced-size">
 /* Balance product-bottle proportions in the two Rose Syrup cards only.
-   The light-background photos are already cropped to matching square framing. */
+   The user-supplied photos are already cropped to matching square framing. */
 /* Match the approved TG Kiat framing; keep the Rooh Afza cap visible. */
-body[data-page="product"][data-category="beverages"] #page-content .simple-product-card .simple-product-media img[src*="rooh-afza-rose-syrup-800ml-light.webp" i] {
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card .simple-product-media img[src*="rooh-afza-rose-syrup-800ml.webp" i] {
   display:block!important;
   width:100%!important;
   height:100%!important;
@@ -13,7 +13,7 @@ body[data-page="product"][data-category="beverages"] #page-content .simple-produ
   transform:none!important;
   transform-origin:center center!important;
 }
-body[data-page="product"][data-category="beverages"] #page-content .simple-product-card .simple-product-media img[src*="tg-kiat-rose-syrup-750ml-light.webp" i] {
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card .simple-product-media img[src*="tg-kiat-rose-syrup-750ml.webp" i] {
   display:block!important;
   width:100%!important;
   height:100%!important;
@@ -85,4 +85,32 @@ body[data-page="product"][data-category="beverages"] #page-content .simple-produ
 body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="shezan"] .simple-product-media img {
   display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;padding:0!important;margin:0!important;object-fit:cover!important;object-position:center!important;transform:none!important;
 }
-</style></head><body data-page="product" data-category="beverages"><div id="site-header"></div><main id="page-content"></main><div id="site-footer"></div><script src="script.js?v=20261203-shezan-approved1"></script><script src="brand-categories-20260912.js?v=20261202-watermelon1"></script><script src="beverage-images-20260912.js?v=20261203-falooda8"></script><script src="product-simple.js?v=20260922-all-details4"></script><script src="beverages-category-groups-20260928.js?v=20261202-beach2"></script><script src="category-product-hero-video.js?v=20261002-static1"></script><script src="translation.js?v=20260909-safe1" defer></script><script id="shama-product-details-js" src="product-details-20260922.js?v=20260922-clickfix3"></script></body></html>
+</style><style id="basil-bottle-balanced-20261203">
+/* Match bottle height at approximately 90% of the square card, using the
+   original beach photos. Only card framing changes; zoom/details stay original. */
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media {
+  aspect-ratio:1/1!important;height:auto!important;padding:0!important;overflow:hidden!important;
+}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-"] {
+  display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;padding:0!important;margin:0!important;object-fit:cover!important;object-position:center!important;
+  transform:translate(var(--basil-x,0%),var(--basil-y,0%)) scale(var(--basil-zoom,1))!important;
+  transform-origin:center center!important;
+}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-cocktail.webp"]{--basil-zoom:1.135;--basil-x:-0.7%;--basil-y:3.8%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-lychee.webp"]{--basil-zoom:1.045;--basil-x:1.4%;--basil-y:-1%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-lemon.webp"]{--basil-zoom:1.1;--basil-x:0%;--basil-y:3.3%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-pineapple.webp"]{--basil-zoom:1.29;--basil-x:0.5%;--basil-y:5.3%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-mango.webp"]{--basil-zoom:1.24;--basil-x:0%;--basil-y:7.1%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-passion.webp"]{--basil-zoom:1.155;--basil-x:0%;--basil-y:6.3%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-watermelon.webp"]{--basil-zoom:1;--basil-x:0%;--basil-y:0%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-pomegranate.webp"]{--basil-zoom:1.18;--basil-x:0%;--basil-y:5.8%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-strawberry.webp"]{--basil-zoom:1.08;--basil-x:0%;--basil-y:1.6%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="basil-seed"] .simple-product-media img[src*="shama-basil-seed-drink-melon.webp"]{--basil-zoom:1.14;--basil-x:0%;--basil-y:2.8%;}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card[data-beverage-group="syrups"] .simple-product-media,
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card .simple-product-media:has(img[src*="alokozai-250-ml-x24.webp"]) {
+  aspect-ratio:1/1!important;height:auto!important;padding:0!important;overflow:hidden!important;
+}
+body[data-page="product"][data-category="beverages"] #page-content .simple-product-card .simple-product-media img[src*="alokozai-250-ml-x24.webp"] {
+  display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;padding:0!important;margin:0!important;object-fit:cover!important;object-position:center!important;transform:none!important;
+}
+</style></head><body data-page="product" data-category="beverages"><div id="site-header"></div><main id="page-content"></main><div id="site-footer"></div><script src="script.js?v=20261203-basil-zoom-approved1"></script><script src="brand-categories-20260912.js?v=20261202-watermelon1"></script><script src="beverage-images-20260912.js?v=20261203-falooda8"></script><script src="product-simple.js?v=20260922-all-details4"></script><script src="beverages-category-groups-20260928.js?v=20261202-beach2"></script><script src="category-product-hero-video.js?v=20261002-static1"></script><script src="translation.js?v=20260909-safe1" defer></script><script id="shama-product-details-js" src="product-details-20260922.js?v=20260922-clickfix3"></script></body></html>
