@@ -9,19 +9,95 @@
     style = document.createElement('link');
     style.id = 'product-simple-style';
     style.rel = 'stylesheet';
-    style.href = 'product-simple.css?v=20261204-catalogue-portrait1';
+    style.href = 'product-simple.css?v=20261204-fullbleed-fit2';
     document.head.appendChild(style);
   }
 
-  // Landscape lifestyle images use one equal-height presentation; portrait and
-  // extra-wide product packaging remains fully visible with object-fit: contain.
+  // Measure simple isolated packs using a small canvas, not a second image
+  // download. Lifestyle photos with complex backgrounds use safe framing.
+  let photoCanvas;
+  function isolatedPackBounds(image) {
+    try {
+      const url = new URL(image.currentSrc || image.src, location.href);
+      if (url.origin !== location.origin && url.protocol !== 'data:') return null;
+      const n=64;
+      photoCanvas=photoCanvas||document.createElement('canvas');
+      photoCanvas.width=n;photoCanvas.height=n;
+      const ctx=photoCanvas.getContext('2d',{willReadFrequently:true});
+      if(!ctx)return null;
+      ctx.clearRect(0,0,n,n);
+      ctx.drawImage(image,0,0,n,n);
+      const pixels=ctx.getImageData(0,0,n,n).data;
+      function bg(i){
+        const r=pixels[i],g=pixels[i+1],b=pixels[i+2],a=pixels[i+3];
+        return a<24 || (Math.min(r,g,b)>233 && Math.max(r,g,b)-Math.min(r,g,b)<22);
+      }
+      let edge=0,white=0,rs=0,gs=0,bs=0,count=0;
+      for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+        if(x>1&&x<n-2&&y>1&&y<n-2)continue;
+        const i=(y*n+x)*4;edge++;
+        if(bg(i)){
+          white++;
+          if(pixels[i+3]>230){rs+=pixels[i];gs+=pixels[i+1];bs+=pixels[i+2];count++}
+        }
+      }
+      if(white/edge<.95)return null;
+      let l=n,t=n,r=-1,b=-1,area=0;
+      for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+        const i=(y*n+x)*4;if(bg(i))continue;
+        l=Math.min(l,x);r=Math.max(r,x);t=Math.min(t,y);b=Math.max(b,y);area++;
+      }
+      if(area<n*n*.035||r-l<8||b-t<8)return null;
+      l=Math.max(0,l-2);t=Math.max(0,t-2);r=Math.min(n,r+3);b=Math.min(n,b+3);
+      return {l:l/n,t:t/n,r:r/n,b:b/n,bg:count?'rgb('+Math.round(rs/count)+','+Math.round(gs/count)+','+Math.round(bs/count)+')':'#fff'};
+    } catch(_){return null}
+  }
+
   function normalizeProductCardImage(image) {
     if (!image || !image.naturalWidth || !image.naturalHeight) return;
     const media = image.closest('.simple-product-media');
     if (!media) return;
-    const ratio = image.naturalWidth / image.naturalHeight;
-    media.classList.toggle('is-uniform-landscape', ratio > 1.12 && ratio <= 1.55);
-    media.classList.toggle('is-catalogue-contain', ratio > 1.12 || ratio < 0.72);
+    const ratio=image.naturalWidth/image.naturalHeight;
+    const src=image.currentSrc||image.src;
+    media.classList.toggle('is-uniform-landscape',ratio>1.12&&ratio<=1.55);
+    // Preserve the previously approved, individually tuned Falooda/Basil Seed
+    // bottle crops. They already occupy a shared full-bleed portrait window.
+    if(document.body.dataset.category==='beverages'&&/falooda|shama-basil-seed-drink-/i.test(src)){
+      media.classList.remove('shama-photo-balanced','shama-photo-backdrop','shama-photo-isolated');
+      return;
+    }
+    const signature=src+'|'+image.naturalWidth+'x'+image.naturalHeight;
+    if(media.dataset.shamaPhotoFit===signature&&media.classList.contains('shama-photo-balanced'))return;
+    media.dataset.shamaPhotoFit=signature;
+    media.classList.add('shama-photo-balanced');
+    media.classList.remove('shama-photo-backdrop','shama-photo-isolated','is-catalogue-contain');
+    media.style.setProperty('--shama-photo','url('+JSON.stringify(src)+')');
+    let fit='cover',scale=1.035,x=0,y=0;
+    const bounds=isolatedPackBounds(image);
+    if(bounds){
+      // Scale the measured pack to approximately 88% of the usable frame.
+      const frame=.8,fw=Math.min(1,ratio/frame),fh=Math.min(1,frame/ratio);
+      const bw=(bounds.r-bounds.l)*fw,bh=(bounds.b-bounds.t)*fh;
+      scale=Math.max(1,Math.min(2.2,.88/Math.max(bw,bh)));
+      // Do not shift if the pack is already full-size: avoid clipping labels.
+      if(scale>1.001){
+        x=-((bounds.r+bounds.l)/2-.5)*fw*scale*100;
+        y=-((bounds.b+bounds.t)/2-.5)*fh*scale*100;
+      }
+      fit='contain';
+      media.style.setProperty('--shama-bg',bounds.bg);
+      media.classList.add('shama-photo-isolated');
+    } else if(ratio>1.12||ratio<.72||
+      (document.body.dataset.category==='frozen'&&/-lifestyle-20261020\.webp/i.test(src))){
+      // Wide packaging is not stretched or chopped off just to fill the frame.
+      // An edge-to-edge extension of the same image fills its unused area.
+      fit='contain';scale=1;
+      media.classList.add('shama-photo-backdrop');
+    }
+    media.style.setProperty('--shama-fit',fit);
+    media.style.setProperty('--shama-scale',String(scale));
+    media.style.setProperty('--shama-x',x.toFixed(3)+'%');
+    media.style.setProperty('--shama-y',y.toFixed(3)+'%');
   }
 
   // Capture lazy image loads, including product grids rebuilt by category scripts.
@@ -31,6 +107,16 @@
       normalizeProductCardImage(image);
     }
   }, true);
+
+  function refreshLoadedCardPhotos(){
+    document.querySelectorAll('.simple-product-media img').forEach(image=>{
+      if(image.complete&&image.naturalWidth)normalizeProductCardImage(image);
+    });
+  }
+  document.addEventListener('shama:product-simple-rendered',refreshLoadedCardPhotos);
+  document.addEventListener('shama:product-images-updated',refreshLoadedCardPhotos);
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',refreshLoadedCardPhotos,{once:true});
+  else refreshLoadedCardPhotos();
 
   if (!document.querySelector('#product-zoom-force-style')) {
     const forceStyle = document.createElement('style');

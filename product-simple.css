@@ -162,38 +162,48 @@ body[data-page="product"] #page-content .simple-product-grid .simple-product-car
  body[data-page="product"] #page-content .simple-product-grid .simple-product-card>.simple-product-content>p{font-size:13px!important}
 }
 
-/* Shared 4:5 catalogue image windows, matching the approved Falooda tiles.
-   Beverage-specific framing remains in beverages.html. Preserve the image
-   files, catalogue filters, and compact product caption layout. */
-body[data-page="product"]:not([data-category="beverages"]) #page-content .simple-product-grid .simple-product-card>.simple-product-media{
+
+/* Unified catalogue full-bleed 4:5 thumbnails. Source photos, product details
+   and the zoom/lightbox images are untouched. */
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media{
   box-sizing:border-box!important;
-  display:block!important;position:relative!important;
+  display:block!important;position:relative!important;isolation:isolate!important;
   aspect-ratio:4/5!important;height:auto!important;min-height:0!important;max-height:none!important;
   width:calc(100% - 24px)!important;max-width:calc(100% - 24px)!important;
   margin:12px!important;padding:0!important;flex:0 0 auto!important;overflow:hidden!important;
+  border:0!important;background:#f6f2eb!important;
 }
-body[data-page="product"]:not([data-category="beverages"]) #page-content .simple-product-grid .simple-product-card>.simple-product-media>img,
-body[data-page="product"]:not([data-category="beverages"]) #page-content .simple-product-grid .simple-product-card>.simple-product-media.is-uniform-landscape>img{
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media>img,
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media.is-uniform-landscape>img{
   display:block!important;position:absolute!important;inset:0!important;
   width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;
   margin:0!important;padding:0!important;object-fit:cover!important;
-  object-position:center!important;transform:none!important;
+  background:transparent!important;z-index:1!important;
 }
-/* Extra-wide or very tall source artwork and protected packaging views
-   retain the entire product rather than cutting off its edges. */
-body[data-page="product"]:not([data-category="beverages"]) #page-content .simple-product-grid .simple-product-card>.simple-product-media.is-catalogue-contain>img,
-body[data-page="product"]:not([data-category="beverages"]) #page-content .simple-product-grid .simple-product-card>.simple-product-media.is-uniform-landscape>img,
-body[data-page="product"]:not([data-category="beverages"]) #page-content .simple-product-grid .simple-product-card>.simple-product-media.is-landscape-media>img{
-  object-fit:contain!important;
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media.shama-photo-balanced>img,
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media.shama-photo-balanced.is-uniform-landscape>img,
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media.shama-photo-balanced.is-landscape-media>img{
+  object-fit:var(--shama-fit,cover)!important;object-position:center!important;
+  transform:translate(var(--shama-x,0%),var(--shama-y,0%)) scale(var(--shama-scale,1))!important;
+  transform-origin:center center!important;
 }
-body[data-page="product"][data-category="rice"] #page-content .simple-product-grid .simple-product-card>.simple-product-media>img,
-body[data-page="product"][data-category="frozen"] #page-content .simple-product-grid .simple-product-card>.simple-product-media>img[src*="-lifestyle-20261020.webp"]{
-  object-fit:contain!important;
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media.shama-photo-balanced.shama-photo-backdrop::before{
+  content:""!important;display:block!important;position:absolute!important;inset:-14px!important;
+  z-index:0!important;pointer-events:none!important;
+  background:var(--shama-photo) center/cover no-repeat!important;
+  filter:blur(13px)!important;transform:scale(1.06)!important;
+  opacity:1!important;
 }
-body[data-page="product"]:not([data-category="beverages"]) #page-content .simple-product-grid .simple-product-card>.simple-product-content{min-height:146px!important}
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media.shama-photo-balanced.shama-photo-isolated{
+  background:var(--shama-bg,#fff)!important;
+}
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media.shama-photo-balanced.shama-photo-isolated::before{content:none!important;display:none!important}
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media>.simple-product-index{z-index:2!important}
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media>.simple-zoom-hint{z-index:3!important}
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-content{min-height:146px!important}
 @media(max-width:640px){
-  body[data-page="product"]:not([data-category="beverages"]) #page-content .simple-product-grid .simple-product-card>.simple-product-media{
+  body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-media{
     width:calc(100% - 20px)!important;max-width:calc(100% - 20px)!important;margin:10px!important;
   }
-  body[data-page="product"]:not([data-category="beverages"]) #page-content .simple-product-grid .simple-product-card>.simple-product-content{min-height:138px!important}
+  body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-content{min-height:138px!important}
 }
