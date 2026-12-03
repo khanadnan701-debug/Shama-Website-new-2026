@@ -9,7 +9,7 @@
     style = document.createElement('link');
     style.id = 'product-simple-style';
     style.rel = 'stylesheet';
-    style.href = 'product-simple.css?v=20261204-fullbleed-fit2';
+    style.href = 'product-simple.css?v=20261204-menu-large1';
     document.head.appendChild(style);
   }
 

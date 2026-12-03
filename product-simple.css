@@ -207,3 +207,9 @@ body[data-page="product"][data-category] #page-content .simple-product-grid .sim
   }
   body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-content{min-height:138px!important}
 }
+
+/* Remove redundant brand-only line from product cards, not from product data. */
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-content{grid-template-rows:auto minmax(44px,1fr)!important;min-height:108px!important;row-gap:8px!important}
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-content>.simple-product-meta{display:none!important}
+body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-content>p,body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-content>.simple-product-btn{grid-row:2!important}
+@media(max-width:640px){body[data-page="product"][data-category] #page-content .simple-product-grid .simple-product-card>.simple-product-content{min-height:104px!important}}
