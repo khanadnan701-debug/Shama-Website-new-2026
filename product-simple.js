@@ -9,7 +9,7 @@
     style = document.createElement('link');
     style.id = 'product-simple-style';
     style.rel = 'stylesheet';
-    style.href = 'product-simple.css?v=20261204-compact-card1';
+    style.href = 'product-simple.css?v=20261204-catalogue-portrait1';
     document.head.appendChild(style);
   }
 
@@ -21,6 +21,7 @@
     if (!media) return;
     const ratio = image.naturalWidth / image.naturalHeight;
     media.classList.toggle('is-uniform-landscape', ratio > 1.12 && ratio <= 1.55);
+    media.classList.toggle('is-catalogue-contain', ratio > 1.12 || ratio < 0.72);
   }
 
   // Capture lazy image loads, including product grids rebuilt by category scripts.
