@@ -14,13 +14,13 @@
   "Shama Falooda Pista": "/assets/beverages/shama-falooda-pista.webp?v=20261202-beach2",
   "Shama Falooda Rabri": "/assets/beverages/shama-falooda-rabri.webp?v=20261202-beach2",
   "Shama Basil Seed Drink Cocktail": "/assets/beverages/shama-basil-seed-drink-cocktail.webp?v=20261202-basilcoco1",
-  "Shama Basil Seed Drink Pomegranate": "/assets/beverages/shama-basil-seed-drink-pomegranate.webp?v=20261202-basilcoco1",
+  "Shama Basil Seed Drink Pomegranate": "/assets/beverages/shama-basil-seed-drink-pomegranate-marble.webp?v=20261203-marble1",
   "Shama Basil Seed Drink Pineapple": "/assets/beverages/shama-basil-seed-drink-pineapple.webp?v=20261202-basilcoco1",
   "Shama Basil Seed Drink Mango": "/assets/beverages/shama-basil-seed-drink-mango.webp?v=20261202-basilcoco1",
   "Shama Basil Seed Drink Watermelon": "/assets/beverages/shama-basil-seed-drink-watermelon.webp?v=20261202-watermelon1",
   "Shama Basil Seed Drink Passion": "/assets/beverages/shama-basil-seed-drink-passion.webp?v=20261202-basilcoco1",
   "Shama Basil Seed Drink Lychee": "/assets/beverages/shama-basil-seed-drink-lychee.webp?v=20261202-basilcoco1",
-  "Shama Basil Seed Drink Strawberry": "/assets/beverages/shama-basil-seed-drink-strawberry.webp?v=20261202-basilcoco1",
+  "Shama Basil Seed Drink Strawberry": "/assets/beverages/shama-basil-seed-drink-strawberry-marble.webp?v=20261203-marble1",
   "Shama Basil Seed Drink Melon": "/assets/beverages/shama-basil-seed-drink-melon.webp?v=20261202-basilcoco1",
   "Shama Basil Seed Drink Lemon": "/assets/beverages/shama-basil-seed-drink-lemon.webp?v=20261202-basilcoco1"
 };

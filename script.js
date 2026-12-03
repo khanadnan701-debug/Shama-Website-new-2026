@@ -453,7 +453,7 @@ const productData = [
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Pomegranate",
         "pack":  "2479C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-pomegranate.webp?v=20261202-basilcoco1"
+        "image":  "/assets/beverages/shama-basil-seed-drink-pomegranate-marble.webp?v=20261203-marble1"
     },
     {
         "category":  "beverages",
@@ -489,7 +489,7 @@ const productData = [
         "category":  "beverages",
         "title":  "Shama Basil Seed Drink Strawberry",
         "pack":  "2462C - 290ml x 24",
-        "image":  "/assets/beverages/shama-basil-seed-drink-strawberry.webp?v=20261202-basilcoco1"
+        "image":  "/assets/beverages/shama-basil-seed-drink-strawberry-marble.webp?v=20261203-marble1"
     },
     {
         "category":  "misc",
@@ -1536,13 +1536,13 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     "category": "beverages",
     "title": "Shama Basil Seed Drink Pomegranate",
     "pack": "2479C - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-pomegranate.webp?v=20261202-basilcoco1"
+    "image": "/assets/beverages/shama-basil-seed-drink-pomegranate-marble.webp?v=20261203-marble1"
   },
   {
     "category": "beverages",
     "title": "Shama Basil Seed Drink Strawberry",
     "pack": "2462C - 290ml x 24",
-    "image": "/assets/beverages/shama-basil-seed-drink-strawberry.webp?v=20261202-basilcoco1"
+    "image": "/assets/beverages/shama-basil-seed-drink-strawberry-marble.webp?v=20261203-marble1"
   },
   {
     "category": "beverages",

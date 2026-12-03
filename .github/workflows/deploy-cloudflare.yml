@@ -78,6 +78,24 @@ jobs:
             rm -f dist/shama_falooda_upload_ready.zip
           fi
 
+      - name: Optimize approved Pomegranate and Strawberry photos
+        shell: bash
+        run: |
+          if ! command -v magick >/dev/null 2>&1 && ! command -v convert >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends imagemagick
+          fi
+          if command -v magick >/dev/null 2>&1; then im=(magick); else im=(convert); fi
+          for flavour in pomegranate strawberry; do
+            source="dist/assets/beverages/shama-basil-seed-drink-${flavour}.png"
+            target="dist/assets/beverages/shama-basil-seed-drink-${flavour}-marble.webp"
+            test -s "$source"
+            "${im[@]}" "$source" -resize 500x500 -strip -quality 90 "$target"
+            test "$("${im[@]}" "$target" -format "%wx%h" info:)" = "500x500"
+            test "$(wc -c < "$target")" -gt 5000
+            echo "Prepared $target ($(wc -c < "$target") bytes)"
+          done
+
       - name: Validate beverage images before deploy
         run: |
           node --check dist/script.js
