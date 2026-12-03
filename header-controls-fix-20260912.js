@@ -332,7 +332,7 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount, { once: true });
   else mount();
 
-  window.addEventListener('load', () => placeControls(true), { once: true });
+  window.addEventListener('load', () => placeControls(), { once: true });
   window.addEventListener('resize', () => placeControls(true), { passive: true });
 
   if ('MutationObserver' in window) {
