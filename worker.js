@@ -250,6 +250,29 @@ body[data-page="home"] .category-reels.category-images-only .reel-card.reel-stat
 @media(max-width:700px){
   body[data-page="home"] .category-reels.category-images-only .reel-card.reel-static{border-radius:14px!important}
 }
+
+/* Warm ivory category captions: keep the approved edge-to-edge artwork. */
+body[data-page="home"] .category-reels.category-images-only .reel-card.reel-static{background:#fffdf8!important}
+body[data-page="home"] .category-reels.category-images-only .reel-card.reel-static>.reel-copy{
+  background:#fffdf8!important;color:#142743!important;
+  border-top:1px solid rgba(139,109,53,.13)!important;
+}
+body[data-page="home"] .category-reels.category-images-only .reel-card.reel-static>.reel-copy>strong{
+  color:#142743!important;text-shadow:none!important;
+  font-weight:800!important;
+}
+body[data-page="home"] .category-reels.category-images-only .reel-card.reel-static>.reel-copy>em{
+  color:#80632e!important;background:transparent!important;
+  border:0!important;border-radius:0!important;box-shadow:none!important;
+  padding:4px 0!important;font-size:10px!important;
+  font-weight:700!important;letter-spacing:0!important;
+}
+body[data-page="home"] .category-reels.category-images-only .reel-card.reel-static>.reel-copy>em::after{content:none!important;display:none!important}
+body[data-page="home"] .category-reels.category-images-only .reel-card.reel-static:hover>.reel-copy{background:#f5f0e5!important}
+body[data-page="home"] .category-reels.category-images-only .reel-card.reel-static:hover>.reel-copy>em{color:#60471c!important;text-decoration:underline!important;text-underline-offset:3px!important}
+@media(max-width:700px){
+ body[data-page="home"] .category-reels.category-images-only .reel-card.reel-static>.reel-copy>em{width:auto!important;height:auto!important;max-width:none!important;flex:0 0 auto!important;font-size:9px!important;padding:0!important}
+}
 </style>
 <script id="shama-home-static-categories-script">
 (()=>{const run=()=>{if(document.body?.dataset.page!=="home")return;
@@ -365,7 +388,7 @@ async function withFreshHeaders(response, requestUrl) {
   }
 
   headers.delete('Clear-Site-Data');
-  headers.set('X-Shama-Release', '20261204-category-fullbleed1');
+  headers.set('X-Shama-Release', '20261204-category-ivory1');
 
   let body = response.body;
 
