@@ -78,6 +78,9 @@ jobs:
             rm -f dist/shama_falooda_upload_ready.zip
           fi
 
+      - name: Prepare light-background rose syrup photos
+        run: bash .github/scripts/prepare-rose-syrups.sh dist
+
       - name: Validate beverage images before deploy
         run: |
           node --check dist/script.js

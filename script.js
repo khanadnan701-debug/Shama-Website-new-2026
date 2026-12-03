@@ -1650,13 +1650,13 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     "category": "beverages",
     "title": "Rooh Afza Rose Syrup",
     "pack": "2075A - 800ml",
-    "image": "/assets/beverages/rooh-afza-rose-syrup-800ml.webp"
+    "image": "/assets/beverages/rooh-afza-rose-syrup-800ml-light.webp"
   },
   {
     "category": "beverages",
     "title": "TG Kiat Rose Syrup",
     "pack": "7506A - 750ml",
-    "image": "/assets/beverages/tg-kiat-rose-syrup-750ml.webp"
+    "image": "/assets/beverages/tg-kiat-rose-syrup-750ml-light.webp"
   },
   {
     "category": "beverages",
