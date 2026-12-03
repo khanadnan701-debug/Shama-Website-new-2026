@@ -388,7 +388,7 @@ async function withFreshHeaders(response, requestUrl) {
   }
 
   headers.delete('Clear-Site-Data');
-  headers.set('X-Shama-Release', '20261204-menu-large1');
+  headers.set('X-Shama-Release', '20261204-storefront2');
 
   let body = response.body;
 
@@ -425,7 +425,7 @@ async function withFreshHeaders(response, requestUrl) {
       if (simple) html = html.replace(/(product-simple\.css)(?:\?v=[^"'<>\s]+)?/gi, '$1?v=20261204-menu-large1');
 
       if (!html.includes('id="shama-header-critical-20261203"')) html = html.replace(/<\/head>/i, '<link rel="preload" as="image" href="/assets/shama-logo.png?v=20261203-header2">'+early+SHAMA_HEADER_CRITICAL+ready+'</head>');
-      html = html.replace(/(<script\b[^>]*\bsrc=["'](?:\/)?script\.js)(?:\?[^"']*)?(["'])/gi, '$1?v=20261204-compact-card1$2');
+      html = html.replace(/(<script\b[^>]*\bsrc=["'](?:\/)?script\.js)(?:\?[^"']*)?(["'])/gi, '$1?v=20261204-storefront2$2');
       html = html.replace(/(<script\b[^>]*\bsrc=["'](?:\/)?translation\.js)(?:\?[^"']*)?(["'])/gi, '$1?v=20261204-compact-card1$2');
       html = html.replace(/(footer-premium-20261020\.css)(?:\?v=[^"'<>\s]+)?/gi, '$1?v=20261204-legal1');
     }
