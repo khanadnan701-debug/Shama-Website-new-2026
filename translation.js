@@ -15,6 +15,12 @@
   };
 
   const FR = {
+    'Terms & Conditions': 'Conditions générales',
+    'Privacy Policy': 'Politique de confidentialité',
+    'Cookie settings': 'Gérer les cookies',
+    'Legal information': 'Informations légales',
+    'Your information is used to respond to your enquiry. See our': 'Vos informations sont utilisées pour répondre à votre demande. Consultez notre',
+
     'Home': 'Accueil',
     'About us': 'À propos',
     'Catalogue': 'Catalogue',
@@ -276,7 +282,7 @@
   function translateTextNode(node, target) {
     if (!node || !node.nodeValue) return;
     const parent = node.parentElement;
-    if (!parent || parent.closest('#shama-language-switch') || /^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA)$/i.test(parent.tagName)) return;
+    if (!parent || parent.closest('#shama-language-switch,[data-legal-copy]') || /^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA)$/i.test(parent.tagName)) return;
     const source = sourceText(node, target);
     const next = target === 'fr' ? toFrench(source) : source;
     if (node.nodeValue !== next) node.nodeValue = next;
@@ -286,7 +292,7 @@
     if (!root || root.nodeType !== 1) return;
     const elements = [root, ...root.querySelectorAll('[placeholder],[aria-label],[title]')];
     for (const el of elements) {
-      if (el.closest?.('#shama-language-switch')) continue;
+      if (el.closest?.('#shama-language-switch,[data-legal-copy]')) continue;
       let saved = originalAttrs.get(el);
       if (!saved) {
         saved = {};
@@ -328,6 +334,8 @@
       return;
     }
     const base = {
+      'Terms & Conditions | Shama International': 'Conditions générales | Shama International',
+      'Privacy Policy | Shama International': 'Politique de confidentialité | Shama International',
       'Shama International | Authentic Flavours': 'Shama International | Saveurs Authentiques',
       'About Us | Shama International': 'À propos | Shama International',
       'Catalogue | Shama International': 'Catalogue | Shama International',

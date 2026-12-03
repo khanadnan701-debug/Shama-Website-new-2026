@@ -9,92 +9,11 @@ const GA4_ID = 'G-0LHPF61EE7';
 const ORIGIN = 'https://shamaonline.com';
 
 function headBlock(){
-  return `<!-- SHAMA GOOGLE TAGS START -->
-<script>
-(function(){
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = window.gtag || function(){ dataLayer.push(arguments); };
-  var saved = null;
-  try { saved = localStorage.getItem('shama_cookie_consent'); } catch(e) {}
-  var analyticsGranted = saved === 'granted';
-  gtag('consent','default',{
-    analytics_storage: analyticsGranted ? 'granted' : 'denied',
-    ad_storage: 'denied',
-    ad_user_data: 'denied',
-    ad_personalization: 'denied',
-    functionality_storage: 'granted',
-    security_storage: 'granted',
-    wait_for_update: 500
-  });
-})();
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=${GA4_ID}"></script>
-<script>
-gtag('js', new Date());
-gtag('config', '${GA4_ID}', {send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:false});
-(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','${GTM_ID}');
-</script>
-<!-- SHAMA GOOGLE TAGS END -->`;
+ return '<!-- SHAMA GOOGLE TAGS START -->\n<script>('+ "function consentHead(ga,gtm){\n  var key='shama_cookie_consent', dateKey=key+'_date', lifetime=183*86400000, saved=null, stamp=0, loaded=false;\n  try { saved=localStorage.getItem(key); stamp=Number(localStorage.getItem(dateKey)); } catch(e){}\n  if(!['granted','denied'].includes(saved)||!stamp||Date.now()-stamp>=lifetime||stamp>Date.now()) saved=null;\n  window.dataLayer=window.dataLayer||[];\n  window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};\n  function settings(granted){return {analytics_storage:granted?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',functionality_storage:'granted',security_storage:'granted'};}\n  window.gtag('consent','default',settings(saved==='granted'));\n  function load(){\n    if(loaded)return;\n    loaded=true;\n    window['ga-disable-'+ga]=false;\n    window.gtag('js',new Date());\n    window.gtag('config',ga,{send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:33696000,cookie_update:false,page_location:location.origin+location.pathname});\n    var a=document.createElement('script');a.async=true;a.src='https://www.googletagmanager.com/gtag/js?id='+ga;document.head.appendChild(a);\n    window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});\n    var b=document.createElement('script');b.async=true;b.src='https://www.googletagmanager.com/gtm.js?id='+gtm;document.head.appendChild(b);\n  }\n  function removeAnalyticsCookies(){\n    document.cookie.split(';').forEach(function(part){\n      var name=part.trim().split('=')[0];if(!/^_ga(?:_|$)|^_gid$|^_gat(?:_|$)/.test(name))return;\n      var expires=name+'=; Max-Age=0; Path=/; SameSite=Lax';\n      document.cookie=expires;\n      document.cookie=expires+'; Domain='+location.hostname;\n      document.cookie=expires+'; Domain=.shamaonline.com';\n    });\n  }\n  window.shamaConsent={\n    get:function(){return saved;},\n    apply:function(value){\n      if(value!=='granted'&&value!=='denied')return;\n      var wasLoaded=loaded;\n      saved=value;\n      try{localStorage.setItem(key,value);localStorage.setItem(dateKey,String(Date.now()));}catch(e){}\n      if(value==='granted'){\n        window.gtag('consent','update',settings(true));load();\n        window.dataLayer.push({event:'shama_consent_update',analytics_consent:'granted'});\n      }else{\n        window['ga-disable-'+ga]=true;\n        if(wasLoaded)window.gtag('consent','update',settings(false));\n        removeAnalyticsCookies();\n        if(wasLoaded){\n          // A fresh page removes the third-party scripts already running in memory.\n          location.reload();\n        }\n      }\n    }\n  };\n  if(saved==='granted')load();\n  else removeAnalyticsCookies();\n}" +')('+JSON.stringify(GA4_ID)+','+JSON.stringify(GTM_ID)+');</script>\n<!-- SHAMA GOOGLE TAGS END -->';
 }
 
 function bodyBlock(){
-  return `<!-- SHAMA GOOGLE TAGS BODY START -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}"
-height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
-<div id="shama-cookie-consent" hidden style="position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:760px;margin:auto;background:#fff;border:1px solid rgba(20,35,65,.16);border-radius:18px;box-shadow:0 18px 60px rgba(20,35,65,.22);padding:18px 20px;font-family:Arial,sans-serif;color:#17233f">
-  <div style="font-weight:800;margin-bottom:6px">Cookies & mesure d'audience</div>
-  <div style="font-size:14px;line-height:1.5;color:#536079">Nous utilisons Google Analytics uniquement avec votre accord pour mesurer l'audience et améliorer le site. Vous pouvez accepter ou refuser.</div>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
-    <button type="button" data-shama-consent="accept" style="border:0;border-radius:999px;padding:10px 16px;font-weight:800;background:#17233f;color:#fff;cursor:pointer">Accepter</button>
-    <button type="button" data-shama-consent="reject" style="border:1px solid #17233f;border-radius:999px;padding:10px 16px;font-weight:800;background:#fff;color:#17233f;cursor:pointer">Refuser</button>
-  </div>
-</div>
-<script>
-(function(){
-  var key='shama_cookie_consent';
-  var banner=document.getElementById('shama-cookie-consent');
-  var saved=null;
-  try { saved=localStorage.getItem(key); } catch(e) {}
-  if (!saved && banner) banner.hidden=false;
-  function apply(value){
-    var granted=value==='granted';
-    if (window.gtag) {
-      gtag('consent','update',{
-        analytics_storage: granted ? 'granted' : 'denied',
-        ad_storage:'denied',
-        ad_user_data:'denied',
-        ad_personalization:'denied'
-      });
-    }
-    try { localStorage.setItem(key,value); } catch(e) {}
-    if (banner) banner.hidden=true;
-    window.dataLayer=window.dataLayer||[];
-    window.dataLayer.push({event:'shama_consent_update',analytics_consent:granted?'granted':'denied'});
-  }
-  document.addEventListener('click',function(e){
-    var el=e.target.closest('[data-shama-consent]');
-    if(el){
-      apply(el.getAttribute('data-shama-consent')==='accept'?'granted':'denied');
-      return;
-    }
-    var link=e.target.closest('a[href]');
-    if(!link || !window.gtag) return;
-    var href=link.getAttribute('href') || '';
-    if(/^tel:/i.test(href)) gtag('event','phone_click',{link_url:href});
-    else if(/^mailto:/i.test(href)) gtag('event','email_click',{link_url:href});
-    else if(/wa\\.me|whatsapp/i.test(href)) gtag('event','whatsapp_click',{link_url:href});
-    else if(/contact/i.test(href)) gtag('event','contact_click',{link_url:href});
-  });
-  document.addEventListener('submit',function(e){
-    if(window.gtag) gtag('event','generate_lead',{form_id:e.target && e.target.id ? e.target.id : 'contact_form'});
-  },true);
-})();
-</script>
-<!-- SHAMA GOOGLE TAGS BODY END -->`;
+ return '<!-- SHAMA GOOGLE TAGS BODY START -->\n'+"<style>[hidden]{display:none!important}#shama-cookie-consent .shama-cookie-fr{display:none}html[lang=\"fr\"] #shama-cookie-consent .shama-cookie-fr{display:inline}html[lang=\"fr\"] #shama-cookie-consent .shama-cookie-en{display:none}#shama-cookie-consent .shama-cookie-choice{font:700 14px/1.3 Arial,sans-serif;background:#fff;color:#17233f;border:1px solid #17233f;border-radius:8px;padding:10px 16px;cursor:pointer}#shama-cookie-consent .shama-cookie-choice:focus-visible{outline:2px solid #8a692e;outline-offset:2px}</style>\n<div id=\"shama-cookie-consent\" role=\"region\" aria-label=\"Cookie preferences\" data-legal-copy hidden style=\"position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:760px;margin:auto;background:#fff;border:1px solid rgba(20,35,65,.16);border-radius:12px;box-shadow:0 18px 60px rgba(20,35,65,.18);padding:18px 20px;font-family:Arial,sans-serif;color:#17233f\">\n<div style=\"font-weight:800;margin-bottom:6px\"><span class=\"shama-cookie-en\">Cookies &amp; audience measurement</span><span class=\"shama-cookie-fr\" lang=\"fr\">Cookies et mesure d’audience</span></div>\n<div style=\"font-size:14px;line-height:1.5;color:#536079\"><span class=\"shama-cookie-en\">Optional Google Analytics measures website use only with your agreement. Accept or reject optional measurement; you can change your choice at any time.</span><span class=\"shama-cookie-fr\" lang=\"fr\">Google Analytics mesure l’audience du site uniquement avec votre accord. Acceptez ou refusez la mesure facultative ; vous pouvez modifier votre choix à tout moment.</span> <a href=\"/privacy-policy\" style=\"color:#17233f;text-decoration:underline\"><span class=\"shama-cookie-en\">Privacy Policy</span><span class=\"shama-cookie-fr\" lang=\"fr\">Politique de confidentialité</span></a></div>\n<div style=\"display:flex;gap:10px;flex-wrap:wrap;margin-top:14px\"><button type=\"button\" class=\"shama-cookie-choice\" data-shama-consent=\"accept\"><span class=\"shama-cookie-en\">Accept analytics</span><span class=\"shama-cookie-fr\" lang=\"fr\">Accepter</span></button><button type=\"button\" class=\"shama-cookie-choice\" data-shama-consent=\"reject\"><span class=\"shama-cookie-en\">Reject analytics</span><span class=\"shama-cookie-fr\" lang=\"fr\">Refuser</span></button></div></div>"+'\n<script>('+ "function consentBody(){\n  var banner=document.getElementById('shama-cookie-consent'),api=window.shamaConsent;\n  if(!banner||!api)return;\n  banner.hidden=!!api.get();\n  document.addEventListener('click',function(e){\n    var preferences=e.target.closest('[data-shama-cookie-settings]');\n    if(preferences){e.preventDefault();banner.hidden=false;banner.querySelector('button').focus();return;}\n    var el=e.target.closest('[data-shama-consent]');\n    if(el){api.apply(el.getAttribute('data-shama-consent')==='accept'?'granted':'denied');banner.hidden=true;return;}\n    if(api.get()!=='granted'||!window.gtag)return;\n    var link=e.target.closest('a[href]');if(!link)return;\n    var href=link.getAttribute('href')||'';\n    // Never send recipient addresses, message contents, phone numbers or query strings.\n    if(/^tel:/i.test(href))window.gtag('event','phone_click');\n    else if(/^mailto:/i.test(href))window.gtag('event','email_click');\n    else if(/wa\\.me|whatsapp/i.test(href))window.gtag('event','whatsapp_click');\n    else if(/^\\/?contact(?:\\.html)?(?:[?#]|$)/i.test(href))window.gtag('event','contact_click');\n  });\n  document.addEventListener('submit',function(e){\n    if(api.get()==='granted'&&window.gtag)window.gtag('event','generate_lead',{form_id:e.target&&e.target.id?e.target.id:'contact_form'});\n  },true);\n}" +')();</script>\n<!-- SHAMA GOOGLE TAGS BODY END -->';
 }
 
 function stripManaged(html){

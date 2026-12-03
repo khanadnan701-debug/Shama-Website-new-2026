@@ -144,3 +144,12 @@
   .footer.shama-footer .footer-bottom.sf-bottom{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:10px!important;margin-top:33px;padding-top:21px!important}
 }
 @media(prefers-reduced-motion:reduce){.footer.shama-footer .sf-btn,.footer.shama-footer .sf-links-column a{transition:none}}
+
+/* Legal links match the existing footer; allow wrapping on smaller screens. */
+.footer.shama-footer .footer-bottom.sf-bottom{padding-right:0!important;gap:14px 20px!important}
+.footer.shama-footer .sf-legal-links{display:flex!important;align-items:center;flex-wrap:wrap;gap:8px 16px;margin:0!important;padding:0!important}
+.footer.shama-footer .sf-legal-links a{display:inline!important;color:#e1e9f8!important;font:600 11px/1.6 'DM Sans',sans-serif!important;text-decoration:none!important;white-space:nowrap}
+.footer.shama-footer .sf-legal-links a:hover,.footer.shama-footer .sf-legal-links a:focus-visible{color:#fff!important;text-decoration:underline!important;text-underline-offset:4px}
+.shama-privacy-notice{grid-column:1/-1;color:#59677c;font-size:12px;line-height:1.6;margin:8px 0 0}
+.shama-privacy-notice a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:820px){.footer.shama-footer .sf-legal-links{gap:8px 14px}}
