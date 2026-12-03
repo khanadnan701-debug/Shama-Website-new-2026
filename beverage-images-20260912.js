@@ -11,7 +11,6 @@
   "Shama Falooda Banana": "/assets/beverages/shama-banana-falooda-20ml.webp?v=20261202-beach2",
   "Shama Falooda Almond": "/assets/beverages/shama-falooda-almond.webp?v=20261202-beach2",
   "Shama Falooda Vanilla": "/assets/beverages/shama-falooda-vanilla.webp?v=20261202-beach2",
-  "Shama Falooda Chocolate": "/assets/beverages/shama-falooda-chocolate.webp?v=20261202-beach2",
   "Shama Falooda Pista": "/assets/beverages/shama-falooda-pista.webp?v=20261202-beach2",
   "Shama Falooda Rabri": "/assets/beverages/shama-falooda-rabri.webp?v=20261202-beach2",
   "Shama Basil Seed Drink Cocktail": "/assets/beverages/shama-basil-seed-drink-cocktail.webp?v=20261202-basilcoco1",
@@ -30,6 +29,7 @@
     'Sunrise Lychee Fruit Drink',
     'Sunrise Mango Fruit Drink',
     'Sunrise Mix Fruit Drink',
+    'Shama Falooda Chocolate',
     'Shama Coconut Water',
     'Shama Almond Drink',
     'Sunrise Almond Drink'

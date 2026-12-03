@@ -445,12 +445,6 @@ const productData = [
     },
     {
         "category":  "beverages",
-        "title":  "Shama Falooda Chocolate",
-        "pack":  "3467A - 290ml x 24",
-        "image":  "/assets/beverages/shama-falooda-chocolate.webp?v=20261202-beach2"
-    },
-    {
-        "category":  "beverages",
         "title":  "Shama Basil Seed Drink Cocktail",
         "pack":  "2790C - 290ml x 24",
         "image":  "/assets/beverages/shama-basil-seed-drink-cocktail.webp?v=20261202-basilcoco1"
@@ -1495,12 +1489,6 @@ document.addEventListener('click',e=>{const image=e.target.closest('#runway-imag
     "title": "Shama Falooda Pista",
     "pack": "18980 - 290ml x 24",
     "image": "/assets/beverages/shama-falooda-pista.webp?v=20261202-beach2"
-  },
-  {
-    "category": "beverages",
-    "title": "Shama Falooda Chocolate",
-    "pack": "4367A - 290ml x 24",
-    "image": "/assets/beverages/shama-falooda-chocolate.webp?v=20261202-beach2"
   },
   {
     "category": "beverages",
