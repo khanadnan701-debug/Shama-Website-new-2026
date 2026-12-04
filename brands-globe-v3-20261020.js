@@ -95,16 +95,12 @@
   // A tiled globe: consistent bands of cells wrapped around a sphere. The whole
   // mosaic rotates together instead of scattered floating buttons.
   const narrowAtLoad=window.matchMedia && window.matchMedia('(max-width:640px)').matches;
-  const latitudes=narrowAtLoad?[-1.04,-.78,-.52,-.26,.02,.28,.53,.78,1.04]:[-1.10,-.90,-.70,-.51,-.32,-.12,.08,.28,.47,.65,.84,1.04];
-  const slots=[];
-  latitudes.forEach((lat,row)=>{
-    const count=Math.max(narrowAtLoad?7:9,Math.round((narrowAtLoad?13:20)*Math.cos(lat)));
-    for(let col=0;col<count;col++){
-      // Stagger adjacent bands to make a curved tiled-mosaic surface.
-      const lon=(col-(count-1)/2)*(2*PI/count)+(row%2?.10:0);
-      slots.push({lat,lon,row,col,count});
-    }
-  });
+  // One position per brand, evenly spaced over the sphere.
+  const goldenAngle=PI*(3-Math.sqrt(5));
+  const slots=sphereBrands.map((brand,index)=>({
+    lat:Math.asin(1-2*(index+.5)/sphereBrands.length),
+    lon:index*goldenAngle
+  }));
   // Mix the supplied logos into new positions on every page visit.
   // The flagship four launch near the front; Shama appears only once and
   // stays part of the rotating sphere (not a fixed overlay).
@@ -227,7 +223,7 @@
       lastTime=now;
       lastPaint=now;
       if(!paused&&!down&&active&&!document.hidden){
-        yaw+=delta*.00013;
+        yaw+=delta*.000085;
         render();
       }
     }
