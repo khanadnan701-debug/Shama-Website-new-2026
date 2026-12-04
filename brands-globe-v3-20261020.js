@@ -95,12 +95,16 @@
   // A tiled globe: consistent bands of cells wrapped around a sphere. The whole
   // mosaic rotates together instead of scattered floating buttons.
   const narrowAtLoad=window.matchMedia && window.matchMedia('(max-width:640px)').matches;
-  // One position per brand, evenly spaced over the sphere.
-  const goldenAngle=PI*(3-Math.sqrt(5));
-  const slots=sphereBrands.map((brand,index)=>({
-    lat:Math.asin(1-2*(index+.5)/sphereBrands.length),
-    lon:index*goldenAngle
-  }));
+  // Stagger adjacent latitude bands so the front reads as a continuous mosaic.
+  const slots=[];
+  const bands=narrowAtLoad?9:11;
+  for(let row=0;row<bands;row++){
+    const lat=-1.14+2.28*row/(bands-1);
+    const columns=Math.max(6,Math.round((narrowAtLoad?14:20)*Math.cos(lat)));
+    for(let col=0;col<columns;col++){
+      slots.push({lat,lon:2*PI*(col+(row%2)*.5)/columns});
+    }
+  }
   // Mix the supplied logos into new positions on every page visit.
   // The flagship four launch near the front; Shama appears only once and
   // stays part of the rotating sphere (not a fixed overlay).
