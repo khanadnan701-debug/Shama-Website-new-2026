@@ -99,6 +99,34 @@ body[data-page="catalogue"] #page-content .shama-store {
   .shama-store .store-hero-copy {padding-bottom:12px}
   .shama-store .store-card-copy {padding:12px}
 }
+
+/* Fit each catalogue photograph to its visible frame. */
+.shama-store .store-card .store-photo {
+  width:100%; margin:0; padding:0; border-radius:0; aspect-ratio:1;
+}
+.shama-store .store-card .store-photo>img {object-fit:cover!important}
+.shama-store .store-card .store-card-copy {margin-top:0}
+.shama-store .store-feature {grid-template-columns:minmax(0, .8fr) minmax(0, 1.2fr)}
+.shama-store .store-feature .store-feature-photo {
+  aspect-ratio:auto; align-self:center; width:100%;
+}
+.shama-store .store-feature .store-feature-photo>img {
+  position:static!important; height:auto!important; width:100%!important;
+}
+.shama-store .store-hero .store-hero-photo {
+  align-self:center; aspect-ratio:1; max-width:100%;
+}
+.shama-store .store-hero .store-hero-photo>img {
+  inset:0!important; width:100%!important; height:100%!important;
+  object-fit:cover!important; border-radius:0!important;
+  transform:none!important; box-shadow:none;
+}
+.shama-store .hero-spice {width:24%;left:3%;bottom:3%}
+.shama-store .hero-spice img {object-fit:cover}
+@media(max-width:700px){
+  .shama-store .store-feature {grid-template-columns:1fr}
+  .shama-store .store-hero .store-hero-photo {width:100%;max-width:none}
+}
 </style></head><body data-page="catalogue"><div id="site-header"></div><main id="page-content" data-shama-storefront><div class="shama-store" data-legal-copy><div class="store-wrap">
 <section class="store-hero"><div class="store-hero-copy"><div class="store-kicker"><span class="sf-en" lang="en">SHAMA INTERNATIONAL · WHOLESALE CATALOGUE</span><span class="sf-fr" lang="fr">SHAMA INTERNATIONAL · CATALOGUE PROFESSIONNEL</span></div><h1><span class="sf-en" lang="en">Authentic flavours.</span><span class="sf-fr" lang="fr">Des saveurs authentiques.</span><br><span class="store-accent"><span class="sf-en" lang="en">Everyday essentials.</span><span class="sf-fr" lang="fr">Les essentiels du quotidien.</span></span></h1><p><span class="sf-en" lang="en">Discover our food, beverage and speciality ranges for retailers, restaurants and wholesale partners.</span><span class="sf-fr" lang="fr">Découvrez nos gammes alimentaires, boissons et spécialités pour les commerçants, restaurateurs et grossistes.</span></p><a class="store-btn" href="#catalogue-all-ranges"><span class="sf-en" lang="en">Explore catalogue</span><span class="sf-fr" lang="fr">Explorer le catalogue</span> <b aria-hidden="true">→</b></a></div><a class="store-hero-photo" href="rice.html"><img src="/assets/rice/shama-super-kernal-par-boiled-sella-rice-5kg.webp" alt="Rice" fetchpriority="high" decoding="async" width="500" height="500"><span class="hero-spice" aria-hidden="true"><img src="/assets/spices/shama-garam-masala-powder.webp" alt="" width="500" height="500"></span><span class="store-image-link"><span class="sf-en" lang="en">Explore rice</span><span class="sf-fr" lang="fr">Découvrir le riz</span> ↗</span></a></section>
 <div class="store-facts"><div><b>2003</b><span class="sf-en" lang="en">Serving customers since</span><span class="sf-fr" lang="fr">Au service des clients depuis</span></div><div><b>24</b><span class="sf-en" lang="en">Product ranges</span><span class="sf-fr" lang="fr">Gammes de produits</span></div><div><b>B2B</b><span class="sf-en" lang="en">Wholesale enquiries</span><span class="sf-fr" lang="fr">Demandes professionnelles</span></div><div><b>EN / FR</b><span class="sf-en" lang="en">Bilingual catalogue</span><span class="sf-fr" lang="fr">Catalogue bilingue</span></div></div>
