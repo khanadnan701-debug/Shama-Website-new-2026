@@ -37,11 +37,11 @@ body[data-page="home"] .values .values-copy{padding:72px 74px 66px!important}
 
 /* Make the ending feel like a campaign finish rather than a small orange strip. */
 body[data-page="home"] .cta{position:relative;padding-top:52px!important;padding-bottom:118px!important;overflow:hidden;background:#fff}
-body[data-page="home"] .cta-box{position:relative;min-height:380px;padding:72px 78px;border-radius:42px;overflow:hidden;background:radial-gradient(circle at 12% 18%,rgba(102,155,255,.28),transparent 28%),radial-gradient(circle at 90% 15%,rgba(151,105,232,.34),transparent 30%),linear-gradient(135deg,#102c66 0%,#264da0 46%,#5b3bb8 100%)!important;color:#fff;box-shadow:0 32px 86px rgba(32,52,120,.2);display:flex;align-items:center;justify-content:space-between;gap:50px}
+body[data-page="home"] .cta-box{position:relative;min-height:380px;padding:72px 78px;border-radius:42px;overflow:hidden;background:var(--shama-sky-gradient,linear-gradient(110deg,#eef8ff,#b9dff7))!important;color:#163953;box-shadow:0 16px 48px rgba(43,99,134,.12);display:flex;align-items:center;justify-content:space-between;gap:50px}
 body[data-page="home"] .cta-box:before{content:"READY?";position:absolute;right:34px;bottom:-42px;font:900 clamp(110px,12vw,200px)/.8 Manrope,sans-serif;letter-spacing:-.08em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.08);pointer-events:none}
 body[data-page="home"] .cta-box:after{content:"";position:absolute;right:-90px;top:-110px;width:330px;height:330px;border-radius:50%;border:1px solid rgba(255,255,255,.13);box-shadow:0 0 0 42px rgba(255,255,255,.035),0 0 0 84px rgba(255,255,255,.02);pointer-events:none}
 body[data-page="home"] .cta-box>div,body[data-page="home"] .cta-box>.btn{position:relative;z-index:2}
-body[data-page="home"] .cta-box .eyebrow{color:#abf3df!important}
+body[data-page="home"] .cta-box .eyebrow{color:#28536e!important}
 body[data-page="home"] .cta-box h2{font-size:clamp(54px,5vw,82px);max-width:920px;line-height:.94;letter-spacing:-.058em}
 body[data-page="home"] .cta-box .btn{padding:17px 28px;font-size:15px;background:#fff!important;color:#15316d!important;border-color:#fff!important;box-shadow:0 14px 34px rgba(6,18,48,.18)}
 body[data-page="home"] .cta-box .btn:hover{transform:translateY(-4px) scale(1.02)}
