@@ -102,3 +102,9 @@
     observer.observe(document.documentElement, { childList: true, subtree: true });
   }
 })();
+
+/* Category rows preview on hover and open the full range on activation. */
+document.addEventListener('click', function openMarketCategory(event) {
+  const row = event.target.closest('#market-panel aside button[data-category-url]');
+  if (row) window.location.assign(row.dataset.categoryUrl);
+});
