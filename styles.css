@@ -16,3 +16,43 @@
   margin:0 0 5px;
 }
 #market-panel .market-list img {aspect-ratio:4 / 5}
+
+/* Shared sky-blue surfaces across navigation, catalogue and editorial pages. */
+:root {
+  --shama-sky:#def2ff;
+  --shama-sky-gradient:linear-gradient(110deg,#eef8ff 0%,#d8efff 55%,#b9dff7 100%);
+  --shama-sky-ink:#163953;
+}
+body #shama-market-header {
+  background:var(--shama-sky)!important;color:var(--shama-sky-ink)!important;
+  border-bottom-color:#99c6df;
+}
+body #shama-market-header .market-actions>a {background:#fff!important;border-color:#80b3cf!important}
+body #market-panel {background:#f4faff;color:var(--shama-sky-ink)}
+body #market-panel aside [aria-pressed=true]{background:#d5edfc}
+body #page-content .page-hero,
+body[data-page] #page-content .shama-store .store-hero,
+body .trust-banner .trust-banner-shell,
+body .cta .cta-box,
+body #site-footer .footer.shama-footer {
+  background:var(--shama-sky-gradient)!important;color:var(--shama-sky-ink)!important;
+}
+body #page-content .page-hero .category-product-hero-shade {background:transparent!important}
+body #page-content .page-hero:after {color:rgba(36,107,151,.07)!important}
+body #page-content .page-hero :is(h1,p,.crumbs,.crumbs a,.eyebrow),
+body[data-page] #page-content .shama-store .store-hero :is(h1,h1 span,p,.store-kicker),
+body .trust-banner .trust-banner-shell :is(h2,h3,p,.eyebrow),
+body .cta .cta-box :is(h2,.eyebrow) {
+  color:var(--shama-sky-ink)!important;text-shadow:none!important;
+}
+body #site-footer .shama-footer .sf-cta {
+  background:linear-gradient(100deg,#c9e9fd 15%,rgba(214,240,255,.97) 56%,rgba(214,240,255,.83)),
+    url('/assets/spices/shama-garam-masala-powder.webp') right center/auto 160% no-repeat!important;
+  border-color:#a0cbe4;
+}
+body #site-footer .shama-footer :is(h2,h3,p,em,strong,address,a,span,.sf-bottom,.sf-kicker,.sf-contact-company) {
+  color:var(--shama-sky-ink)!important;
+}
+body #site-footer .shama-footer :is(.sf-cta-actions,.sf-icon,.sf-brand-tags span,.sf-to-top) {background:#d6edfc!important}
+body #site-footer .shama-footer .sf-btn {background:#fff!important;border:1px solid #93bdd4}
+body #site-footer .shama-footer .sf-bottom {border-color:#a6cadf}
