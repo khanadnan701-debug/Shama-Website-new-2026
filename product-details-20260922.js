@@ -167,7 +167,7 @@
       <button class="shama-product-detail-backdrop" type="button" data-product-detail-close aria-label="Close product details"></button>
       <article class="shama-product-detail-panel" role="dialog" aria-modal="true" aria-labelledby="shama-product-detail-title">
         <button class="shama-product-detail-close" type="button" data-product-detail-close aria-label="Close product details">×</button>
-        <div class="shama-product-detail-media"><img id="shama-product-detail-image" src="" alt=""></div>
+        <div class="shama-product-detail-media"><img id="shama-product-detail-image" src="" alt=""><button class="shama-modal-nav prev" type="button" aria-label="Previous product" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="shama-modal-nav next" type="button" aria-label="Next product" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="shama-modal-position" aria-live="polite" hidden></span></div>
         <div class="shama-product-detail-copy">
           <span class="shama-product-detail-kicker" id="shama-product-detail-category"></span>
           <h2 id="shama-product-detail-title"></h2>
@@ -184,10 +184,59 @@
     document.body.appendChild(modal);
 
     modal.querySelectorAll('[data-product-detail-close]').forEach(btn => btn.addEventListener('click', close));
+    modal.querySelector('.shama-modal-nav.prev').addEventListener('click', event => {event.stopPropagation(); moveProduct(-1);});
+    modal.querySelector('.shama-modal-nav.next').addEventListener('click', event => {event.stopPropagation(); moveProduct(1);});
     return modal;
   }
 
   let lastFocus = null;
+  let navigationItems = [];
+  let navigationIndex = -1;
+  const cardSelector = '.simple-product-card,.product-card,.runway-row';
+  const normalized = value => clean(value).toLowerCase().replace(/\s+/g, ' ');
+  function cardData(card) {
+    const zoom = card.querySelector('.simple-product-zoom');
+    const img = card.querySelector('img');
+    return {
+      title: clean(zoom?.dataset.zoomTitle || card.querySelector('.simple-product-content h3,.product-body h3,h3,.runway-title,strong')?.textContent || card.dataset.product),
+      pack: clean(zoom?.dataset.zoomPack || card.querySelector('.simple-product-content>p,.product-body p,.runway-pack')?.textContent || card.dataset.pack),
+      image: zoom?.dataset.zoomImage || img?.currentSrc || img?.src || '',
+      category: card.closest('[data-category]')?.dataset.category || document.body.dataset.category || undefined
+    };
+  }
+  function initNavigation(item, trigger) {
+    const root = document.querySelector('#page-content') || document;
+    navigationItems = Array.from(root.querySelectorAll(cardSelector))
+      .filter(card => !card.closest('[hidden],[data-shama-filter-hidden="true"]'))
+      .map(card => ({card,data:cardData(card)})).filter(entry => entry.data.title);
+    const triggerCard = trigger?.closest?.(cardSelector);
+    navigationIndex = triggerCard ? navigationItems.findIndex(entry => entry.card === triggerCard) : -1;
+    if (navigationIndex < 0) navigationIndex = navigationItems.findIndex(entry => normalized(entry.data.title) === normalized(item.title) && normalized(entry.data.pack) === normalized(item.pack));
+    if (navigationIndex < 0) navigationIndex = navigationItems.findIndex(entry => normalized(entry.data.title) === normalized(item.title));
+  }
+  function syncNavigation(modal) {
+    const show = navigationIndex >= 0 && navigationItems.length > 1;
+    const prev = modal.querySelector('.shama-modal-nav.prev');
+    const next = modal.querySelector('.shama-modal-nav.next');
+    const position = modal.querySelector('.shama-modal-position');
+    const french = document.documentElement.lang.toLowerCase().startsWith('fr');
+    prev.setAttribute('aria-label', french ? 'Produit précédent' : 'Previous product');
+    next.setAttribute('aria-label', french ? 'Produit suivant' : 'Next product');
+    prev.title = prev.getAttribute('aria-label');
+    next.title = next.getAttribute('aria-label');
+    prev.hidden = next.hidden = position.hidden = !show;
+    position.textContent = show ? (navigationIndex + 1) + ' / ' + navigationItems.length : '';
+  }
+  function moveProduct(step) {
+    const modal = document.getElementById(MODAL_ID);
+    if (!modal?.classList.contains('open') || navigationIndex < 0 || navigationItems.length < 2) return false;
+    navigationIndex = (navigationIndex + step + navigationItems.length) % navigationItems.length;
+    const entry = navigationItems[navigationIndex];
+    openProduct(entry.data, entry.card, true);
+    const copy = modal.querySelector('.shama-product-detail-copy');
+    if (copy) copy.scrollTop = 0;
+    return true;
+  }
 
   function close() {
     const modal = document.getElementById(MODAL_ID);
@@ -200,7 +249,7 @@
     }
   }
 
-  function openProduct(input = {}, trigger) {
+  function openProduct(input = {}, trigger, navigating = false) {
     const title = clean(input.title || input.product || 'Shama product');
     const matched = findProduct(title);
     const item = { ...(matched || {}), ...input, title };
@@ -209,7 +258,10 @@
     const image = clean(item.image || trigger?.querySelector?.('img')?.src || FALLBACK_IMAGE);
     const modal = ensureModal();
 
-    lastFocus = trigger || document.activeElement;
+    if (!navigating) {
+      lastFocus = trigger || document.activeElement;
+      initNavigation(item, trigger);
+    }
     const imageEl = modal.querySelector('#shama-product-detail-image');
     imageEl.onerror = () => { imageEl.onerror = null; imageEl.src = FALLBACK_IMAGE; };
     imageEl.src = image || FALLBACK_IMAGE;
@@ -246,6 +298,7 @@
     modal.classList.add('open');
     modal.setAttribute('aria-hidden','false');
     document.body.classList.add('product-detail-open');
+    syncNavigation(modal);
   }
 
   window.shamaOpenProductDetails = openProduct;
@@ -302,6 +355,10 @@
 
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape') close();
+    if (!event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.target?.matches?.('input,textarea,select,[contenteditable=true]')) {
+      const step = event.key === 'ArrowLeft' ? -1 : event.key === 'ArrowRight' ? 1 : 0;
+      if (step && moveProduct(step)) {event.preventDefault();event.stopImmediatePropagation();return;}
+    }
     if ((event.key === 'Enter' || event.key === ' ') && event.target.matches?.('.simple-product-card,.product-card,.runway-row')) {
       event.preventDefault();
       event.target.click();
