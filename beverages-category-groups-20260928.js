@@ -3,7 +3,7 @@
   if (document.body.dataset.category !== 'beverages') return;
 
   const GROUPS = [
-    {key:'falooda',label:'Falooda',short:'Falooda',note:'Shama Falooda drink flavours.'},
+    {key:'falooda',label:'Shama Falooda Drinks',short:'Shama Falooda Drinks',note:''},
     {key:'basil-seed',label:'Basil Seed Drinks',short:'Basil Seed',note:'Shama Basil Seed drink range.'},
     {key:'coconut-shama',label:'Coconut Milk Drinks',short:'Coconut Milk',note:'Shama coconut milk drinks.'},
     {key:'shezan',label:'Shezan Juices',short:'Shezan',note:'Shezan mango, lychee, apple and fruit punch drinks.'},
@@ -77,7 +77,7 @@
       section.dataset.beverageSection=group.key;
       section.innerHTML=`
         <div class="rice-category-head">
-          <div><span class="rice-category-number">${String(index+1).padStart(2,'0')}</span><div><span class="rice-category-label">Beverage category</span><h2>${group.label}</h2><p>${group.note}</p></div></div>
+          <div><span class="rice-category-number">${String(index+1).padStart(2,'0')}</span><div>${group.key==='falooda'?'':'<span class="rice-category-label">Beverage category</span>'}<h2>${group.label}</h2>${group.note?`<p>${group.note}</p>`:''}</div></div>
           <span class="rice-category-count">${grouped[group.key].length} products</span>
         </div>
         <div class="simple-product-grid rice-category-grid"></div>`;
