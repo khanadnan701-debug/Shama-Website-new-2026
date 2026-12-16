@@ -1301,7 +1301,7 @@ productData.push(...supplementalData);
 /* 2026-10-07 MISCELLANEOUS GLOBAL SYNC END */
 
 const categories=[
- {slug:'rice',name:'Rice',desc:'Fragrant grains for every table',image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-5kg.webp'},
+ {slug:'rice',name:'Rice',desc:'Fragrant grains for every table',image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-5kg-b230c6dd5faf.webp'},
  {slug:'spices',name:'Spices',desc:'Bold aroma, vivid colour',image:'/assets/spices/shama-garam-masala-powder.webp'},
  {slug:'flour',name:'Flour & Lentiles',desc:'Wholesome kitchen staples',image:'/assets/flour/shama-chakki-gold-atta-5kg.webp?v=20261019-flour-newzip-v2'},
  {slug:'frozen',name:'Frozen',desc:'Convenience, without compromise',image:'/assets/cloudinary-shama/frozen/shama-chicken-tikka-samosa-20pcs-fd4740726fb5.webp'},

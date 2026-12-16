@@ -3,18 +3,18 @@
 
   const riceProducts20260924 = [
     // SHAMA — Sella first
-    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'0147A - 20kg x 1', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-20kg.webp' },
-    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'0130A - 10kg x 1', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-10kg.webp' },
-    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'0123A - 5kg x 1', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-5kg.webp' },
-    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'2165A - 2kg x 10', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-2kg.webp' },
-    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'0178D - 1kg x 20', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-1kg.webp' },
+    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'0147A - 20kg x 1', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-20kg-ef77fceb1df0.webp' },
+    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'0130A - 10kg x 1', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-10kg-b393449c0fb2.webp' },
+    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'0123A - 5kg x 1', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-5kg-b230c6dd5faf.webp' },
+    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'2165A - 2kg x 10', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-2kg-2817c786f392.webp' },
+    { category:'rice', title:'Shama Super Kernal Parboiled Sella Rice', pack:'0178D - 1kg x 20', image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-1kg-eddbbafd91ed.webp' },
 
     // SHAMA — Extra Long
-    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'1878B - 20kg x 1', image:'/assets/rice/shama-extra-long-basmati-rice-20kg.webp' },
-    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'19082 - 10kg x 1', image:'/assets/rice/shama-basmati-rice-extra-long-10kg.webp' },
-    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'4169 - 5kg x 1', image:'/assets/rice/shama-basmati-rice-extra-long-5kg.webp' },
-    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'4206A - 2kg x 10', image:'/assets/rice/shama-basmati-rice-extra-long-2kg.webp' },
-    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'2318A - 1kg x 20', image:'/assets/rice/shama-basmati-rice-extra-long-1kg.webp' },
+    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'1878B - 20kg x 1', image:'/assets/rice/shama-extra-long-basmati-rice-20kg-8957d814a287.webp' },
+    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'19082 - 10kg x 1', image:'/assets/rice/shama-basmati-rice-extra-long-10kg-bfb0560ae594.webp' },
+    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'4169 - 5kg x 1', image:'/assets/rice/shama-basmati-rice-extra-long-5kg-8ef52434ad57.webp' },
+    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'4206A - 2kg x 10', image:'/assets/rice/shama-basmati-rice-extra-long-2kg-42154d6ec799.webp' },
+    { category:'rice', title:'Shama Basmati Rice (extra Long)', pack:'2318A - 1kg x 20', image:'/assets/rice/shama-basmati-rice-extra-long-1kg-aea63991888f.webp' },
 
     // SHAMA — White Gold
     { category:'rice', title:'Shama White Gold Basmati Rice', pack:'0116A - 20kg x 1', image:'/assets/rice/shama-white-gold-basmati-rice-20kg.webp' },
@@ -24,26 +24,28 @@
     { category:'rice', title:'Shama White Gold Basmati Rice', pack:'0086A - 1kg x 20', image:'/assets/rice/shama-white-gold-basmati-rice-1kg.webp' },
 
     // SHAMA — Thai Jasmine AAA
-    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'20kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-20kg.webp' },
+    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'20kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-20kg-dbd643164ae9.webp' },
     { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'4114B - 18kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-18kg.webp' },
-    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0338A - 10kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-10kg.webp' },
-    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0239A - 5kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-5kg.webp' },
-    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0321B - 2kg x 10', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-2kg.webp' },
-    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0314A - 1kg x 20', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-1kg.webp' },
+    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0338A - 10kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-10kg-6610557c7b6b.webp' },
+    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0239A - 5kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-5kg-73e3032825d6.webp' },
+    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0321B - 2kg x 10', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-2kg-b52dc3fa4d0d.webp' },
+    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0314A - 1kg x 20', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-1kg-f11cfa205efa.webp' },
 
     // SHAMA — Thai Jasmine broken variants
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'20kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-20kg.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'4251A - 18kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-18kg.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'0253A - 5kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-5kg.webp' },
-    { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'4633A - 1kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-1kg.webp' },
+    { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'4633A - 1kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-1kg-ff5bae4d9137.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (2 Times)', pack:'20kg x 1', image:'/assets/rice/shama-thai-jasmine-2-volta-20kg.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (2 Times)', pack:'4251B - 18kg x 1', image:'/assets/rice/shama-thai-jasmine-2-volta-18kg.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (2 Times)', pack:'0277A - 5kg x 1', image:'/assets/rice/shama-thai-jasmine-2-volta-5kg.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (2 Times)', pack:'9911A - 1kg x 1', image:'/assets/rice/shama-thai-jasmine-2-volta-1kg.webp' },
 
     // SHAMA — Other rice
-    { category:'rice', title:'Shama Sona Masoori Rice', pack:'19187 - 5kg x 1', image:'/assets/rice/sona-masoori-5kg.webp' },
-    { category:'rice', title:'Shama Broken Basmati Rice', pack:'2226A - 20kg x 1', image:'/assets/rice/shama-broken-basmati-rice-20kg.webp' },
+    { category:'rice', title:'Shama Sona Masoori Rice', pack:'20kg', image:'/assets/rice/sona-masoori-20kg-caf52aced8ab.webp' },
+    { category:'rice', title:'Shama Sona Masoori Rice', pack:'10kg', image:'/assets/rice/sona-masoori-10kg-d9f27f8e0d97.webp' },
+    { category:'rice', title:'Shama Sona Masoori Rice', pack:'19187 - 5kg x 1', image:'/assets/rice/sona-masoori-5kg-e51faed74f9a.webp' },
+    { category:'rice', title:'Shama Broken Basmati Rice', pack:'2226A - 20kg x 1', image:'/assets/rice/shama-broken-basmati-rice-20kg-66e0198f5e0a.webp' },
     { category:'rice', title:'Shama Broken Basmati Rice', pack:'2219A - 5kg x 1', image:'/assets/rice/shama-broken-basmati-rice-new-5kg.webp' },
 
     // SHAHEEN
