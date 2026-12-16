@@ -1311,7 +1311,7 @@ const categories=[
  {slug:'sauces',name:'Sauces, Pickles & Pastes',desc:'Curry pastes, pickles, chutneys and sauces',image:'/assets/category-covers/sauces-pickles-pastes-ginger-garlic-original-20261021.webp'},
  {slug:'misc',name:'Miscellaneous',desc:'Roasted chana, vermicelli, papad, food colours and pantry essentials',image:'/assets/cloudinary-shama/miscellaneous/shama-fried-onion-1kg-113e86531276.webp'},
  {slug:'tea',name:'Tea',desc:'Premium black tea, pink tea, green tea and classic tea bags',image:'/assets/cloudinary-shama/tea/shama-premium-gold-tea-500g-ebda47ccc9c3.webp'},
- {slug:'sugar',name:'Sugar',desc:'Sugar, gur and traditional shakkar products',image:'/assets/cloudinary-shama/sugar/shama-desi-shakkar-500g-53dad935a769.webp'},
+ {slug:'sugar',name:'Sugar',desc:'Sugar, gur and traditional shakkar products',image:'/assets/cloudinary-shama/sugar/shama-desi-shakkar-500g-a8828f084958.webp'},
  {slug:'dry-fruits',name:'Dry Fruits',desc:'Naturally rich and satisfying',image:'https://images.unsplash.com/photo-1600189020840-e9918c25269d?auto=format&fit=crop&w=900&q=85'},
  {slug:'laziza',name:'Laziza',desc:'Recipe masalas, dessert mixes and traditional favourites',image:'/assets/cloudinary-shama/laziza/spices/laziza-biryani-masala-100g-0f3666d7ad74.webp'},
  {slug:'ahmed',name:'Ahmed',desc:'Sauces, pickles, desserts and pantry favourites',image:'/assets/cloudinary-shama/ahmed/ahmed-tamarind-sauce-300g-cc9749dc5eae.webp'},
