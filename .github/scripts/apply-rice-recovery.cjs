@@ -34,10 +34,10 @@ function visit(folder) {
 visit(root);
 const products = fs.readFileSync(path.join(root,'rice-products-20260924.js'),'utf8');
 const entries = [...products.matchAll(/\{\s*category:'rice',\s*title:'[^']+',\s*pack:'[^']+',\s*image:'([^']+)'\s*\}/g)].map(a => a[1]);
-if (entries.length !== 49) throw new Error('Expected 49 Rice product records; found '+entries.length);
+if (entries.length !== 51) throw new Error('Expected 51 Rice product records; found '+entries.length);
 for (const url of entries) {
   if (!/^\/assets\/rice\/[a-z0-9-]+\.webp$/.test(url)) throw new Error('Rice photo still external or invalid: '+url);
   const relative = url.slice(1);
   if (!fs.existsSync(path.join(root,relative))) throw new Error('Product image missing: '+relative);
 }
-console.log('Verified 54 Rice assets and 49 Rice product images; updated '+replacements+' references.');
+console.log('Verified 54 Rice assets and 51 Rice product images; updated '+replacements+' references.');
