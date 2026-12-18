@@ -28,7 +28,7 @@
     { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0321B - 2kg x 10', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-2kg-b52dc3fa4d0d.webp' },
     { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0239A - 5kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-5kg-73e3032825d6.webp' },
     { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0338A - 10kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-10kg-6610557c7b6b.webp' },
-    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'4114B - 18kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-18kg.webp' },
+    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'4114B - 18kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-18kg-00bc4b3393e0.webp' },
     { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'20kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-20kg-dbd643164ae9.webp' },
 
     // SHAMA — Thai Jasmine broken variants
@@ -45,34 +45,34 @@
     { category:'rice', title:'Shama Sona Masoori Rice', pack:'19187 - 5kg x 1', image:'/assets/rice/sona-masoori-5kg-e51faed74f9a.webp' },
     { category:'rice', title:'Shama Sona Masoori Rice', pack:'10kg', image:'/assets/rice/sona-masoori-10kg-d9f27f8e0d97.webp' },
     { category:'rice', title:'Shama Sona Masoori Rice', pack:'20kg', image:'/assets/rice/sona-masoori-20kg-caf52aced8ab.webp' },
-    { category:'rice', title:'Shama Broken Basmati Rice', pack:'2219A - 5kg x 1', image:'/assets/rice/shama-broken-basmati-rice-new-5kg.webp' },
+    { category:'rice', title:'Shama Broken Basmati Rice', pack:'2219A - 5kg x 1', image:'/assets/rice/shama-broken-basmati-rice-5kg-3f7ed3927461.webp' },
     { category:'rice', title:'Shama Broken Basmati Rice', pack:'2226A - 20kg x 1', image:'/assets/rice/shama-broken-basmati-rice-20kg-66e0198f5e0a.webp' },
 
     // SHAHEEN
-    { category:'rice', title:'Shaheen Sella Super Basmati Parboiled Rice', pack:'0079A - 20kg x 1', image:'/assets/rice/shaheen-sella-super-basmati-parboiled-rice-20-kg.webp' },
+    { category:'rice', title:'Shaheen Sella Super Basmati Parboiled Rice', pack:'0079A - 20kg x 1', image:'/assets/rice/shaheen-sella-super-basmati-parboiled-rice-20kg-7560d996aa7c.webp' },
 
     // SUNRISE — keep after all Shama ranges
-    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'8235B - 20kg x 1', image:'/assets/rice/sunrise-basmati-rice-extra-long-20kg.webp' },
-    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'1861A - 10kg x 1', image:'/assets/rice/sunrise-basmati-rice-extra-long-10kg.webp' },
-    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'2646A - 5kg x 1', image:'/assets/rice/sunrise-basmati-rice-extra-long-5kg.webp' },
-    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'4220A - 2kg x 10', image:'/assets/rice/sunrise-basmati-rice-extra-long-2kg.webp' },
-    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'1kg x 20', image:'/assets/rice/sunrise-basmati-rice-extra-long-1kg.webp' },
+    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'1kg x 20', image:'/assets/rice/sunrise-extra-long-basmati-rice-1kg-8a4a87cc1fa7.webp' },
+    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'4220A - 2kg x 10', image:'/assets/rice/sunrise-extra-long-basmati-rice-2kg-adbd7cc31b3a.webp' },
+    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'2646A - 5kg x 1', image:'/assets/rice/sunrise-extra-long-basmati-rice-5kg-7a7f4802d71b.webp' },
+    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'1861A - 10kg x 1', image:'/assets/rice/sunrise-extra-long-basmati-rice-10kg-f45f9547fa08.webp' },
+    { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'8235B - 20kg x 1', image:'/assets/rice/sunrise-extra-long-basmati-rice-20kg-f27e03630739.webp' },
 
-    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'1588A - 20kg x 1', image:'/assets/rice/sunrise-golden-sella-basmati-rice-20-kg.webp' },
-    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'2394A - 10kg x 1', image:'/assets/rice/sunrise-golden-sella-basmati-rice-10-kg.webp' },
-    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'2172B - 5kg x 1', image:'/assets/rice/sunrise-golden-sella-basmati-rice-5-kg.webp' },
-    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'1kg x 20', image:'/assets/rice/sunrise-golden-sella-basmati-rice-1-kg.webp' },
+    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'1kg x 20', image:'/assets/rice/sunrise-golden-sella-rice-1kg-8729b2870a02.webp' },
+    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'2172B - 5kg x 1', image:'/assets/rice/sunrise-golden-sella-rice-5kg-61fc0e515f6f.webp' },
+    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'2394A - 10kg x 1', image:'/assets/rice/sunrise-golden-sella-rice-10kg-3b1cec272691.webp' },
+    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'1588A - 20kg x 1', image:'/assets/rice/sunrise-golden-sella-rice-20kg-3503891164b6.webp' },
 
-    { category:'rice', title:'Sunrise Fragrant Jasmine Rice AAAAA', pack:'7412A - 20kg x 1', image:'/assets/rice/sunrise-elephant-jasmine-parfume-rice-20kg.webp' },
-    { category:'rice', title:'Sunrise Fragrant Jasmine Rice AAAAA', pack:'7672A - 5kg x 1', image:'/assets/rice/sunrise-elephant-jasmine-parfume-rice-5kg.webp' },
+    { category:'rice', title:'Sunrise Fragrant Jasmine Rice AAAAA', pack:'7672A - 5kg x 1', image:'/assets/rice/sunrise-fragrant-jasmine-rice-aaaaa-5kg-c327f9f40714.webp' },
+    { category:'rice', title:'Sunrise Fragrant Jasmine Rice AAAAA', pack:'7412A - 20kg x 1', image:'/assets/rice/sunrise-fragrant-jasmine-rice-aaaaa-20kg-2895d40242fa.webp' },
 
-    { category:'rice', title:'Sunrise Elephant Jasmine Broken Rice (1 Time)', pack:'7429A - 20kg x 1', image:'/assets/rice/sunrise-elephant-parfume-jasmin-broken-rice-1x-20kg.webp' },
-    { category:'rice', title:'Sunrise Elephant Jasmine Broken Rice (1 Time)', pack:'7658A - 5kg x 1', image:'/assets/rice/sunrise-elephant-parfume-jasmin-broken-rice-1x-5kg.webp' },
+    { category:'rice', title:'Sunrise Elephant Jasmine Broken Rice (1 Time)', pack:'7658A - 5kg x 1', image:'/assets/rice/sunrise-elephant-jasmine-broken-rice-1-time-5kg-6e939d04f3bd.webp' },
+    { category:'rice', title:'Sunrise Elephant Jasmine Broken Rice (1 Time)', pack:'7429A - 20kg x 1', image:'/assets/rice/sunrise-elephant-jasmine-broken-rice-1-time-20kg-547964cec37e.webp' },
 
-    { category:'rice', title:'Sunrise Elephant Jasmine Broken Rice (2 Times)', pack:'7436A - 20kg x 1', image:'/assets/rice/sunrise-elephant-parfume-jasmin-broken-rice-2x-20kg.webp' },
-    { category:'rice', title:'Sunrise Elephant Jasmine Broken Rice (2 Times)', pack:'1892A - 5kg x 1', image:'/assets/rice/sunrise-elephant-parfume-jasmin-broken-rice-2x-5kg.webp' },
+    { category:'rice', title:'Sunrise Elephant Jasmine Broken Rice (2 Times)', pack:'1892A - 5kg x 1', image:'/assets/rice/sunrise-elephant-jasmine-broken-rice-2-times-5kg-5a1aefc395a2.webp' },
+    { category:'rice', title:'Sunrise Elephant Jasmine Broken Rice (2 Times)', pack:'7436A - 20kg x 1', image:'/assets/rice/sunrise-elephant-jasmine-broken-rice-2-times-20kg-cc4d98a7d2ac.webp' },
 
-    { category:'rice', title:'Sunrise Dragon Jasmine Rice AAA', pack:'4169A - 18kg x 1', image:'/assets/rice/sunrise-dragon-jasmine-rice-18-kg.webp' }
+    { category:'rice', title:'Sunrise Dragon Jasmine Rice AAA', pack:'4169A - 18kg x 1', image:'/assets/rice/sunrise-dragon-jasmine-rice-aaa-18kg-2a2755661195.webp' }
   ];
 
   if (typeof productData !== 'undefined' && Array.isArray(productData)) {
