@@ -40,13 +40,8 @@
     {"category":"spices","group":"Masalas & Curry Blends","title":"National Biryani Masala","pack":"78g","image":"/assets/spices/national-biryani-masala-78g.webp"},
     {"category":"spices","group":"Masalas & Curry Blends","title":"Shama Tandoori Masala","pack":"3223C - 100g x 20\n3445C - 400g x 10\n3636C - 1kg x 6","image":"/assets/cloudinary-shama/spices/tandoori-masala-59576426ffc6.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Chilli Whole Red","pack":"1137A - 100g","image":"/assets/spices/shama-chilli-whole-red.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Schani Bay Leaves","pack":"30g / 50g / 200g / 03679 - 1kg","image":"/assets/spices/schani-bay-leaves-range.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Schani Bay Leaves","pack":"03679 - 1kg","image":"/assets/spices/schani-bay-leaves-1kg.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Dhania Whole (Coriander Seeds)","pack":"1548A - 700g","image":"/assets/spices/heera-dhania-whole-700g.webp"},
-    {"category":"spices","group":"Masalas & Curry Blends","title":"TRS Tandoori Masala","pack":"18998 - 1kg","image":"/assets/spices/trs-tandoori-masala-1kg.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"TRS Green Cardamom","pack":"19154 - 750g","image":"/assets/spices/trs-green-cardamom-750g.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"TRS Green Cardamom","pack":"19155 - 50g","image":"/assets/spices/trs-green-cardamom-50g.webp"},
-    {"category":"spices","group":"Spice Powders","title":"TRS Haldi (Turmeric Powder)","pack":"19170 - 1kg","image":"/assets/spices/trs-haldi-turmeric-powder-1kg.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Jaifal (Nutmeg)","pack":"2639A - 100g","image":"/assets/spices/shama-jaifal-nutmeg-100g.webp"},
     {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"100g","image":"/assets/spices/trs-paprika-100g.webp"},
     {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"400g","image":"/assets/spices/trs-paprika-400g.webp"},
@@ -68,7 +63,7 @@
   window.shamaSpicesCatalogue = {
     cloudinaryTotal:49,
     websiteTotal:spiceProducts20260910.length,
-    excludedFromWebsite:0,
+    excludedFromWebsite:5,
     total:spiceProducts20260910.length,
     sourceFolder:'shama/Spices',
     syncedAt:'2026-10-08'
