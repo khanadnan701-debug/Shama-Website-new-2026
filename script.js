@@ -147,7 +147,7 @@ const productData = [
         "category":  "spices",
         "title":  "Shama Amchur Powder (Mango Powder)",
         "pack":  "3377C\\n100g x 20",
-        "image":  "https://static.wixstatic.com/media/00ae33_e09618eae5644aad85cb7804432e3882~mv2.png"
+        "image":  "/assets/spices/shama-amchur-powder-7f89904e1963.webp"
     },
     {
         "category":  "spices",
@@ -165,7 +165,7 @@ const productData = [
         "category":  "spices",
         "title":  "Shama Haldi Powder (Turmeric Powder)",
         "pack":  "3230C - 100g x 20\\n3452C - 400g x 10\\n3643C - 1kg x 6",
-        "image":  "https://static.wixstatic.com/media/00ae33_9d0728d1944d434d9cf6e146e42f3294~mv2.png"
+        "image":  "/assets/spices/shama-haldi-powder-5a16a3ce7219.webp"
     },
     {
         "category":  "spices",
@@ -213,7 +213,7 @@ const productData = [
         "category":  "spices",
         "title":  "Shama Jeera Powder (Cumin)",
         "pack":  "3184C - 100g x 20\\n3384C - 400g x 10\\n3599C - 1kg x 6",
-        "image":  "https://static.wixstatic.com/media/00ae33_feff7b51347f468ba76cd73e0f7b7d60~mv2.png"
+        "image":  "/assets/spices/shama-jeera-powder-4de189de5161.webp"
     },
     {
         "category":  "spices",
@@ -231,13 +231,13 @@ const productData = [
         "category":  "spices",
         "title":  "Shama Ginger Powder",
         "pack":  "3322C - 100g x 20\\n3544C - 400g x 10\\n3728C - 1kg x 6",
-        "image":  "https://static.wixstatic.com/media/00ae33_35e33ef71a8949f791e85de1b75a1a14~mv2.png"
+        "image":  "/assets/spices/shama-ginger-powder-1467f4999bb8.webp"
     },
     {
         "category":  "spices",
         "title":  "Shama Garlic Powder",
         "pack":  "3353C - 100g x 20\\n3575C - 400g x 10\\n3759C - 1kg x 6",
-        "image":  "https://static.wixstatic.com/media/00ae33_fe8252fafb3748e3b83ad09b5b59419d~mv2.png"
+        "image":  "/assets/spices/shama-garlic-powder-4627d7a36aae.webp"
     },
     {
         "category":  "spices",
@@ -249,13 +249,13 @@ const productData = [
         "category":  "spices",
         "title":  "Shama Garam Masala Whole",
         "pack":  "3834C - 100g x 20\\n3841C - 200g x 10",
-        "image":  "https://static.wixstatic.com/media/00ae33_40e5a0828a344403890fe46e39e3a37c~mv2.jpg"
+        "image":  "/assets/spices/shama-garam-masala-whole-f05e23fe4648.webp"
     },
     {
         "category":  "spices",
         "title":  "Shama Fennel Powder",
         "pack":  "3193C - 100g x 20",
-        "image":  "https://static.wixstatic.com/media/00ae33_07e53faa5c0e4e7a9cc2d8b6eefe910e~mv2.png"
+        "image":  "/assets/spices/shama-fennel-powder-52add60eec1a.webp"
     },
     {
         "category":  "spices",
@@ -273,7 +273,7 @@ const productData = [
         "category":  "spices",
         "title":  "Shama Chilli Powder",
         "pack":  "3162C - 100g x 20\\n3407C - 400g x 10\\n3612C - 1kg x 6",
-        "image":  "https://static.wixstatic.com/media/00ae33_f9b18001e95f40e3a9f500b93722f023~mv2.png"
+        "image":  "/assets/spices/shama-chilli-powder-94061e7791e8.webp"
     },
     {
         "category":  "spices",
@@ -962,7 +962,7 @@ productData.push(...supplementalData);
       group: 'Spice Powders',
       title: 'Shama Amchur Powder (Mango Powder)',
       pack: '3377C - 100g x 20',
-      image: '/assets/cloudinary-shama/spices/aamchur-pwdr-07bd3b989d4e.webp'
+      image: '/assets/spices/shama-amchur-powder-7f89904e1963.webp'
     },
     {
       category: 'spices',
@@ -983,7 +983,7 @@ productData.push(...supplementalData);
       group: 'Spice Powders',
       title: 'Shama Black Pepper Powder',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/black-ppr-pwdr-63f62100a49c.webp'
+      image: '/assets/spices/shama-black-pepper-powder-133b75456065.webp'
     },
     {
       category: 'spices',
@@ -997,21 +997,21 @@ productData.push(...supplementalData);
       group: 'Spice Powders',
       title: 'Shama Chilli Crushed',
       pack: '100g x 20\n400g x 10\n750g\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/chilli-crushed-fd1788da2e6a.webp'
+      image: '/assets/spices/shama-chilli-crushed-08f2c75c3806.webp'
     },
     {
       category: 'spices',
       group: 'Spice Powders',
       title: 'Shama Chilli Powder',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/chilli-powder-7dafcbfa2713.webp'
+      image: '/assets/spices/shama-chilli-powder-94061e7791e8.webp'
     },
     {
       category: 'spices',
       group: 'Spice Powders',
       title: 'Shama Chilli Powder Extra Hot',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/chilli-powder-ex-hot-83352bb36857.webp'
+      image: '/assets/spices/shama-chilli-powder-extra-hot-2186b986cc8c.webp'
     },
     {
       category: 'spices',
@@ -1032,7 +1032,7 @@ productData.push(...supplementalData);
       group: 'Spice Powders',
       title: 'Shama Dhania Powder (Coriander Powder)',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/dhania-powdr-557cd7c15fdc.webp'
+      image: '/assets/spices/shama-dhania-powder-b20fb4946ab2.webp'
     },
     {
       category: 'spices',
@@ -1046,35 +1046,35 @@ productData.push(...supplementalData);
       group: 'Spice Powders',
       title: 'Shama Fennel Powder',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/spices/shama-saunf-fennel-powder.webp'
+      image: '/assets/spices/shama-fennel-powder-52add60eec1a.webp'
     },
     {
       category: 'spices',
       group: 'Masalas & Curry Blends',
       title: 'Shama Garam Masala Powder',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/spices/shama-garam-masala-powder.webp'
+      image: '/assets/spices/shama-garam-masala-powder-552066648895.webp'
     },
     {
       category: 'spices',
       group: 'Masalas & Curry Blends',
       title: 'Shama Garam Masala Whole',
       pack: '100g x 20\n200g x 10\n400g x 10\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/garam-masala-whole-3730b85e8056.webp'
+      image: '/assets/spices/shama-garam-masala-whole-f05e23fe4648.webp'
     },
     {
       category: 'spices',
       group: 'Spice Powders',
       title: 'Shama Garlic Powder',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/garlc-powde-440ad337c04c.webp'
+      image: '/assets/spices/shama-garlic-powder-4627d7a36aae.webp'
     },
     {
       category: 'spices',
       group: 'Spice Powders',
       title: 'Shama Ginger Powder',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/ginger-powder-1298704d8c20.webp'
+      image: '/assets/spices/shama-ginger-powder-1467f4999bb8.webp'
     },
     {
       category: 'spices',
@@ -1088,14 +1088,14 @@ productData.push(...supplementalData);
       group: 'Spice Powders',
       title: 'Shama Haldi Powder (Turmeric Powder)',
       pack: '3230C - 100g x 20\n3452C - 400g x 10\n3643C - 1kg x 6',
-      image: '/assets/cloudinary-shama/spices/haldi-powder-95d8ec2f7fa6.webp'
+      image: '/assets/spices/shama-haldi-powder-5a16a3ce7219.webp'
     },
     {
       category: 'spices',
       group: 'Spice Powders',
       title: 'Shama Jeera Powder (Cumin)',
       pack: '3184C - 100g x 20\n3384C - 400g x 10\n3599C - 1kg x 6',
-      image: '/assets/cloudinary-shama/spices/jeera-pwdr-3d7e9d0a3df6.webp'
+      image: '/assets/spices/shama-jeera-powder-4de189de5161.webp'
     },
     {
       category: 'spices',
@@ -1123,14 +1123,14 @@ productData.push(...supplementalData);
       group: 'Masalas & Curry Blends',
       title: 'Shama Madras Curry Hot',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/madras-curry-hot-d1a56ca66b1f.webp'
+      image: '/assets/spices/shama-madras-curry-hot-86b94c1f337a.webp'
     },
     {
       category: 'spices',
       group: 'Masalas & Curry Blends',
       title: 'Shama Madras Curry Mild',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/madras-curry-mild-54fa6fddf531.webp'
+      image: '/assets/spices/shama-madras-curry-mild-d44b9ecb516e.webp'
     },
     {
       category: 'spices',
@@ -1168,7 +1168,7 @@ productData.push(...supplementalData);
       image: '/assets/cloudinary-shama/spices/tandoori-masala-59576426ffc6.webp'
     },
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Brown Mustard Seed","pack":"400g","image":"/assets/spices/shama-brown-mustard-seed-400g.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Chilli Whole Red","pack":"Contact us for available pack sizes","image":"/assets/spices/shama-chilli-whole-red.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Chilli Whole Red","pack":"Contact us for available pack sizes","image":"/assets/spices/shama-chilli-whole-red-be7f55a77e9a.webp"},
     {"category":"spices","group":"Masalas & Curry Blends","title":"Shama Panch Puran","pack":"1kg / 100g","image":"/assets/spices/shama-panch-puran-100g.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Schani Bay Leaves","pack":"1kg","image":"/assets/spices/schani-bay-leaves-1kg.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Dhania Whole (Coriander Seeds)","pack":"700g","image":"/assets/spices/heera-dhania-whole-700g.webp"},
@@ -1297,7 +1297,7 @@ productData.push(...supplementalData);
 
 const categories=[
  {slug:'rice',name:'Rice',desc:'Fragrant grains for every table',image:'/assets/rice/shama-super-kernal-par-boiled-sella-rice-5kg-b230c6dd5faf.webp'},
- {slug:'spices',name:'Spices',desc:'Bold aroma, vivid colour',image:'/assets/spices/shama-garam-masala-powder.webp'},
+ {slug:'spices',name:'Spices',desc:'Bold aroma, vivid colour',image:'/assets/spices/shama-garam-masala-powder-552066648895.webp'},
  {slug:'flour',name:'Flour & Lentiles',desc:'Wholesome kitchen staples',image:'/assets/flour/shama-chakki-gold-atta-5kg.webp?v=20261019-flour-newzip-v2'},
  {slug:'frozen',name:'Frozen',desc:'Convenience, without compromise',image:'/assets/cloudinary-shama/frozen/shama-chicken-tikka-samosa-20pcs-fd4740726fb5.webp'},
  {slug:'beverages',name:'Beverages',desc:'Refreshingly familiar',image:'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=85'},
