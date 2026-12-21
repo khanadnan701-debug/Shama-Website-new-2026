@@ -36,16 +36,17 @@
     {"category":"spices","group":"Masalas & Curry Blends","title":"Shama Madras Curry Hot","pack":"3155C - 100g x 20\n3391C - 400g x 10\n3605C - 1kg x 6","image":"/assets/spices/shama-madras-curry-hot-86b94c1f337a.webp"},
     {"category":"spices","group":"Masalas & Curry Blends","title":"Shama Madras Curry Mild","pack":"3186C - 100g x 20\n3421C - 400g x 10\n1182A - 1kg x 6","image":"/assets/spices/shama-madras-curry-mild-d44b9ecb516e.webp"},
     {"category":"spices","group":"Spice Powders","title":"Shama Amchur Powder (Mango Powder)","pack":"3377C - 100g x 20","image":"/assets/spices/shama-amchur-powder-7f89904e1963.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Chilli Whole Red","pack":"1137A - 100g","image":"/assets/spices/shama-chilli-whole-red-be7f55a77e9a.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Chilli Whole Red","pack":"1137A - 100g","image":"/assets/spices/shama-chilli-whole-red-2936da89b169.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Star Anise","pack":"2868 - 50g x 20\n19140 - 500g","image":"/assets/spices/shama-star-anise-f85d0d17227d.webp"},
     {"category":"spices","group":"Masalas & Curry Blends","title":"National Biryani Masala","pack":"78g","image":"/assets/spices/national-biryani-masala-78g.webp"},
     {"category":"spices","group":"Masalas & Curry Blends","title":"Shama Tandoori Masala","pack":"3223C - 100g x 20\n3445C - 400g x 10\n3636C - 1kg x 6","image":"/assets/spices/shama-tandoori-masala-3357d2028f1b.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Schani Bay Leaves","pack":"03679 - 1kg","image":"/assets/spices/schani-bay-leaves-1kg.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Dhania Whole (Coriander Seeds)","pack":"1548A - 700g","image":"/assets/spices/heera-dhania-whole-700g.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Jaifal (Nutmeg)","pack":"2639A - 100g","image":"/assets/spices/shama-jaifal-nutmeg-100g.webp"},
-    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"100g","image":"/assets/spices/trs-paprika-100g.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Schani Bay Leaves","pack":"300g","image":"/assets/spices/schani-bay-leaves-300g-544150b961d7.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Dhania Whole (Coriander Seeds)","pack":"1548A - 700g","image":"/assets/spices/heera-dhania-whole-700g-fc3faee182ed.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Jaifal (Nutmeg)","pack":"2639A - 100g","image":"/assets/spices/shama-jaifal-nutmeg-100g-ec1a488d88ff.webp"},
     {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"1kg","image":"/assets/spices/trs-paprika-1kg-09fcb51d2e9d.webp"},
     {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"400g","image":"/assets/spices/trs-paprika-400g-2324a095f466.webp"}
+    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"100g","image":"/assets/spices/trs-paprika-100g-c7fc86e9ad86.webp"},
   ];
 
   const shamaFirst = item => /^Shama\b/i.test(String(item?.title || '')) ? 0 : 1;
