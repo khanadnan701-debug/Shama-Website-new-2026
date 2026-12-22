@@ -86,7 +86,7 @@
       category: 'flour',
       title: 'TRS Besan Gram Flour',
       pack: '8222A - 1kg',
-      image: '/assets/flour/photo-unavailable.svg'
+      image: '/assets/flour/trs-besan-gram-flour-1kg-468b625cc9ac.webp'
     },
     {
       category: 'flour',
