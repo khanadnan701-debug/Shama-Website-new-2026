@@ -35,6 +35,11 @@
     'Shama_masoor_dal_5kg': '1984A - 5kg'
   });
 
+  const framedPhotos = {
+    Shama_desi_black_eye_beans_1kg: '/assets/lentils/shama-desi-black-eye-beans-1kg-9bd591efe8a1.webp',
+    Shama_desi_chana_dal_1kg: '/assets/lentils/shama-desi-chana-dal-1kg-0ef07af48d08.webp'
+  };
+
   const lentilProducts = [
     ['Shama Desi Black Eye Beans','Shama_desi_black_eye_beans_1kg'],
     ['Shama Desi Urad Dal','Shama_desi_urad_dal_1kg_2'],
@@ -64,7 +69,7 @@
     category:'flour',
     title,
     pack: PRODUCT_PACK_CODES[id] || (dualSizeTitles.has(title) ? '1kg & 2kg' : '1kg'),
-    image:`/assets/lentils/${id.replaceAll('_','-').toLowerCase()}.webp`
+    image:framedPhotos[id] || `/assets/lentils/${id.replaceAll('_','-').toLowerCase()}.webp`
   }));
 
   const nonFlourProducts = productData.filter(item => item.category !== 'flour');
