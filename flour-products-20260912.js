@@ -32,7 +32,7 @@
       category: 'flour',
       title: 'Shama Chapati Atta Medium',
       pack: '0062A - 10kg',
-      image: '/assets/flour/photo-unavailable.svg'
+      image: '/assets/flour/shama-chapati-atta-medium-10kg-8db7b8a552cb.webp'
     },
     {
       category: 'flour',
