@@ -37,8 +37,23 @@
 
   const framedPhotos = {
     Shama_desi_chana_dal_1kg_2: '/assets/lentils/shama-desi-chana-dal-1kg-2-ccd7abf9bf8c.webp',
-    Shama_desi_black_eye_beans_1kg: '/assets/lentils/shama-desi-black-eye-beans-1kg-9bd591efe8a1.webp',
-    Shama_desi_chana_dal_1kg: '/assets/lentils/shama-desi-chana-dal-1kg-0ef07af48d08.webp'
+    Shama_desi_black_eye_beans_1kg: '/assets/lentils/shama-desi-black-eye-beans-1kg-3ffd00dcb146.webp',
+    Shama_desi_chana_dal_1kg: '/assets/lentils/shama-desi-chana-dal-1kg-5a2e6af5f4b0.webp',
+    Shama_desi_kala_chana_1kg: '/assets/lentils/shama-desi-kala-chana-1kg-4465b952fe47.webp',
+    Shama_desi_kidney_beans_1kg: '/assets/lentils/shama-desi-kidney-beans-1kg-d74d2935ccc9.webp',
+    Shama_desi_masoor_dal_whole_1kg: '/assets/lentils/shama-desi-masoor-dal-whole-1kg-9cf8576344b1.webp',
+    Shama_desi_masoor_dal_1kg: '/assets/lentils/shama-desi-masoor-dal-1kg-688094892006.webp',
+    Shama_desi_moong_dal_1kg: '/assets/lentils/shama-desi-moong-dal-1kg-54a54c1ea3e2.webp',
+    Shama_desi_moong_whole_1kg: '/assets/lentils/shama-desi-moong-whole-1kg-73fe515a4fbd.webp',
+    Shama_desi_rajma_1kg: '/assets/lentils/shama-desi-rajma-1kg-0eb5ea9d9278.webp',
+    Shama_desi_toor_dal_1kg: '/assets/lentils/shama-desi-toor-dal-1kg-744abdf3d74e.webp',
+    Shama_desi_urad_dal_chilka_1kg: '/assets/lentils/shama-desi-urad-dal-chilka-1kg-9ca1e49230d1.webp',
+    Shama_desi_urad_dal_1kg: '/assets/lentils/shama-desi-urad-dal-1kg-031eaaeedbba.webp',
+    Shama_desi_urad_gota1kg: '/assets/lentils/shama-desi-urad-gota1kg-d85132e08b28.webp',
+    Shama_desi_urad_whole_1kg: '/assets/lentils/shama-desi-urad-whole-1kg-e01054e1974b.webp',
+    Shama_desi_white_chick_peas_1kg: '/assets/lentils/shama-desi-white-chick-peas-1kg-0d8da37d0580.webp',
+    Shama_desi_yellow_split_peas_1kg: '/assets/lentils/shama-desi-yellow-split-peas-1kg-51ea830f8751.webp',
+    Shama_masoor_dal_5kg: '/assets/lentils/shama-masoor-dal-5kg-da096a7556c3.webp'
   };
 
   const lentilProducts = [
