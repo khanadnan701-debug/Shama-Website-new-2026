@@ -969,14 +969,14 @@ productData.push(...supplementalData);
       group: 'Whole Spices & Seeds',
       title: 'Shama Black Cardamom',
       pack: '50g x 20\n200g x 10\n750g x 6',
-      image: '/assets/cloudinary-shama/spices/black-cardemom-0d4100f9ed82.webp'
+      image: '/assets/spices/shama-black-cardamom-1df0048db39c.webp'
     },
     {
       category: 'spices',
       group: 'Whole Spices & Seeds',
       title: 'Shama Black Mustard Seed',
       pack: '100g x 20\n400g x 10\n1kg x 6',
-      image: '/assets/spices/shama-black-mustard-seed.webp'
+      image: '/assets/spices/shama-black-mustard-218785518dec.webp'
     },
     {
       category: 'spices',
@@ -990,7 +990,7 @@ productData.push(...supplementalData);
       group: 'Whole Spices & Seeds',
       title: 'Shama Black Pepper Whole',
       pack: '50g x 20\n100g\n200g x 10\n750g x 6\n1kg',
-      image: '/assets/cloudinary-shama/spices/black-ppr-whole-0b982775781b.webp'
+      image: '/assets/spices/shama-black-pepper-whole-d3222ca35275.webp'
     },
     {
       category: 'spices',
@@ -1018,14 +1018,14 @@ productData.push(...supplementalData);
       group: 'Whole Spices & Seeds',
       title: 'Shama Dalchini Whole (Cinnamon Sticks)',
       pack: '3360C - 50g x 20\n3582C - 200g x 10\n3766C - 400g x 6\n2486A - 1.5kg x 1',
-      image: '/assets/spices/shama-dalchini-whole.webp'
+      image: '/assets/spices/shama-dalchini-whole-df38e5fd3f3d.webp'
     },
     {
       category: 'spices',
       group: 'Whole Spices & Seeds',
       title: 'Shama Cloves Whole',
       pack: '3308A - 50g x 20\n3520C - 200g x 10\n3704C - 750g x 6',
-      image: '/assets/cloudinary-shama/spices/cloves-whole-3813c155763a.webp'
+      image: '/assets/spices/shama-cloves-whole-b1e79bc4d2ac.webp'
     },
     {
       category: 'spices',
@@ -1039,7 +1039,7 @@ productData.push(...supplementalData);
       group: 'Whole Spices & Seeds',
       title: 'Shama Dhania Whole (Coriander Seeds)',
       pack: '100g x 20\n200g\n400g x 10\n750g\n1kg x 6',
-      image: '/assets/cloudinary-shama/spices/dhania-whole-56cb34161cf6.webp'
+      image: '/assets/spices/shama-dhania-whole-24a7fc4a2834.webp'
     },
     {
       category: 'spices',
@@ -1081,7 +1081,7 @@ productData.push(...supplementalData);
       group: 'Whole Spices & Seeds',
       title: 'Shama Green Cardamom',
       pack: '3346C - 50g x 20\n3568C - 200g x 10\n3742C - 750g x 6',
-      image: '/assets/cloudinary-shama/spices/green-cardemom-b42b0dc73633.webp'
+      image: '/assets/spices/shama-green-cardamom-cba4152eca69.webp'
     },
     {
       category: 'spices',
@@ -1102,21 +1102,21 @@ productData.push(...supplementalData);
       group: 'Whole Spices & Seeds',
       title: 'Shama Jeera Whole (Cumin)',
       pack: '3292C - 100g x 20\n3513C - 400g x 10\n3698C - 1kg x 6',
-      image: '/assets/cloudinary-shama/spices/jeera-whole-7984dda84081.webp'
+      image: '/assets/spices/shama-jeera-whole-1bcb7fc1711a.webp'
     },
     {
       category: 'spices',
       group: 'Whole Spices & Seeds',
       title: 'Shama Kalonji (Nigella Seeds)',
       pack: '2950C - 100g x 20\n2967C - 300g x 10\n800g',
-      image: '/assets/cloudinary-shama/spices/kalonji-c5d7df0557cd.webp'
+      image: '/assets/spices/shama-kalonji-d1a7d4f8e001.webp'
     },
     {
       category: 'spices',
       group: 'Whole Spices & Seeds',
       title: 'Shama Ajwain (Lovage Seeds)',
       pack: '2806C - 100g x 20\n2882A - 300g x 10\n2875A - 1kg x 6',
-      image: '/assets/spices/shama-ajwain.webp'
+      image: '/assets/spices/shama-ajwain-7d51c81d33b9.webp'
     },
     {
       category: 'spices',
@@ -1137,21 +1137,21 @@ productData.push(...supplementalData);
       group: 'Whole Spices & Seeds',
       title: 'Shama Methi Seeds (Fenugreek)',
       pack: '3285C - 100g x 20\n3506C - 400g x 10\n3681C - 1kg x 6',
-      image: '/assets/cloudinary-shama/spices/methi-seeds-7aebf31a027a.webp'
+      image: '/assets/spices/shama-methi-seeds-110be87863e7.webp'
     },
     {
       category: 'spices',
       group: 'Whole Spices & Seeds',
       title: 'Shama Saunf (Fennel Seeds)',
       pack: '3247C - 100g x 20\n3469C - 400g x 10\n3650C - 1kg x 6',
-      image: '/assets/cloudinary-shama/spices/saunf-cbcc990a6a38.webp'
+      image: '/assets/spices/shama-saunf-e39926cc824f.webp'
     },
     {
       category: 'spices',
       group: 'Whole Spices & Seeds',
       title: 'Shama Star Anise',
       pack: '2868C - 50g x 20\n500g',
-      image: '/assets/cloudinary-shama/spices/star-anise-ca0bcdf71e18.webp'
+      image: '/assets/spices/shama-star-anise-f85d0d17227d.webp'
     },
     {
       category: 'spices',
@@ -1165,22 +1165,22 @@ productData.push(...supplementalData);
       group: 'Masalas & Curry Blends',
       title: 'Shama Tandoori Masala',
       pack: '3223C - 100g x 20\n3445C - 400g x 10\n3636C - 1kg x 6',
-      image: '/assets/cloudinary-shama/spices/tandoori-masala-59576426ffc6.webp'
+      image: '/assets/spices/shama-tandoori-masala-3357d2028f1b.webp'
     },
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Brown Mustard Seed","pack":"400g","image":"/assets/spices/shama-brown-mustard-seed-400g.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Brown Mustard Seed","pack":"400g","image":"/assets/spices/shama-brown-mustard-seed-35232e6b924a.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Chilli Whole Red","pack":"Contact us for available pack sizes","image":"/assets/spices/shama-chilli-whole-red-be7f55a77e9a.webp"},
-    {"category":"spices","group":"Masalas & Curry Blends","title":"Shama Panch Puran","pack":"1kg / 100g","image":"/assets/spices/shama-panch-puran-100g.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Schani Bay Leaves","pack":"1kg","image":"/assets/spices/schani-bay-leaves-1kg.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Dhania Whole (Coriander Seeds)","pack":"700g","image":"/assets/spices/heera-dhania-whole-700g.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Black Cardamom","pack":"50g","image":"/assets/spices/heera-black-cardamom-50g.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Black Cardamom","pack":"700g","image":"/assets/spices/heera-black-cardamom-700g.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Bay Leaves","pack":"1kg","image":"/assets/spices/heera-bay-leaves-1kg.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Jaifal (Nutmeg)","pack":"100g","image":"/assets/spices/shama-jaifal-nutmeg-100g.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Kasuri Methi","pack":"100g","image":"/assets/spices/shama-kasuri-methi-100g.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Kasuri Methi","pack":"1kg","image":"/assets/spices/shama-kasuri-methi-1kg.webp"},
-    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"100g","image":"/assets/spices/trs-paprika-100g.webp"},
-    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"400g","image":"/assets/spices/trs-paprika-400g.webp"},
-    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"1kg","image":"/assets/spices/trs-paprika-1kg.webp"},
+    {"category":"spices","group":"Masalas & Curry Blends","title":"Shama Panch Puran","pack":"1kg / 100g","image":"/assets/spices/shama-punchpooran-100g-dbd3f4462b7f.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Schani Bay Leaves","pack":"300g","image":"/assets/spices/schani-bay-leaves-300g-544150b961d7.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Dhania Whole (Coriander Seeds)","pack":"700g","image":"/assets/spices/heera-dhania-whole-700g-fc3faee182ed.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Black Cardamom","pack":"50g","image":"/assets/spices/heera-black-cardamom-50g-d5a285d72538.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Black Cardamom","pack":"700g","image":"/assets/spices/heera-black-cardamom-700g-a7d9cd73a000.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Bay Leaves","pack":"1kg","image":"/assets/spices/heera-bay-leaves-5f8860cb3919.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Jaifal (Nutmeg)","pack":"100g","image":"/assets/spices/shama-jaifal-nutmeg-100g-ec1a488d88ff.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Kasuri Methi","pack":"100g","image":"/assets/spices/shama-kasuri-methi-100g-768febefc55c.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Kasuri Methi","pack":"1kg","image":"/assets/spices/shama-kasuri-methi-1kg-25527bd245b5.webp"},
+    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"100g","image":"/assets/spices/trs-paprika-100g-c7fc86e9ad86.webp"},
+    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"400g","image":"/assets/spices/trs-paprika-400g-2324a095f466.webp"},
+    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"1kg","image":"/assets/spices/trs-paprika-1kg-09fcb51d2e9d.webp"},
   ];
   const shamaFirst = item => /^Shama\b/i.test(String(item?.title || '')) ? 0 : 1;
   spices.sort((a,b) => shamaFirst(a) - shamaFirst(b));
