@@ -36,7 +36,6 @@
   });
 
   const framedPhotos = {
-    Shama_desi_chana_dal_1kg_2: '/assets/lentils/shama-desi-chana-dal-1kg-2-ccd7abf9bf8c.webp',
     Shama_desi_black_eye_beans_1kg: '/assets/lentils/shama-desi-black-eye-beans-1kg-3ffd00dcb146.webp',
     Shama_desi_chana_dal_1kg: '/assets/lentils/shama-desi-chana-dal-1kg-5a2e6af5f4b0.webp',
     Shama_desi_kala_chana_1kg: '/assets/lentils/shama-desi-kala-chana-1kg-4465b952fe47.webp',
@@ -58,14 +57,12 @@
 
   const lentilProducts = [
     ['Shama Desi Black Eye Beans','Shama_desi_black_eye_beans_1kg'],
-    ['Shama Desi Urad Dal','Shama_desi_urad_dal_1kg_2'],
     ['Shama Desi Chana Dal','Shama_desi_chana_dal_1kg'],
     ['Shama Desi Toor Dal','Shama_desi_toor_dal_1kg'],
     ['Shama Desi Kidney Beans','Shama_desi_kidney_beans_1kg'],
     ['Shama Desi Masoor Dal','Shama_desi_masoor_dal_1kg'],
     ['Shama Desi Dal Whole','Shama_desi_dal_whole_1kg'],
     ['Shama Desi Urad Dal','Shama_desi_urad_dal_1kg'],
-    ['Shama Desi Urad Whole','Shama_desi_urad_1kg'],
     ['Shama Desi Kala Chana','Shama_desi_kala_chana_1kg'],
     ['Shama Desi Moong Whole','Shama_desi_moong_whole_1kg'],
     ['Shama Desi Moong Dal','Shama_desi_moong_dal_1kg'],
@@ -73,14 +70,10 @@
     ['Shama Desi Rajma','Shama_desi_rajma_1kg'],
     ['Shama Desi White Chick Peas','Shama_desi_white_chick_peas_1kg'],
     ['Shama Desi Yellow Split Peas','Shama_desi_yellow_split_peas_1kg'],
-    ['Shama Desi Masoor Dal','Shama_desi_masoor_dal_1kg_2'],
-    ['Shama Desi Moong Dal','Shama_desi_moong_dal_1kg_2'],
-    ['Shama Desi Chana Dal','Shama_desi_chana_dal_1kg_2'],
     ['Shama Desi Urad Dal Chilka','Shama_desi_urad_dal_chilka_1kg'],
     ['Shama Masoor Dal','Shama_masoor_dal_5kg'],
     ['Shama Desi Urad Gota','Shama_desi_urad_gota1kg'],
     ['Shama Desi Urad Whole','Shama_desi_urad_whole_1kg'],
-    ['Shama Desi Toor Dal','Shama_desi_toor_dal_1kg_2']
   ].map(([title, id]) => ({
     category:'flour',
     title,
