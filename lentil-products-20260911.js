@@ -36,6 +36,7 @@
   });
 
   const framedPhotos = {
+    Shama_desi_chana_dal_1kg_2: '/assets/lentils/shama-desi-chana-dal-1kg-2-ccd7abf9bf8c.webp',
     Shama_desi_black_eye_beans_1kg: '/assets/lentils/shama-desi-black-eye-beans-1kg-9bd591efe8a1.webp',
     Shama_desi_chana_dal_1kg: '/assets/lentils/shama-desi-chana-dal-1kg-0ef07af48d08.webp'
   };
