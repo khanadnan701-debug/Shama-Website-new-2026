@@ -26,7 +26,7 @@
       category: 'flour',
       title: 'Shama Besan',
       pack: '4879A - 1kg',
-      image: '/assets/flour/trs-gram-flour-1kg-25a1ad0dead1.webp'
+      image: '/assets/flour/shama-gram-flour-box-299d48510b76.webp'
     },
     {
       category: 'flour',
@@ -116,7 +116,7 @@
 
 
   // Keep alternate pack shots attached to the existing Besan listing.
-  const besanPhotos = ["/assets/flour/shama-gram-flour-box-299d48510b76.webp","/assets/flour/shama-gram-flour-box-285e416f0f77.webp"];
+  const besanPhotos = ["/assets/flour/shama-gram-flour-box-285e416f0f77.webp"];
   document.addEventListener('shama:product-simple-rendered', () => {
     const zoom = document.querySelector('.simple-product-zoom[data-zoom-title="Shama Besan"]');
     if (!zoom || zoom.parentElement.querySelector('.besan-gallery')) return;
