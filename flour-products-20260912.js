@@ -26,7 +26,7 @@
       category: 'flour',
       title: 'Shama Besan',
       pack: '4879A - 1kg',
-      image: '/assets/flour/shama-besan-1kg-bf77f60289ab.webp'
+      image: '/assets/flour/trs-gram-flour-1kg-25a1ad0dead1.webp'
     },
     {
       category: 'flour',
