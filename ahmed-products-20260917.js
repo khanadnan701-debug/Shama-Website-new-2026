@@ -138,7 +138,7 @@
   "Ahmed_mango_jelly_80g": "/assets/cloudinary-shama/ahmed/ahmed-mango-jelly-80g-3514509472b7.webp?v=20261226",
   "Ahmed_mind_sauce_300g": "/assets/cloudinary-shama/ahmed/ahmed-mind-sauce-300g-4a3d535d83ce.webp?v=20261226",
   "Ahmed_mixed_fruit_jelly_80g": "/assets/cloudinary-shama/ahmed/ahmed-mixed-fruit-jelly-80g-96327428bdb4.webp",
-  "Ahmed_mixed_pickle_1kg": "/assets/cloudinary-shama/ahmed/ahmed-mixed-pickle-1kg-547ab8c22dfa.webp",
+  "Ahmed_mixed_pickle_1kg": "/assets/cloudinary-shama/ahmed/ahmed-mixed-pickle-1kg-c0b2b8f50933.webp",
   "Ahmed_orange_jelly_80g": "/assets/cloudinary-shama/ahmed/ahmed-orange-jelly-80g-310e60c98346.webp",
   "Ahmed_pheni_150g": "/assets/cloudinary-shama/ahmed/ahmed-pheni-150g-dc91319c8d5e.webp?v=20261226",
   "Ahmed_pineapple_jelly_80g": "/assets/cloudinary-shama/ahmed/ahmed-pineapple-jelly-80g-3418eabe4dc5.webp",
