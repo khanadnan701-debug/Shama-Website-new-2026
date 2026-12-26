@@ -2,7 +2,7 @@
 (() => {
   const spiceProducts20260910 = [
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Ajwain (Lovage Seeds)","pack":"2806C - 100g x 20\n2882A - 300g x 10\n19047 - 1kg x 6","image":"/assets/spices/shama-ajwain-7d51c81d33b9.webp"},
-    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Bay Leaves","pack":"","image":"/assets/spices/shama-bay-leaves-ccc739005ebe.webp"},
+    {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Bay Leaves","pack":"10g / 30g","image":"/assets/spices/shama-bay-leaves-84987862f5a6.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Black Cardamom","pack":"3339C - 50g x 20\n3551C - 200g x 10\n3735C - 750g x 6","image":"/assets/spices/shama-black-cardamom-1df0048db39c.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Black Mustard Seed","pack":"3179C - 100g x 20\n3414 - 400g x 10\n1kg x 6","image":"/assets/spices/shama-black-mustard-218785518dec.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Black Pepper Whole","pack":"50g x 20\n3254C - 100g\n200g x 10\n750g x 6\n0840A - 1kg","image":"/assets/spices/shama-black-pepper-whole-d3222ca35275.webp"},
@@ -44,7 +44,7 @@
     {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Dhania Whole (Coriander Seeds)","pack":"1548A - 700g","image":"/assets/spices/heera-dhania-whole-700g-fc3faee182ed.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Jaifal (Nutmeg)","pack":"2639A - 100g","image":"/assets/spices/shama-jaifal-nutmeg-100g-ec1a488d88ff.webp"},
     {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"1kg","image":"/assets/spices/trs-paprika-1kg-09fcb51d2e9d.webp"},
-    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"400g","image":"/assets/spices/trs-paprika-400g-2324a095f466.webp"}
+    {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"400g","image":"/assets/spices/trs-paprika-400g-2324a095f466.webp"},
     {"category":"spices","group":"Spice Powders","title":"TRS Paprika","pack":"100g","image":"/assets/spices/trs-paprika-100g-c7fc86e9ad86.webp"},
   ];
 
