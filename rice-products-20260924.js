@@ -56,7 +56,7 @@
     { category:'rice', title:'Sunrise Extra Long Basmati Rice', pack:'8235B - 20kg x 1', image:'/assets/rice/sunrise-extra-long-basmati-rice-20kg-f27e03630739.webp' },
 
     { category:'rice', title:'Sunrise Golden Sella Rice', pack:'1kg x 20', image:'/assets/rice/sunrise-golden-sella-rice-1kg-8729b2870a02.webp' },
-    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'2172B - 5kg x 1', image:'/assets/rice/sunrise-golden-sella-rice-5kg-61fc0e515f6f.webp' },
+    { category:'rice', title:'Sunrise Golden Sella Rice', pack:'2172B - 5kg x 1', image:'/assets/rice/sunrise-golden-sella-rice-5kg-892a77e7ebe4.webp' },
     { category:'rice', title:'Sunrise Golden Sella Rice', pack:'2394A - 10kg x 1', image:'/assets/rice/sunrise-golden-sella-rice-10kg-3b1cec272691.webp' },
     { category:'rice', title:'Sunrise Golden Sella Rice', pack:'1588A - 20kg x 1', image:'/assets/rice/sunrise-golden-sella-rice-20kg-3503891164b6.webp' },
 
