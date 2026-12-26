@@ -35,15 +35,12 @@
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'4633A - 1kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-1kg-ff5bae4d9137.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'0253A - 5kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-5kg-86fb2ea86248.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'4251A - 18kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-18kg-2aed38750641.webp' },
-    { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'20kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-20kg-f82e34abdbbc.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (2 Times)', pack:'9911A - 1kg x 1', image:'/assets/rice/shama-thai-jasmine-2-volta-1kg-c392daa51af5.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (2 Times)', pack:'0277A - 5kg x 1', image:'/assets/rice/shama-thai-jasmine-2-volta-5kg-e718a70d70fc.webp' },
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (2 Times)', pack:'4251B - 18kg x 1', image:'/assets/rice/shama-thai-jasmine-2-volta-18kg-b95de7216600.webp' },
-    { category:'rice', title:'Shama Thai Jasmine Broken Rice (2 Times)', pack:'20kg x 1', image:'/assets/rice/shama-thai-jasmine-2-volta-20kg-5a4800dc183c.webp' },
 
     // SHAMA — Other rice
     { category:'rice', title:'Shama Sona Masoori Rice', pack:'19187 - 5kg x 1', image:'/assets/rice/sona-masoori-5kg-e51faed74f9a.webp' },
-    { category:'rice', title:'Shama Sona Masoori Rice', pack:'10kg', image:'/assets/rice/sona-masoori-10kg-d9f27f8e0d97.webp' },
     { category:'rice', title:'Shama Sona Masoori Rice', pack:'20kg', image:'/assets/rice/sona-masoori-20kg-caf52aced8ab.webp' },
     { category:'rice', title:'Shama Broken Basmati Rice', pack:'2219A - 5kg x 1', image:'/assets/rice/shama-broken-basmati-rice-5kg-3f7ed3927461.webp' },
     { category:'rice', title:'Shama Broken Basmati Rice', pack:'2226A - 20kg x 1', image:'/assets/rice/shama-broken-basmati-rice-20kg-66e0198f5e0a.webp' },

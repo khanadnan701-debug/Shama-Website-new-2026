@@ -8,7 +8,7 @@
       category: 'dry-fruits',
       title: 'Shama Coconut Powder',
       pack: '0390A - 400g',
-      image: '/assets/cloudinary-shama/dry-fruits/shama-coconut-powder-400gm-78cbef8970be.webp'
+      image: '/assets/dry-fruits/0390a-a1df6ba3d914.webp'
     },
     {
       category: 'dry-fruits',
@@ -26,7 +26,7 @@
       category: 'dry-fruits',
       title: 'Shama Golden Raisin',
       pack: '6377A - 100g',
-      image: '/assets/cloudinary-shama/dry-fruits/shama-golden-raisin-100g-9ad60bda9522.webp'
+      image: '/assets/dry-fruits/6377a-fc406239b121.webp'
     },
     {
       category: 'dry-fruits',
@@ -62,7 +62,7 @@
       category: 'dry-fruits',
       title: 'Shama Raw Cashews',
       pack: '0703A - 100g',
-      image: '/assets/cloudinary-shama/dry-fruits/shama-raw-cashews-100gm-fc332664601b.webp'
+      image: '/assets/dry-fruits/0703a-24e5ae94fa47.webp'
     },
     {
       category: 'dry-fruits',
@@ -80,7 +80,7 @@
       category: 'dry-fruits',
       title: 'Shama Desiccated Coconut',
       pack: '5753 - 1kg',
-      image: '/assets/cloudinary-shama/dry-fruits/shama-desicated-coconut-1kg-6ffbd17b0b09.webp'
+      image: '/assets/dry-fruits/5753-77aa778ff503.webp'
     },
     {
       category: 'dry-fruits',
@@ -163,7 +163,7 @@
     "category": "dry-fruits",
     "title": "Exotic Mix",
     "pack": "4705A - 250g",
-    "image": "/assets/cloudinary-shama/dry-fruits/melange-exotique-250-gm-3e97c1998065.webp"
+    "image": "/assets/dry-fruits/4705a-05ef5ca5ba17.webp"
   },
   {
     "category": "dry-fruits",
@@ -175,7 +175,7 @@
     "category": "dry-fruits",
     "title": "Broken Cashews",
     "pack": "19065 - 1kg",
-    "image": "/assets/cloudinary-shama/dry-fruits/noix-de-cajou-casse-1kg-21cf28791ba1.webp"
+    "image": "/assets/dry-fruits/19065-04fcc7a13b91.webp"
   },
   {
     "category": "dry-fruits",
@@ -187,49 +187,49 @@
     "category": "dry-fruits",
     "title": "Raw Cashews",
     "pack": "19006 - 250g",
-    "image": "/assets/cloudinary-shama/dry-fruits/noix-de-cajou-crues-250gr-81be37358577.webp"
+    "image": "/assets/dry-fruits/19006-5607305db0fc.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Exotic Mix",
     "pack": "19064 - 1kg",
-    "image": "/assets/cloudinary-shama/dry-fruits/melange-exotique-1kg-d1659dae8a65.webp"
+    "image": "/assets/dry-fruits/19064-41a902cc6011.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Exotic Mix",
     "pack": "19001 - 500g",
-    "image": "/assets/cloudinary-shama/dry-fruits/melange-exotique-500gr-4e5a71112d4d.webp"
+    "image": "/assets/dry-fruits/19001-60bca7d120b9.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Raw Shelled Peanuts",
     "pack": "0016 - 500g",
-    "image": "/assets/cloudinary-shama/dry-fruits/arachides-decortiquees-crues-500g-8b4002178d0f.webp"
+    "image": "/assets/dry-fruits/0016-3bca892e1181.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Raw Cashews",
     "pack": "0622A - 500g",
-    "image": "/assets/cloudinary-shama/dry-fruits/noix-de-cajou-crues-500-gm-2bdb4e534582.webp"
+    "image": "/assets/dry-fruits/0622a-a7e892744344.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Broken Cashews",
     "pack": "1482 - 500g",
-    "image": "/assets/cloudinary-shama/dry-fruits/noix-de-cajou-cassee-500-gm-0223632d3c51.webp"
+    "image": "/assets/dry-fruits/1482-9063d1daaa8a.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Roasted Salted Cashews",
     "pack": "8109A - 250g",
-    "image": "/assets/cloudinary-shama/dry-fruits/noix-de-cajou-grillees-salees-250-gm-51401b1d2638.webp"
+    "image": "/assets/dry-fruits/8109a-964b7d646444.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Orienco Raw Cashews",
     "pack": "19139 - 1kg",
-    "image": "/assets/cloudinary-shama/dry-fruits/orienco-noix-de-cajou-cruise-1kg-49c5c277dbbb.webp"
+    "image": "/assets/dry-fruits/19139-9e491e62baa4.webp"
   },
   {
     "category": "dry-fruits",
@@ -253,19 +253,19 @@
     "category": "dry-fruits",
     "title": "Fried Salted Cashews",
     "pack": "19008 - 500g",
-    "image": "/assets/cloudinary-shama/dry-fruits/noix-de-cajou-frites-salees-500-gm-d1ce1903029c.webp"
+    "image": "/assets/dry-fruits/19008-8d9ea5321fcf.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Roasted Salted Pistachios in Shell",
     "pack": "19000 - 250g",
-    "image": "/assets/cloudinary-shama/dry-fruits/pistaches-coque-grillees-salees-250g-09bfe9296b38.webp"
+    "image": "/assets/dry-fruits/19000-39f4b75cd712.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Shelled Pistachios",
     "pack": "4022B - 1kg",
-    "image": "/assets/cloudinary-shama/dry-fruits/pistache-decortique-1-kg-3baf32938820.webp"
+    "image": "/assets/dry-fruits/4022b-57ab475005bd.webp"
   },
   {
     "category": "dry-fruits",
@@ -277,25 +277,25 @@
     "category": "dry-fruits",
     "title": "Peanut Powder",
     "pack": "0467A - 500g",
-    "image": "/assets/cloudinary-shama/dry-fruits/poudre-d-arachide-500g-ac7a808a8e17.webp"
+    "image": "/assets/dry-fruits/0467a-04c27fa95aec.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Extra Roasted Salted Shelled Almonds",
     "pack": "19004 - 500g",
-    "image": "/assets/cloudinary-shama/dry-fruits/amandes-decortiquees-extra-grillees-salees-500gr-4bdf61246e99.webp"
+    "image": "/assets/dry-fruits/19004-bedd39db73ef.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Desiccated Coconut",
     "pack": "19189 - 1kg",
-    "image": "/assets/cloudinary-shama/dry-fruits/noix-de-coco-rapee-1kg-cb50e102b8b2.webp"
+    "image": "/assets/dry-fruits/19189-805e2f033e9e.webp"
   },
   {
     "category": "dry-fruits",
     "title": "Shelled Pistachios",
     "pack": "0783A - 800g",
-    "image": "/assets/cloudinary-shama/dry-fruits/pistaches-decortiquees-800-gm-5e9c66d5f7d4.webp"
+    "image": "/assets/dry-fruits/4022b-57ab475005bd.webp"
   }
 ];
 
