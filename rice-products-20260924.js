@@ -29,7 +29,6 @@
     { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0239A - 5kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-5kg-73e3032825d6.webp' },
     { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'0338A - 10kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-10kg-6610557c7b6b.webp' },
     { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'4114B - 18kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-18kg-00bc4b3393e0.webp' },
-    { category:'rice', title:'Shama Thai Long Grain Jasmin Rice AAA', pack:'20kg x 1', image:'/assets/rice/shama-thai-long-grain-jasmin-rice-aaa-20kg-dbd643164ae9.webp' },
 
     // SHAMA — Thai Jasmine broken variants
     { category:'rice', title:'Shama Thai Jasmine Broken Rice (1 Time)', pack:'4633A - 1kg x 1', image:'/assets/rice/shama-thai-jasmine-1-volta-1kg-ff5bae4d9137.webp' },
