@@ -936,7 +936,7 @@ productData.push(...supplementalData);
     "brand": "Shama",
     "title": "Shama Frozen Methi",
     "pack": "400g",
-    "image": "/assets/cloudinary-shama/frozen/shama-frozen-methi-400g-b723636384ac.webp?v=8c9fdcb70fcc"
+    "image": "/assets/frozen/shama-frozen-methi-400g-8c9fdcb70f.webp?v=8c9fdcb70fcc"
   },
   {
     "category": "frozen",
