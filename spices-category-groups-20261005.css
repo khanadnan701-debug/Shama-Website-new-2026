@@ -16,7 +16,7 @@ body[data-category="spices"] .simple-product-grid .simple-product-card button.si
   position: absolute;
   inset: 0 0 auto;
   height: 3.7%;
-  background: var(--shama-photo) center top / auto 2757% no-repeat;
+  background: var(--shama-photo) center top / auto 3400% no-repeat;
   transform: scaleY(-1);
   pointer-events: none;
 }
