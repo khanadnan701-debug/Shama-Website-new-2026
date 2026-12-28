@@ -61,7 +61,6 @@
     ['Shama Desi Toor Dal','Shama_desi_toor_dal_1kg'],
     ['Shama Desi Kidney Beans','Shama_desi_kidney_beans_1kg'],
     ['Shama Desi Masoor Dal','Shama_desi_masoor_dal_1kg'],
-    ['Shama Desi Dal Whole','Shama_desi_dal_whole_1kg'],
     ['Shama Desi Urad Dal','Shama_desi_urad_dal_1kg'],
     ['Shama Desi Kala Chana','Shama_desi_kala_chana_1kg'],
     ['Shama Desi Moong Whole','Shama_desi_moong_whole_1kg'],
