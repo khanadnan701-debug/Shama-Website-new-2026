@@ -908,7 +908,7 @@ productData.push(...supplementalData);
     "brand": "Shama",
     "title": "Shama Cut Okra",
     "pack": "400g",
-    "image": "/assets/cloudinary-shama/frozen/shama-cut-okra-400gms-png-879f3e8da4c6.webp"
+    "image": "/assets/frozen/shama-cut-okra.webp?v=c43a3a3fa954"
   },
   {
     "category": "frozen",
@@ -929,14 +929,14 @@ productData.push(...supplementalData);
     "brand": "Shama",
     "title": "Shama Falsa",
     "pack": "454g",
-    "image": "/assets/cloudinary-shama/frozen/shama-falsa-454gms-png-86ef6c0eaa4e.webp"
+    "image": "/assets/frozen/shama-falsa.webp?v=33d8a59ec4cb"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Frozen Methi",
     "pack": "400g",
-    "image": "/assets/cloudinary-shama/frozen/shama-frozen-methi-400g-b723636384ac.webp"
+    "image": "/assets/cloudinary-shama/frozen/shama-frozen-methi-400g-b723636384ac.webp?v=8c9fdcb70fcc"
   },
   {
     "category": "frozen",
@@ -1302,7 +1302,7 @@ const categories=[
  {slug:'frozen',name:'Frozen',desc:'Convenience, without compromise',image:'/assets/cloudinary-shama/frozen/shama-chicken-tikka-samosa-20pcs-fd4740726fb5.webp'},
  {slug:'beverages',name:'Beverages',desc:'Refreshingly familiar',image:'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=85'},
  {slug:'oils',name:'Oils',desc:'The foundation of great food',image:'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=85'},
- {slug:'dates',name:'Dates',desc:'Premium date varieties for retail and gifting',image:'/assets/cloudinary-shama/dates/shama-ajwa-dates-800g-734a417a7b85.webp'},
+ {slug:'dates',name:'Dates',desc:'Premium date varieties for retail and gifting',image:'/assets/cloudinary-shama/dates/shama-ajwa-dates-800g-734a417a7b85.webp?v=6acc9c430edb'},
  {slug:'sauces',name:'Sauces, Pickles & Pastes',desc:'Curry pastes, pickles, chutneys and sauces',image:'/assets/category-covers/sauces-pickles-pastes-ginger-garlic-original-20261021.webp'},
  {slug:'misc',name:'Miscellaneous',desc:'Roasted chana, vermicelli, papad, food colours and pantry essentials',image:'/assets/cloudinary-shama/miscellaneous/shama-fried-onion-1kg-113e86531276.webp'},
  {slug:'tea',name:'Tea',desc:'Premium black tea, pink tea, green tea and classic tea bags',image:'/assets/cloudinary-shama/tea/shama-premium-gold-tea-500g-ebda47ccc9c3.webp'},

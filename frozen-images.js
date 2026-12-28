@@ -192,7 +192,7 @@
     "brand": "Shama",
     "title": "Shama Cut Okra",
     "pack": "18935 - 400g",
-    "image": "/assets/frozen/shama-cut-okra.webp"
+    "image": "/assets/frozen/shama-cut-okra.webp?v=c43a3a3fa954"
   },
   {
     "category": "frozen",
@@ -213,14 +213,14 @@
     "brand": "Shama",
     "title": "Shama Falsa",
     "pack": "454g",
-    "image": "/assets/frozen/shama-falsa.webp"
+    "image": "/assets/frozen/shama-falsa.webp?v=33d8a59ec4cb"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Frozen Methi",
     "pack": "19077 - 400g",
-    "image": "/assets/cloudinary-shama/frozen/shama-frozen-methi-400g-b723636384ac.webp"
+    "image": "/assets/cloudinary-shama/frozen/shama-frozen-methi-400g-b723636384ac.webp?v=8c9fdcb70fcc"
   },
   {
     "category": "frozen",

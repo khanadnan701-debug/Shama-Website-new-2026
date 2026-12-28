@@ -31,7 +31,7 @@
       slug: 'dates',
       name: 'Dates',
       desc: 'Premium date varieties',
-      image: '/assets/cloudinary-shama/dates/shama-ajwa-dates-800g-734a417a7b85.webp',
+      image: '/assets/cloudinary-shama/dates/shama-ajwa-dates-800g-734a417a7b85.webp?v=6acc9c430edb',
       href: 'dates.html'
     },
     {
@@ -113,7 +113,7 @@
   "laziza.html": "/assets/cloudinary-shama/laziza/spices/laziza-biryani-masala-100g-0f3666d7ad74.webp",
   "ahmed.html": "/assets/cloudinary-shama/ahmed/ahmed-tamarind-sauce-300g-cc9749dc5eae.webp",
   "agarbatti.html": "/assets/cloudinary-shama/agarbatti/metro-black-sandal-agarbatti-bf708b22a9ea.webp",
-  "dates.html": "/assets/cloudinary-shama/dates/shama-ajwa-dates-800g-734a417a7b85.webp",
+  "dates.html": "/assets/cloudinary-shama/dates/shama-ajwa-dates-800g-734a417a7b85.webp?v=6acc9c430edb",
   "pataks.html": "/assets/cloudinary-shama/pataks/patak-biryani-paste-2-3kg-71b7763e2b43.webp",
   "cosmetics.html": "/assets/cloudinary-shama/cosmetics/johnson-s-baby-oil-200ml-96548335b7a7.webp",
   "non-foods.html": "/assets/cloudinary-shama/non-foods/shahi-charcoal-tandoor-11c-size-1-b0fd2000467a.webp",
