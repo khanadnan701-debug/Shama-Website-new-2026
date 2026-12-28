@@ -1158,7 +1158,7 @@ productData.push(...supplementalData);
       group: 'Masalas & Curry Blends',
       title: 'National Biryani Masala',
       pack: '78g',
-      image: '/assets/spices/national-biryani-masala-78g.webp'
+      image: '/assets/spices/national-biryani-masala-78g.webp?v=c648c1e983f7'
     },
     {
       category: 'spices',

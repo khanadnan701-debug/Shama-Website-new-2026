@@ -38,7 +38,7 @@
     {"category":"spices","group":"Spice Powders","title":"Shama Amchur Powder (Mango Powder)","pack":"3377C - 100g x 20","image":"/assets/spices/shama-amchur-powder-7f89904e1963.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Chilli Whole Red","pack":"1137A - 100g","image":"/assets/spices/shama-chilli-whole-red-2936da89b169.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Shama Star Anise","pack":"2868 - 50g x 20\n19140 - 500g","image":"/assets/spices/shama-star-anise-f85d0d17227d.webp"},
-    {"category":"spices","group":"Masalas & Curry Blends","title":"National Biryani Masala","pack":"78g","image":"/assets/spices/national-biryani-masala-78g.webp"},
+    {"category":"spices","group":"Masalas & Curry Blends","title":"National Biryani Masala","pack":"78g","image":"/assets/spices/national-biryani-masala-78g.webp?v=c648c1e983f7"},
     {"category":"spices","group":"Masalas & Curry Blends","title":"Shama Tandoori Masala","pack":"3223C - 100g x 20\n3445C - 400g x 10\n3636C - 1kg x 6","image":"/assets/spices/shama-tandoori-masala-3357d2028f1b.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Schani Bay Leaves","pack":"03679 - 300g","image":"/assets/spices/schani-bay-leaves-300g-544150b961d7.webp"},
     {"category":"spices","group":"Whole Spices & Seeds","title":"Heera Dhania Whole (Coriander Seeds)","pack":"1548A - 700g","image":"/assets/spices/heera-dhania-whole-700g-fc3faee182ed.webp"},
