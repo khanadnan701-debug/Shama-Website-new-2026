@@ -6,10 +6,12 @@ body[data-category="spices"] .simple-catalogue>.wrap{width:min(1380px,calc(100% 
 @media(max-width:760px){body[data-category="spices"] .simple-catalogue>.wrap{width:min(100% - 22px,1380px)}.spice-subnav{align-items:flex-start;flex-direction:column}.spice-chips{width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.spice-chips::-webkit-scrollbar{display:none}.spice-chips a{flex:0 0 auto}.spice-group-head{align-items:flex-start;flex-direction:column}.spice-groups{gap:42px}}
 /* Match the Jeera pouch to the neighbouring seals and bases. Reflect
    just the foliage above the seal to fill the added headroom. */
-body[data-category="spices"] .spice-grid button.simple-product-media.shama-photo-balanced[data-zoom-image*="/shama-jeera-whole-"] > img {
+body[data-category="spices"] .simple-product-grid .simple-product-card button.simple-product-media.shama-photo-balanced[data-zoom-image*="/shama-jeera-whole-"] > img {
+  --shama-scale: 1.02 !important;
+  --shama-y: 4.7% !important;
   transform: translateY(4.7%) scale(1.02) !important;
 }
-body[data-category="spices"] .spice-grid button.simple-product-media.shama-photo-balanced[data-zoom-image*="/shama-jeera-whole-"]::before {
+body[data-category="spices"] .simple-product-grid .simple-product-card button.simple-product-media.shama-photo-balanced[data-zoom-image*="/shama-jeera-whole-"]::before {
   content: "" !important;
   position: absolute;
   inset: 0 0 auto;
