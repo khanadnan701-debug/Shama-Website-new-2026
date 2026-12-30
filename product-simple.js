@@ -73,8 +73,12 @@
     media.classList.remove('shama-photo-backdrop','shama-photo-isolated','is-catalogue-contain');
     media.style.setProperty('--shama-photo','url('+JSON.stringify(src)+')');
     let fit='cover',scale=1.035,x=0,y=0;
-    const bounds=isolatedPackBounds(image);
-    if(bounds){
+    const frozen = document.body.dataset.category === 'frozen';
+    const bounds = frozen ? null : isolatedPackBounds(image);
+    if (frozen) {
+      // Frozen lifestyle photos already include space around each pack.
+      scale = 1;
+    } else if(bounds){
       // Scale the measured pack to approximately 88% of the usable frame.
       const frame=.8,fw=Math.min(1,ratio/frame),fh=Math.min(1,frame/ratio);
       const bw=(bounds.r-bounds.l)*fw,bh=(bounds.b-bounds.t)*fh;
@@ -87,8 +91,7 @@
       fit='contain';
       media.style.setProperty('--shama-bg',bounds.bg);
       media.classList.add('shama-photo-isolated');
-    } else if(ratio>1.12||ratio<.72||
-      (document.body.dataset.category==='frozen'&&/-(?:lifestyle-20261020|full-pack)\.webp/i.test(src))){
+    } else if(ratio>1.12||ratio<.72){
       // Wide packaging is not stretched or chopped off just to fill the frame.
       // An edge-to-edge extension of the same image fills its unused area.
       fit='contain';scale=1;
