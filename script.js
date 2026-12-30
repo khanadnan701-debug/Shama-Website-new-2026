@@ -726,21 +726,21 @@ productData.push(...supplementalData);
     "brand": "Shama",
     "title": "Shama Vegetable Samosa",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-vegetable-samosa-20-pcs-0d77c0adce37.webp"
+    "image": "/assets/frozen/shama-vegetable-samosa-20-lifestyle.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Vegetable Samosa",
     "pack": "50 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-vegetable-samosa-50-pcs-de0e45a84c7c.webp"
+    "image": "/assets/frozen/shama-vegetable-samosa-50.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Punjabi Potato Samosa",
     "pack": "12 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-punjabi-potato-samosa-12-pcs-b4a9525e32a6.webp"
+    "image": "/assets/frozen/shama-punjabi-potato-samosa-lifestyle-20261020.webp"
   },
   {
     "category": "frozen",
@@ -754,42 +754,49 @@ productData.push(...supplementalData);
     "brand": "Shama",
     "title": "Shama Lamb Meat Samosa",
     "pack": "50 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-lamb-meat-samosa-50-pcs-5b18db484029.webp"
+    "image": "/assets/frozen/shama-lamb-meat-samosa-50.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Chicken Samosa",
     "pack": "50 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-chicken-samosa-50-pcs-ff10be1965d9.webp"
+    "image": "/assets/frozen/shama-chicken-samosa-50.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Chicken Tikka Samosa",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-chicken-tikka-samosa-20pcs-fd4740726fb5.webp"
+    "image": "/assets/frozen/shama-chicken-tikka-samosa-20-pcs-1b4e54cde172.webp"
+  },
+  {
+    "category": "frozen",
+    "brand": "Shama",
+    "title": "Shama Chicken Tikka Samosa",
+    "pack": "50 pcs",
+    "image": "/assets/frozen/shama-chicken-tikka-samosa-50-pcs-f6f1bcec46eb.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Punjabi Style Cocktail Samosa",
     "pack": "3 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-cocktail-samosa-3-pcs-3b7adfc354b6.webp"
+    "image": "/assets/frozen/shama-punjabi-cocktail-samosa.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Potato Samosa",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedar-potato-samosa-20pcs-64cf364138f4.webp"
+    "image": "/assets/frozen/mazedaar-potato-samosa-20-pcs-b485d2687a6b.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Vegetable Spring Rolls",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-vegetable-spring-rolls-20-pcs-1374fccbf03e.webp"
+    "image": "/assets/frozen/shama-vegetable-spring-rolls-20-pcs-a1e681cfd30a.webp"
   },
   {
     "category": "frozen",
@@ -803,84 +810,84 @@ productData.push(...supplementalData);
     "brand": "Shama",
     "title": "Shama Chicken Spring Rolls",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-chicken-spring-rolls-20-pcs-29cf6205e14d.webp"
+    "image": "/assets/frozen/shama-chicken-spring-rolls-20-pcs-36c446a9cafd.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Chicken Spring Rolls",
     "pack": "50 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-chicken-spring-rolls-50-pcs-5d4935413fd1.webp"
+    "image": "/assets/frozen/shama-chicken-spring-rolls-50-pcs-ab178a509251.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Lamb Meat Spring Rolls",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-lamb-meat-spring-rolls-20-pcs-56fcbe437029.webp"
+    "image": "/assets/frozen/shama-lamb-meat-spring-rolls-20-pcs-4ff6c6c72f9e.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Lamb Meat Spring Rolls",
     "pack": "50 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-lamb-meat-spring-rolls-50-pcs-ed5aaaf4be3c.webp"
+    "image": "/assets/frozen/shama-lamb-meat-spring-roll-50.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Lahori Chicken Kebab",
     "pack": "15 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-lahori-chicken-kebab-15-pcs-7e982163e543.webp"
+    "image": "/assets/frozen/shama-lahori-chicken-kebab-15-pcs-6706d6d65188.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Mutton Lahori Kebab",
     "pack": "15 pcs",
-    "image": "/assets/cloudinary-shama/frozen/15-mutton-lahori-kebab-15-pcs-fb393bb1b243.webp"
+    "image": "/assets/frozen/shama-mutton-lahori-kebab-15-pcs-73340adbcf14.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Plain Paratha",
     "pack": "30 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-plain-paratha-30pcs-9ea8b3cfd2ac.webp"
+    "image": "/assets/frozen/shama-plain-paratha-lifestyle-20261020.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Crispy Plain Paratha",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-crispy-plain-paratha-20-pcs-bd290fb445fc.webp"
+    "image": "/assets/frozen/shama-crispy-plain-paratha-lifestyle-20261020.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Paratha",
     "pack": "5 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedaar-paratha-5-pcs-6346f91c34be.webp"
+    "image": "/assets/frozen/mazedaar-plain-paratha-5-pcs-2e82586603ae.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Onion Paratha",
     "pack": "5 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedaar-onion-paratha-5pcs-5d3805970e3f.webp"
+    "image": "/assets/frozen/mazedaar-onion-paratha-5-pcs-fd30d5cecdaa.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Plain Paratha",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedaar-plain-paratha-20-pcs-png-1f98511f1350.webp"
+    "image": "/assets/frozen/mazedaar-plain-paratha-20-pcs-7eb9d595f6f3.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Plain Paratha",
     "pack": "5 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedaar-plain-paratha-5-pcs-a523f7138c57.webp"
+    "image": "/assets/frozen/mazedaar-plain-paratha-5-pcs-2e82586603ae.webp"
   },
   {
     "category": "frozen",
@@ -894,49 +901,56 @@ productData.push(...supplementalData);
     "brand": "Mazedaar",
     "title": "Mazedaar Vegetable Paratha",
     "pack": "3 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedaar-vegetable-paratha-3-pcs-png-7200ea9a2937.webp"
+    "image": "/assets/frozen/mazedaar-vegetable-paratha-3-pcs-9612fe789f5a.webp"
+  },
+  {
+    "category": "frozen",
+    "brand": "Mazedaar",
+    "title": "Mazedaar Potato Paratha",
+    "pack": "3 pcs",
+    "image": "/assets/frozen/mazedaar-potato-paratha-3-pcs-a56028f5f59d.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Whole Wheat Paratha",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedar-whole-wheat-paratha-20-pcs-1bbcbc047d6a.webp"
+    "image": "/assets/frozen/mazedaar-whole-wheat-paratha-20-pcs-859d952866b5.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Cut Okra",
     "pack": "400g",
-    "image": "/assets/frozen/shama-cut-okra.webp?v=c43a3a3fa954"
+    "image": "/assets/frozen/shama-cut-okra-400g-428bd9827da7.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Green Chilli",
     "pack": "400g",
-    "image": "/assets/cloudinary-shama/frozen/shama-green-chilli-400-gms-png-f88733067fbf.webp"
+    "image": "/assets/frozen/shama-green-chilli-400g-569fd532d431.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Karela",
     "pack": "400g",
-    "image": "/assets/cloudinary-shama/frozen/shama-karela-400gms-png-b461d94b991d.webp"
+    "image": "/assets/frozen/shama-karela-400g-20c8508a63fc.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Falsa",
     "pack": "454g",
-    "image": "/assets/frozen/shama-falsa.webp?v=33d8a59ec4cb"
+    "image": "/assets/frozen/shama-falsa-454g-d2393c67c3d7.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Frozen Methi",
     "pack": "400g",
-    "image": "/assets/frozen/shama-frozen-methi-400g-8c9fdcb70f.webp?v=8c9fdcb70fcc"
+    "image": "/assets/frozen/shama-frozen-methi-400g-aa354451f3c2.webp"
   },
   {
     "category": "frozen",

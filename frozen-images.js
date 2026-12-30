@@ -52,7 +52,14 @@
     "brand": "Shama",
     "title": "Shama Chicken Tikka Samosa",
     "pack": "20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-chicken-tikka-samosa-20pcs-fd4740726fb5.webp"
+    "image": "/assets/frozen/shama-chicken-tikka-samosa-20-pcs-1b4e54cde172.webp"
+  },
+  {
+    "category": "frozen",
+    "brand": "Shama",
+    "title": "Shama Chicken Tikka Samosa",
+    "pack": "50 pcs",
+    "image": "/assets/frozen/shama-chicken-tikka-samosa-50-pcs-f6f1bcec46eb.webp"
   },
   {
     "category": "frozen",
@@ -66,14 +73,14 @@
     "brand": "Mazedaar",
     "title": "Mazedaar Potato Samosa",
     "pack": "19074 - 20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedar-potato-samosa-20pcs-64cf364138f4.webp"
+    "image": "/assets/frozen/mazedaar-potato-samosa-20-pcs-b485d2687a6b.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Vegetable Spring Rolls",
     "pack": "1731A - 20 pcs",
-    "image": "/assets/frozen/shama-vegetable-spring-roll-20.webp"
+    "image": "/assets/frozen/shama-vegetable-spring-rolls-20-pcs-a1e681cfd30a.webp"
   },
   {
     "category": "frozen",
@@ -87,21 +94,21 @@
     "brand": "Shama",
     "title": "Shama Chicken Spring Rolls",
     "pack": "1694A - 20 pcs",
-    "image": "/assets/frozen/shama-chicken-spring-roll-20.webp"
+    "image": "/assets/frozen/shama-chicken-spring-rolls-20-pcs-36c446a9cafd.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Chicken Spring Rolls",
     "pack": "1700A - 50 pcs",
-    "image": "/assets/frozen/shama-chicken-spring-roll-50.webp"
+    "image": "/assets/frozen/shama-chicken-spring-rolls-50-pcs-ab178a509251.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Lamb Meat Spring Rolls",
     "pack": "1717A - 20 pcs",
-    "image": "/assets/frozen/shama-lamb-meat-spring-roll-20.webp"
+    "image": "/assets/frozen/shama-lamb-meat-spring-rolls-20-pcs-4ff6c6c72f9e.webp"
   },
   {
     "category": "frozen",
@@ -115,14 +122,14 @@
     "brand": "Shama",
     "title": "Shama Lahori Chicken Kebab",
     "pack": "15 pcs",
-    "image": "/assets/frozen/shama-lahori-chicken-kebab-15.webp"
+    "image": "/assets/frozen/shama-lahori-chicken-kebab-15-pcs-6706d6d65188.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Mutton Lahori Kebab",
     "pack": "15 pcs",
-    "image": "/assets/frozen/shama-lahori-meat-kebab-15.webp"
+    "image": "/assets/frozen/shama-mutton-lahori-kebab-15-pcs-73340adbcf14.webp"
   },
   {
     "category": "frozen",
@@ -143,28 +150,28 @@
     "brand": "Mazedaar",
     "title": "Mazedaar Paratha",
     "pack": "0011A - 5 pcs",
-    "image": "/assets/frozen/mazedar-plain-paratha-5.webp"
+    "image": "/assets/frozen/mazedaar-plain-paratha-5-pcs-2e82586603ae.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Onion Paratha",
     "pack": "0035A - 5 pcs",
-    "image": "/assets/frozen/mazedar-onion-paratha.webp"
+    "image": "/assets/frozen/mazedaar-onion-paratha-5-pcs-fd30d5cecdaa.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Plain Paratha",
     "pack": "1254A - 20 pcs",
-    "image": "/assets/frozen/mazedar-plain-paratha-20.webp"
+    "image": "/assets/frozen/mazedaar-plain-paratha-20-pcs-7eb9d595f6f3.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Plain Paratha",
     "pack": "0011A - 5 pcs",
-    "image": "/assets/frozen/mazedar-plain-paratha-5.webp"
+    "image": "/assets/frozen/mazedaar-plain-paratha-5-pcs-2e82586603ae.webp"
   },
   {
     "category": "frozen",
@@ -178,49 +185,56 @@
     "brand": "Mazedaar",
     "title": "Mazedaar Vegetable Paratha",
     "pack": "3 pcs",
-    "image": "/assets/frozen/mazedar-vegetable-paratha.webp"
+    "image": "/assets/frozen/mazedaar-vegetable-paratha-3-pcs-9612fe789f5a.webp"
+  },
+  {
+    "category": "frozen",
+    "brand": "Mazedaar",
+    "title": "Mazedaar Potato Paratha",
+    "pack": "3 pcs",
+    "image": "/assets/frozen/mazedaar-potato-paratha-3-pcs-a56028f5f59d.webp"
   },
   {
     "category": "frozen",
     "brand": "Mazedaar",
     "title": "Mazedaar Whole Wheat Paratha",
     "pack": "19156 - 20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedar-whole-wheat-paratha-20-pcs-1bbcbc047d6a.webp"
+    "image": "/assets/frozen/mazedaar-whole-wheat-paratha-20-pcs-859d952866b5.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Cut Okra",
     "pack": "18935 - 400g",
-    "image": "/assets/frozen/shama-cut-okra.webp?v=c43a3a3fa954"
+    "image": "/assets/frozen/shama-cut-okra-400g-428bd9827da7.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Green Chilli",
     "pack": "18937 - 400g",
-    "image": "/assets/frozen/shama-green-chilli.webp"
+    "image": "/assets/frozen/shama-green-chilli-400g-569fd532d431.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Karela",
     "pack": "18936 - 400g",
-    "image": "/assets/frozen/shama-karela.webp"
+    "image": "/assets/frozen/shama-karela-400g-20c8508a63fc.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Falsa",
     "pack": "454g",
-    "image": "/assets/frozen/shama-falsa.webp?v=33d8a59ec4cb"
+    "image": "/assets/frozen/shama-falsa-454g-d2393c67c3d7.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Frozen Methi",
     "pack": "19077 - 400g",
-    "image": "/assets/frozen/shama-frozen-methi-400g-8c9fdcb70f.webp?v=8c9fdcb70fcc"
+    "image": "/assets/frozen/shama-frozen-methi-400g-aa354451f3c2.webp"
   },
   {
     "category": "frozen",
@@ -241,7 +255,7 @@
     if (category) {
       category.name = 'Frozen';
       category.desc = 'Samosa, spring rolls, kebabs, paratha, frozen vegetables, fruit and seafood';
-      category.image = '/assets/cloudinary-shama/frozen/mazedar-potato-samosa-20pcs-64cf364138f4.webp';
+      category.image = '/assets/frozen/mazedaar-potato-samosa-20-pcs-b485d2687a6b.webp';
     }
   }
 
