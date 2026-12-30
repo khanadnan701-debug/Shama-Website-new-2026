@@ -761,7 +761,7 @@ productData.push(...supplementalData);
     "brand": "Shama",
     "title": "Shama Chicken Samosa",
     "pack": "50 pcs",
-    "image": "/assets/frozen/shama-chicken-samosa-50.webp"
+    "image": "/assets/frozen/shama-chicken-tikka-samosa-50-pcs-f6f1bcec46eb.webp"
   },
   {
     "category": "frozen",
@@ -894,7 +894,7 @@ productData.push(...supplementalData);
     "brand": "Mazedaar",
     "title": "Mazedaar Onion Paratha",
     "pack": "3 pcs",
-    "image": "/assets/cloudinary-shama/frozen/mazedaar-onion-paratha-3-pcs-890d7d19aef0.webp"
+    "image": "/assets/frozen/mazedaar-potato-paratha-3-pcs-a56028f5f59d.webp"
   },
   {
     "category": "frozen",
