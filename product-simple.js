@@ -88,7 +88,7 @@
       media.style.setProperty('--shama-bg',bounds.bg);
       media.classList.add('shama-photo-isolated');
     } else if(ratio>1.12||ratio<.72||
-      (document.body.dataset.category==='frozen'&&/-lifestyle-20261020\.webp/i.test(src))){
+      (document.body.dataset.category==='frozen'&&/-(?:lifestyle-20261020|full-pack)\.webp/i.test(src))){
       // Wide packaging is not stretched or chopped off just to fill the frame.
       // An edge-to-edge extension of the same image fills its unused area.
       fit='contain';scale=1;

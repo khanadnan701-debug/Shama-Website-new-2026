@@ -10,35 +10,35 @@
     "brand": "Shama",
     "title": "Shama Vegetable Samosa",
     "pack": "1670A - 20 pcs",
-    "image": "/assets/frozen/shama-vegetable-samosa-20-lifestyle.webp"
+    "image": "/assets/frozen/shama-vegetable-samosa-20-pcs-0581d32ce51d.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Vegetable Samosa",
     "pack": "1687A - 50 pcs",
-    "image": "/assets/frozen/shama-vegetable-samosa-50.webp"
+    "image": "/assets/frozen/shama-vegetable-samosa-50-pcs-df86b6166779.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Punjabi Potato Samosa",
     "pack": "18955 - 12 pcs",
-    "image": "/assets/frozen/shama-punjabi-potato-samosa-lifestyle-20261020.webp"
+    "image": "/assets/frozen/shama-punjabi-potato-samosa-12-pcs-22382466a457-full-pack.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Lamb Meat Samosa",
     "pack": "1656A - 20 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-lamb-meat-samosa-20pcs-png-137aabbbe5f0.webp"
+    "image": "/assets/frozen/shama-lamb-meat-samosa-20-pcs-4e37b225d9c2.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Lamb Meat Samosa",
     "pack": "19073 - 50 pcs",
-    "image": "/assets/frozen/shama-lamb-meat-samosa-50.webp"
+    "image": "/assets/frozen/shama-lamb-meat-samosa-50-pcs-a03c4ab16c60.webp"
   },
   {
     "category": "frozen",
@@ -66,7 +66,7 @@
     "brand": "Shama",
     "title": "Shama Punjabi Style Cocktail Samosa",
     "pack": "3 pcs",
-    "image": "/assets/frozen/shama-punjabi-cocktail-samosa.webp"
+    "image": "/assets/frozen/shama-punjabi-style-cocktail-samosa-3-pcs-2cefd14baff4-full-pack.webp"
   },
   {
     "category": "frozen",
@@ -87,7 +87,7 @@
     "brand": "Shama",
     "title": "Shama Vegetable Spring Rolls",
     "pack": "1748A - 50 pcs",
-    "image": "/assets/cloudinary-shama/frozen/shama-vegetable-spring-rolls-50-pcs-c603b63ab822.webp"
+    "image": "/assets/frozen/shama-vegetable-spring-rolls-50-pcs-e1751d441ee0.webp"
   },
   {
     "category": "frozen",
@@ -115,7 +115,7 @@
     "brand": "Shama",
     "title": "Shama Lamb Meat Spring Rolls",
     "pack": "1724A - 50 pcs",
-    "image": "/assets/frozen/shama-lamb-meat-spring-roll-50.webp"
+    "image": "/assets/frozen/shama-lamb-meat-spring-rolls-50-pcs-aa7d1b1bcad0.webp"
   },
   {
     "category": "frozen",
@@ -136,14 +136,14 @@
     "brand": "Shama",
     "title": "Shama Plain Paratha",
     "pack": "1762A - 30 pcs",
-    "image": "/assets/frozen/shama-plain-paratha-lifestyle-20261020.webp"
+    "image": "/assets/frozen/shama-plain-paratha-30-pcs-b2d90382d69f-full-pack.webp"
   },
   {
     "category": "frozen",
     "brand": "Shama",
     "title": "Shama Crispy Plain Paratha",
     "pack": "4008A - 20 pcs",
-    "image": "/assets/frozen/shama-crispy-plain-paratha-lifestyle-20261020.webp"
+    "image": "/assets/frozen/shama-crispy-plain-paratha-20-pcs-07fd89d91676-full-pack.webp"
   },
   {
     "category": "frozen",
@@ -241,7 +241,7 @@
     "brand": "Other",
     "title": "Tilapia Moyen 600/800",
     "pack": "19150 - 4 kg",
-    "image": "/assets/cloudinary-shama/frozen/tilapia-moyen-600-800-4-kg-64713677789f.webp"
+    "image": "/assets/frozen/tilapia-moyen-600-800-4-kg-c02db7138314-full-pack.webp"
   }
 ];
 
