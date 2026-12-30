@@ -11,7 +11,7 @@
     "group": "Sauces",
     "title": "Shama Mint Sauce",
     "pack": "4330A - 2.7kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-mint-sauce-2-7kg-ee9c603ba48c.webp"
+    "image": "/assets/paste/shama-mint-sauce-2-7kg-clear-3054b203626e.webp"
   },
   {
     "category": "sauces",
@@ -25,28 +25,28 @@
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Biryani Paste",
     "pack": "4556B - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-biryani-paste-2-3kg-1cf09a93f85c.webp"
+    "image": "/assets/paste/shama-biryani-paste-2-3kg-clear-9ac74ca27cd6.webp"
   },
   {
     "category": "sauces",
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Butter Chicken Curry Paste",
     "pack": "4488A - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-butter-chicken-curry-paste-2-3kg-422850abe284.webp"
+    "image": "/assets/paste/shama-butter-chicken-curry-paste-2-3kg-clear-1036f7d88371.webp"
   },
   {
     "category": "sauces",
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Balti Curry Paste",
     "pack": "6440A - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-balti-curry-paste-2-3kg-5867bb3b676c.webp"
+    "image": "/assets/paste/shama-balti-curry-paste-2-3kg-clear-5e6c85143810.webp"
   },
   {
     "category": "sauces",
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Korma Curry Paste",
     "pack": "6442A - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-korma-curry-paste-2-3kg-51f7ecbd26be.webp"
+    "image": "/assets/paste/shama-korma-curry-paste-2-3kg-clear-991e5bcbbf0a.webp"
   },
   {
     "category": "sauces",
@@ -67,7 +67,7 @@
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Madras Kebab Paste",
     "pack": "4602A - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-madras-kebab-paste-2-3kg-e2687687a0ef.webp"
+    "image": "/assets/paste/shama-madras-kebab-paste-2-3kg-clear-b6139ab1b96a.webp"
   },
   {
     "category": "sauces",
@@ -95,14 +95,14 @@
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Kashmiri Paste",
     "pack": "4565A - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-kashmiri-paste-2-3kg-f8f83f415be3.webp"
+    "image": "/assets/paste/shama-kashmiri-paste-2-3kg-clear-acd18f7513bf.webp"
   },
   {
     "category": "sauces",
     "group": "Pickles & Chutneys",
     "title": "Shama Mixed Pickle Mild",
     "pack": "0115A - 4kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-mixed-pickle-mild-4kg-3ed36044247e.webp"
+    "image": "/assets/paste/shama-mixed-pickle-mild-4kg-clear-05f220da8707.webp"
   },
   {
     "category": "sauces",
@@ -116,14 +116,14 @@
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Mild Curry Paste",
     "pack": "4534B - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-mild-curry-paste-2-3kg-1efbe037aa99.webp"
+    "image": "/assets/paste/shama-mild-curry-paste-2-3kg-clear-06a5baf63ab5.webp"
   },
   {
     "category": "sauces",
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Rogan Josh Curry Paste",
     "pack": "6441A - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-rogan-josh-curry-paste-2-3kg-f22652a2e02b.webp"
+    "image": "/assets/paste/shama-rogan-josh-curry-paste-2-3kg-clear-4e6c6d351575.webp"
   },
   {
     "category": "sauces",
@@ -137,7 +137,7 @@
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Tikka Masala Paste",
     "pack": "4596B - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-tikka-masala-paste-2-3kg-fa98305b4727.webp"
+    "image": "/assets/paste/shama-tikka-masala-paste-2-3kg-clear-bea38268d1c0.webp"
   },
   {
     "category": "sauces",
@@ -165,14 +165,14 @@
     "group": "Shama Curry & Cooking Pastes",
     "title": "Shama Vindaloo Paste",
     "pack": "4541A - 2.3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-vindaloo-paste-2-3kg-050b345a65c6.webp"
+    "image": "/assets/paste/shama-vindaloo-paste-2-3kg-clear-af3adce4d311.webp"
   },
   {
     "category": "sauces",
     "group": "Pickles & Chutneys",
     "title": "Shama Sweet Mango Chutney",
     "pack": "4428B - 3kg x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-sweet-mango-chutney-3kg-4a571213cdbf.webp"
+    "image": "/assets/paste/shama-sweet-mango-chutney-3kg-clear-69572ae2029d.webp"
   },
   {
     "category": "sauces",
