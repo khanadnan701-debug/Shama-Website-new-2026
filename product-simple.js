@@ -472,7 +472,7 @@
 
     grid.innerHTML = items.map((item, index) => `
       <article class="simple-product-card">
-        <button class="simple-product-media simple-product-zoom" ${document.body.dataset.category === 'frozen' ? 'style="aspect-ratio:1/1!important;height:auto!important;min-height:0!important;width:calc(94% - 24px)!important;max-width:none!important;margin-inline:auto!important;align-self:center!important;flex:none!important"' : ''} type="button" data-index="${index}" data-zoom-image="${escapeHtml(item.image || FALLBACK_IMAGE)}" data-zoom-title="${escapeHtml(item.title)}" data-zoom-pack="${escapeHtml(cleanPack(item.pack))}" aria-label="Open ${escapeHtml(item.title)} image">
+        <button class="simple-product-media simple-product-zoom" type="button" data-index="${index}" data-zoom-image="${escapeHtml(item.image || FALLBACK_IMAGE)}" data-zoom-title="${escapeHtml(item.title)}" data-zoom-pack="${escapeHtml(cleanPack(item.pack))}" aria-label="Open ${escapeHtml(item.title)} image">
           <span class="simple-product-index">${String(index + 1).padStart(2, '0')}</span>
           <span class="simple-zoom-hint" aria-hidden="true">⌕</span>
           <img loading="lazy" decoding="async" draggable="false" src="${escapeHtml(item.image || FALLBACK_IMAGE)}" alt="${escapeHtml(item.title)}">
