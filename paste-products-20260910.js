@@ -81,7 +81,7 @@
     "group": "Pickles & Chutneys",
     "title": "Shama Green Chilli Pickle",
     "pack": "19115 - 300g x 1",
-    "image": "/assets/cloudinary-shama/paste/shama-green-chilli-pickle-300g-107eb1563585.webp"
+    "image": "/assets/paste/shama-green-chilli-pickle-300g-f623ba049898.webp"
   },
   {
     "category": "sauces",
